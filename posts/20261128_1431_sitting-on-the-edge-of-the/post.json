@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "being kind to yourself",
+  "person": "yourself, on a hard week",
+  "shape": "an everyday thing everyone thinks they already understand, seen new through one small moment most people have lived",
+  "slides": [
+    {
+      "text": "sitting on the edge of the bed with your coat still on wasn't stalling, you were just [[waiting for yourself to get home]].",
+      "mood": "calm",
+      "pose": "sitting_ledge"
+    }
+  ],
+  "caption": "your bag is still on the hallway floor and the room is quiet.\nyou don't have to start being productive again before morning.\nsend this to your sister who hasn't taken her lanyard off yet.\n\n#selflovequotes #bekindtoyourself #hardweek",
+  "alt": "a small green donkey sits dangling its legs on a ledge next to text about sitting on the edge of the bed after a long day.",
+  "hook_options": [
+    "sitting on the edge of the bed with your coat still on wasn't stalling, you were just [[waiting for yourself to get home]].",
+    "sitting by the front door with your coat still zipped wasn't giving up, you were just [[waiting for yourself to arrive]].",
+    "sitting on the floor in your work clothes for ten minutes wasn't laziness, you were just [[letting the week stop]]."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.5-flash",
+  "slot": "2026-11-28_2000",
+  "created_at": "2026-11-28T14:31:07Z",
+  "slug": "20261128_1431_sitting-on-the-edge-of-the",
+  "reel": {
+    "seconds": 11.2,
+    "tune": "calm"
+  }
+}
