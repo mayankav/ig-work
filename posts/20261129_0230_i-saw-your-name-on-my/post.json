@@ -1,0 +1,59 @@
+{
+  "format": "story",
+  "topic": "friendship",
+  "person": "a friend you drifted from",
+  "shape": "the first time you look after someone who used to look after you, in one small everyday way",
+  "slides": [
+    {
+      "text": "i saw your name on my phone at nine on a tuesday, for the first time in three years.",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "you said your train was cancelled at the main station, and the next one wasn't till morning.",
+      "mood": "warm",
+      "pose": "phone_call"
+    },
+    {
+      "text": "back when we were seventeen, you were the one who always walked me to my stop so i wouldn't stand alone.",
+      "mood": "wistful",
+      "pose": "looking_far"
+    },
+    {
+      "text": "so i put my jacket on, drove down the bypass, and found you standing under the departure board.",
+      "mood": "wistful",
+      "pose": "walking"
+    },
+    {
+      "text": "we didn't mention the quiet years between us, or why we stopped sending texts on birthdays.",
+      "mood": "sad",
+      "pose": "leaning_on"
+    },
+    {
+      "text": "but your shoulders were pulled up to your ears, the way you do when you are completely out of energy.",
+      "mood": "tired",
+      "pose": "catching_breath"
+    },
+    {
+      "text": "so i paid the four-pound parking fee, took the heavy strap off your shoulder, and unlocked the passenger side.",
+      "mood": "wistful",
+      "pose": "holding_key"
+    },
+    {
+      "text": "[[you spent years making sure i got where i was going]], and tonight it was my turn to open the door.",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "the people who looked after us when we were young still get tired sometimes.\nsend this to the friend who used to make sure you got home safe.\n\n#friendshipquotes #bestfriendquotes #childhoodfriends #longdistancefriendship",
+  "alt": "an eight-slide story about picking up an old friend from the train station after years of drifting apart.",
+  "hook_options": [
+    "i saw your name on my phone at nine on a tuesday, for the first time in three years.",
+    "your name popped up on my screen at nine on a tuesday night.",
+    "you called from the station at nine on a tuesday, after three years of silence."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-11-29_0800",
+  "created_at": "2026-11-29T02:30:59Z",
+  "slug": "20261129_0230_i-saw-your-name-on-my"
+}
