@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "nostalgia",
+  "person": "a cousin you grew up with",
+  "shape": "free things that are still the best things",
+  "slides": [
+    {
+      "text": "the free things from back then that stayed the longest",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "building a whole fort out of three dining chairs and an itchy wool blanket from the bottom of the cupboard.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "making up new rules for an old board game, because half the plastic pieces were lost under the sofa.",
+      "mood": "wistful",
+      "pose": "pondering"
+    },
+    {
+      "text": "snapping one cheap orange ice pop down the middle, and handing over the bigger half without thinking about it.",
+      "mood": "warm",
+      "pose": "head_tilt"
+    },
+    {
+      "text": "hiding together behind the hallway curtain, holding your breath so hard you had to bite your sleeve not to laugh.",
+      "mood": "joy",
+      "pose": "hands_over_mouth"
+    },
+    {
+      "text": "sitting on the back steps in your socks after dinner, [[waiting for the streetlights]] to hum on all at once.",
+      "mood": "calm",
+      "pose": "sitting_ledge"
+    },
+    {
+      "text": "[[the pencil marks]] on the kitchen doorframe, where both of your initials were scratched into the white paint.",
+      "mood": "wistful",
+      "pose": "looking_up"
+    },
+    {
+      "text": "save this for an evening when you need to remember how simple it used to be.",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "having a cousin close in age meant you never needed plans or spending money to lose an entire saturday.\nyou just needed two bikes, an open back gate, and someone who knew the exact rules of the house.\nsave this for the next time you find yourself visiting your grandma's house.\n\n#childhoodmemories #nostalgia #grandmashouse #growinguptogether",
+  "alt": "a list of slides recalling simple, free childhood memories with a cousin, featuring a small green donkey in quiet poses.",
+  "hook_options": [
+    "the free things from back then that stayed the longest",
+    "all the best afternoons back then didn't cost a penny",
+    "the free stuff we did together that outlasted everything else"
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.8-flash",
+  "slot": "2026-11-30_0800",
+  "created_at": "2026-11-30T02:31:23Z",
+  "slug": "20261130_0231_the-free-things-from-back-then"
+}
