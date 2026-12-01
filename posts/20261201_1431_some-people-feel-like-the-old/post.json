@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "friendship",
+  "person": "a best friend from school",
+  "shape": "some people feel like a cosy everyday comparison",
+  "slides": [
+    {
+      "text": "some people feel like [[the old school bus route]]. you haven't taken it since sixteen, but you still know every stop by heart.",
+      "mood": "calm",
+      "pose": "sitting_ledge"
+    }
+  ],
+  "caption": "we might not live in the same town or call every week.\nbut two minutes on the phone and it is four in the afternoon again.\nsend this to the friend who walked the long way home with you.",
+  "alt": "A slide featuring a small green donkey sitting on a ledge, with text comparing a childhood friend to an old school bus route.",
+  "hook_options": [
+    "some people feel like the old school bus route.",
+    "some people feel like the walk back from school.",
+    "some people are like the four o'clock bus."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-01_2000",
+  "created_at": "2026-12-01T14:31:12Z",
+  "slug": "20261201_1431_some-people-feel-like-the-old",
+  "reel": {
+    "seconds": 11.2,
+    "tune": "calm"
+  }
+}
