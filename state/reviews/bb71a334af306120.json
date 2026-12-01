@@ -12,13 +12,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcac One-liner \u00b7 friendship \u00b7 \ud83c\udfac Reel, 11.2s, calm tune\n\n<b>\u201csome people feel like the old school bus route. you haven't taken it since sixteen, but you still know every stop by heart.\u201d</b>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>we might not live in the same town or call every week.\nbut two minutes on the phone and it is four in the afternoon again.\nsend this to the friend who walked the long way home with you.</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>bb71a334af306120</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1796139475834,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1119,
   "delivered_at": 1796135875805,
-  "deadline": 1796139475805
+  "deadline": 1796139475805,
+  "action": {
+    "id": "rv-bb71a334af306120-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 2,
+    "dispatched": true,
+    "retry_at": 1796140679480
+  },
+  "claimed": false,
+  "claim_expires": 1796142744051,
+  "result": {
+    "action_id": "rv-bb71a334af306120-timeout",
+    "state": "published",
+    "media_id": "18158097340535073",
+    "token": "bb71a334af306120"
+  }
 }
