@@ -18,13 +18,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcd6 Story \u00b7 being kind to yourself \u00b7 7 slides\n\n<b>\u201cyou pulled the heavy green sweater out from behind the winter coats on thursday night.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. you pulled the heavy green sweater out from behind the winter coats on thursday night.\n2. so you reached into the pocket and found a dried leaf from two winters ago.\n3. but that was the month you spent three weeks eating instant soup because the rent went up.\n4. so every morning at seven, you pulled those same sleeves over your knuckles and walked out the door.\n5. but you forgot how quiet those cold weeks were until you held the wool against your cheek tonight.\n6. so you sat on the bottom step by the radiator and unlaced your boots.\n7. you got yourself through that heavy winter, and you are doing it again tonight.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>you don't always see how much you've carried until you sit down in the quiet.\nsend this to a sister who keeps her head down and gets through the long weeks on her own.\n\n#selflovequotes #bekindtoyourself #mentalhealthmatters</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>c6b4c60662b4a576</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1796096451928,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1116,
   "delivered_at": 1796092851822,
-  "deadline": 1796096451822
+  "deadline": 1796096451822,
+  "action": {
+    "id": "rv-c6b4c60662b4a576-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1796097053612
+  },
+  "claimed": false,
+  "claim_expires": 1796098904565,
+  "result": {
+    "action_id": "rv-c6b4c60662b4a576-timeout",
+    "state": "published",
+    "media_id": "17895079245687460",
+    "token": "c6b4c60662b4a576"
+  }
 }
