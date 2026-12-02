@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "parents",
+  "person": "dad",
+  "shape": "a specific, lasting good thing a lucky person has, then a two- or three-word verdict",
+  "slides": [
+    {
+      "text": "having a dad who scraped the ice off your windscreen before seven in the morning is [[pure wealth]].",
+      "mood": "wistful",
+      "pose": "holding_key"
+    }
+  ],
+  "caption": "he never said drive safe out loud.\nhe just stood on the porch with his hands in his pockets until the heater kicked in.\nsend this to the dad who still stands on the driveway until your red lights turn the corner.\n\n#dad #dadquotes #fatherdaughter #fatherson",
+  "alt": "A slide with a small green donkey holding a car key, with text about having a dad who scrapes the ice off your windscreen early in the morning.",
+  "hook_options": [
+    "having a dad who scraped the ice off your windscreen before seven in the morning is pure wealth.",
+    "having a dad who walked out to clear your windows before the sun came up is pure wealth.",
+    "having a dad who left the car heater running for you at seven in the morning is pure wealth."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-02_2000",
+  "created_at": "2026-12-02T14:32:22Z",
+  "slug": "20261202_1432_having-a-dad-who-scraped-the",
+  "reel": {
+    "seconds": 9.2,
+    "tune": "wistful"
+  }
+}
