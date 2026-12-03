@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "friendship",
+  "person": "a best friend from school",
+  "shape": "nobody talks about a small, true feeling everyone has had",
+  "slides": [
+    {
+      "text": "nobody talks about how you still smile at the doodle she left in your notebook",
+      "mood": "calm",
+      "pose": "reading"
+    }
+  ],
+  "caption": "we used to trade secret stickers in math class\ni still hear her laugh when the bell rang\nsend this to the friend who still keeps that notebook\n\n#friendshipquotes #bestfriendquotes #childhoodfriends #longdistancefriendship",
+  "alt": "oneliner slide about still smiling at a friend's doodle in a notebook, donkey in reading pose",
+  "hook_options": [
+    "nobody talks about how you still smile at the doodle she left in your notebook",
+    "nobody mentions the way you keep the tiny stone from the playground, just because she gave it to you",
+    "nobody says how you still hear her laugh when the school bell rings, even after years apart"
+  ],
+  "model": "openai/gpt-oss-120b + edit by openai/gpt-oss-120b",
+  "slot": "2026-12-03_2000",
+  "created_at": "2026-12-03T14:31:22Z",
+  "slug": "20261203_1431_nobody-talks-about-how-you-still",
+  "reel": {
+    "seconds": 8.0,
+    "tune": "calm"
+  }
+}
