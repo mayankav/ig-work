@@ -1,0 +1,19 @@
+{
+  "token": "997ddaa2588caa63",
+  "slug": "20261204_0231_the-things-we-used-to-do",
+  "files": {
+    "post.json": "786e40993038b6406ac70f146e93fd87a516e665aba92d6f850be976b6b8a6f8",
+    "caption.txt": "865e1171b1ef23c6c736e4596e159102c15badbcc2e048d581e36d91b3775c72",
+    "contact_sheet.png": "971bc3ada2450005cf51cf8e52aa26524577246c074620a51e02e3826be3dcee",
+    "slides/01.jpg": "a82624a1eb0ad36a8ab9cbefbb2fb560bc04c1db7f516a2edd18f965bbb022a0",
+    "slides/02.jpg": "3617be34988ad5c3f3bf7d5d8ef2895306baab051e1bf8e3d4b4ff6d81b2769f",
+    "slides/03.jpg": "2cd4ba835743c5c4a1fa7c558123c35675d4802bd59c3fb0a4b7847779e3b2f5",
+    "slides/04.jpg": "d455e5d1c999e68f0cd51c8b7f5664ddd937a1ee3ba3f22dd14a66c643a73ef1",
+    "slides/05.jpg": "eace91641a28f01f5f70e559dc1205bf833ab37577e0fa3ad965830ddc996736",
+    "slides/06.jpg": "23f0a062b5e5711b50e69017f9277649e1e92483c4312d45d9a9bf23b90e383e",
+    "slides/07.jpg": "61b7ae5880b001e7f370c00dde139ecb1fa51ad095322472ce63a9a926334981",
+    "slides/08.jpg": "f4c452070744298428fbce44ba7c99560bb8fa045c7219c0bc9dcf5130bc10ed"
+  },
+  "parent": null,
+  "manifest": "eaf4a9639fa3694fadfb2184d0d963851e2635129b5e041f861ea92556053c40"
+}

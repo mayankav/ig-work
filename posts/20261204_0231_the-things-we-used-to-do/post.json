@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "nostalgia",
+  "person": "a cousin you grew up with",
+  "shape": "small things you did without thinking as a kid that take nerve now, each told as what you did, never as advice",
+  "slides": [
+    {
+      "text": "the things we used to do without bracing ourselves first",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "walking straight through grandma's back door without knocking, kicking our trainers into the corner by the fridge.",
+      "mood": "wistful",
+      "pose": "walking"
+    },
+    {
+      "text": "climbing onto the kitchen worktop with bare knees, just to reach the tin of biscuits on the top shelf.",
+      "mood": "joy",
+      "pose": "sneaking_cookie"
+    },
+    {
+      "text": "having a fierce argument over the red bike in the driveway, and [[forgetting it completely]] four minutes later.",
+      "mood": "joy",
+      "pose": "laughing"
+    },
+    {
+      "text": "walking up to strange kids on the beach and saying [[you're on our team]], without a second thought.",
+      "mood": "warm",
+      "pose": "head_tilt"
+    },
+    {
+      "text": "falling asleep across the back seat on the drive home from the lake, our sandy knees tangled over the middle buckle.",
+      "mood": "calm",
+      "pose": "serene"
+    },
+    {
+      "text": "saying i'm scared in the dark of the spare room, [[without rehearsing it]] or feeling foolish.",
+      "mood": "sad",
+      "pose": "knees_hugged"
+    },
+    {
+      "text": "save this for a day you need that old nerve back.",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "we spent whole summers sharing a box room at my grandparents' house, wearing each other's socks and never once knocking before opening a door.\nit turns out you never had to practice being brave with a cousin when you were seven, you just did it without thinking.\nsave this for a morning when walking into a room takes more nerve than it used to.\n\n#childhoodmemories #nostalgia #grandmashouse #growinguptogether",
+  "alt": "A carousel post listing the everyday, fearless things two cousins did naturally as kids that require nerve as adults.",
+  "hook_options": [
+    "the things we used to do without bracing ourselves first",
+    "how fearless we were before we learnt how to hesitate",
+    "all the ordinary nerve we had before we got careful"
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-04_0800",
+  "created_at": "2026-12-04T02:31:43Z",
+  "slug": "20261204_0231_the-things-we-used-to-do"
+}
