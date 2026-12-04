@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "siblings",
+  "person": "a sister",
+  "shape": "nobody talks about a small, true feeling everyone has had",
+  "slides": [
+    {
+      "text": "nobody talks about lying on your sister's bedroom floor without [[having to explain your face]].",
+      "mood": "calm",
+      "pose": "relieved"
+    }
+  ],
+  "caption": "she always knew when you were pretending to be fine.\nno small talk, just the carpet and twenty quiet minutes.\nsend this to your sister who let you stare at her ceiling without asking what happened.\n\n#sisterlove #siblinglove #growingupwithsiblings #oldersiblings",
+  "alt": "A small green donkey looks relieved next to text about lying on your sister's bedroom floor without having to explain your face.",
+  "hook_options": [
+    "nobody talks about lying on your sister's bedroom floor without [[having to explain your face]].",
+    "nobody talks about how your sister leaving her door open was always [[an apology without words]].",
+    "nobody talks about how one look across the kitchen table from your sister can undo [[an hour of being polite]]."
+  ],
+  "model": "gemini-3.7-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-04_2000",
+  "created_at": "2026-12-04T14:30:57Z",
+  "slug": "20261204_1430_nobody-talks-about-lying-on-your",
+  "reel": {
+    "seconds": 8.0,
+    "tune": "calm"
+  }
+}
