@@ -18,13 +18,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcd6 Story \u00b7 growing up \u00b7 7 slides\n\n<b>\u201ci filled the bathtub with hot water at seven tonight, right up to the silver overflow drain.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. i filled the bathtub with hot water at seven tonight, right up to the silver overflow drain.\n2. but when you were eleven, you washed your face with cold tap water so the boiler wouldn't clatter.\n3. so you dried your hands on the edge of the towel, leaving the hot water for the rest of the house.\n4. but on the coldest nights, you pressed both palms against a warm mug until your knuckles stopped aching.\n5. so for three years in that front bedroom, you made yourself small under the blanket so nobody would worry.\n6. but tonight the steam is thick on the bathroom mirror, and nobody is checking the meter in the hallway.\n7. sink right down until your shoulders are covered; we have enough hot water now.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>it takes a long time to look back at your younger self and say thank you.\nthe flat is warm tonight, and that kid does not have to ration anything anymore.\nsend this to the friend who had to learn how to be the grown-up far too early.\n\n#growingup #childhoodmemories #innerchild</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>a22b6b5da1ddb7ed</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1796441929598,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1149,
   "delivered_at": 1796438329477,
-  "deadline": 1796441929477
+  "deadline": 1796441929477,
+  "action": {
+    "id": "rv-a22b6b5da1ddb7ed-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1796442531097
+  },
+  "claimed": false,
+  "claim_expires": 1796444379351,
+  "result": {
+    "action_id": "rv-a22b6b5da1ddb7ed-timeout",
+    "state": "published",
+    "media_id": "18136847155800889",
+    "token": "a22b6b5da1ddb7ed"
+  }
 }
