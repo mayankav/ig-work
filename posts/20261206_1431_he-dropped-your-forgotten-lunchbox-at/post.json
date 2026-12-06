@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "parents",
+  "person": "dad",
+  "shape": "someone does a small thing for you and never mentions it; name that as love",
+  "slides": [
+    {
+      "text": "he dropped your forgotten lunchbox at the school office on his break, and [[never mentioned it at dinner]].",
+      "mood": "calm",
+      "pose": "lunchbox"
+    }
+  ],
+  "caption": "he didn't leave a note or wait around for a thank you.\nhe just quietly drove back to work with twenty minutes left on his break.\nsend this to your dad if he always fixed what you forgot without making you feel small.\n\n#dad #dadquotes #fatherdaughter #fatherson",
+  "alt": "a small green donkey holds a closed lunchbox beside text about a dad quietly dropping off a forgotten lunch without mentioning it at dinner.",
+  "hook_options": [
+    "he dropped your forgotten lunchbox at the school office on his break, and never mentioned it at dinner.",
+    "he drove your forgotten lunchbox to the school office on his break, and never asked for a thank you.",
+    "he dropped your forgotten lunchbox at the main desk during his break, and never gave you a lecture."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-06_2000",
+  "created_at": "2026-12-06T14:31:42Z",
+  "slug": "20261206_1431_he-dropped-your-forgotten-lunchbox-at",
+  "reel": {
+    "seconds": 9.2,
+    "tune": "calm"
+  }
+}
