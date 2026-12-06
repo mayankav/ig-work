@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "family",
+  "person": "a grandparent",
+  "shape": "what someone taught you without ever saying it out loud",
+  "slides": [
+    {
+      "text": "what they taught you without sitting you down once",
+      "mood": "invite",
+      "pose": "beckoning"
+    },
+    {
+      "text": "folding the morning paper into neat quarters before passing it over, so you never had to wrestle the pages.",
+      "mood": "calm",
+      "pose": "serene"
+    },
+    {
+      "text": "cutting a green apple into thin slices with a paring knife, and [[keeping the bruised piece]] for herself.",
+      "mood": "calm",
+      "pose": "slow_blink"
+    },
+    {
+      "text": "carrying an old plastic jug out to the back fence at six, just to check on the sweet peas before it rained.",
+      "mood": "calm",
+      "pose": "holding_plant"
+    },
+    {
+      "text": "laying down the sewing scissors the second you walked in, giving you the entire kitchen table without you asking.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "slipping a folded ten into your jacket pocket by the umbrella stand, and saying it was [[strictly for your train ride home]].",
+      "mood": "warm",
+      "pose": "hoof_on_chest"
+    },
+    {
+      "text": "standing by the front gate in her slippers, [[watching until you turned past the postbox]].",
+      "mood": "wistful",
+      "pose": "looking_far"
+    },
+    {
+      "text": "save this for an afternoon when you miss the quiet way they looked after you.",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "grandma never gave a speech about how to care for people.\nshe just made sure the kettle was filled and your coat was zipped before you stepped outside.\nsave this for an evening you miss that quiet house.\n\n#grandma #grandparents #grandmashouse",
+  "alt": "a list of quiet, everyday ways a grandparent showed care through small habits around the house.",
+  "hook_options": [
+    "what they taught you without sitting you down once",
+    "the quiet habits they passed on without giving a single speech",
+    "the things they taught you without ever raising their voice"
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-06_0800",
+  "created_at": "2026-12-06T02:31:45Z",
+  "slug": "20261206_0231_what-they-taught-you-without-sitting"
+}

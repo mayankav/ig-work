@@ -1,0 +1,19 @@
+{
+  "token": "dd97bf9351c57768",
+  "slug": "20261206_0231_what-they-taught-you-without-sitting",
+  "files": {
+    "post.json": "1c195fd07dc75aca982b0ee85a5b591f1355698fab085ab546777fb024462ace",
+    "caption.txt": "28315ab4632b987b40a6d027501660eb76223068b1e89dcea8c36345c0cbe626",
+    "contact_sheet.png": "67ab53503ba25023fd338f12afdd05b59c8bba240378a81913f939a743f36c02",
+    "slides/01.jpg": "3cffe51d2b9d5671911b009caba77b30c8554567320a8fef2c7925c1ed60687a",
+    "slides/02.jpg": "4a3314f1f79f4328f21c254522bb695581894ae361e94048944dbc65d25e3dba",
+    "slides/03.jpg": "8a1cbfde78a580f08a07e568439ccb3ece928fd9faa3eca0ea1924ee64f15423",
+    "slides/04.jpg": "690a90bec8ccd1e7693b7ac3747cda8a46cf930766ffdb33d78fab94334e2832",
+    "slides/05.jpg": "f2a8952081630ca7dc38d6d4b2b421fa92b9cb4e8d00eedf008a303bf765fffc",
+    "slides/06.jpg": "04e0f52513f95b8015e36747b473755312ada3ebcf322ff543e235e351a3f72d",
+    "slides/07.jpg": "b68da1b692eb6c1c1c26b8dac02250805e26fc2c15e9ce951050b3d16cf0bf8a",
+    "slides/08.jpg": "d23a0d3302b285d81e63bcf2e2d75601066eb7ceba45e6d954f27d2fde12f810"
+  },
+  "parent": null,
+  "manifest": "13d1931b6e9d23afb78f845b38cfc76a586f97126a123cc483c69e937918167e"
+}
