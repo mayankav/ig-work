@@ -1,0 +1,54 @@
+{
+  "format": "story",
+  "topic": "adult life",
+  "person": "an old roommate",
+  "shape": "two people in an ordinary moment; one finally says the thing they never said",
+  "slides": [
+    {
+      "text": "we were splitting a cheap cheese pizza off the box on the rug at eight. \"i have to tell you something about our first winter,\" you said, staring down at your napkin.",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "that was the winter you worked the early shift, and my bank account had four pounds in it for three weeks straight.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "so every friday you dropped your keys in the bowl by the door and swore you were too tired to go out.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "but you were twenty-two, and your phone kept buzzing on the coffee table with everyone heading to the pub.",
+      "mood": "sad",
+      "pose": "phone_down"
+    },
+    {
+      "text": "so we stayed on the sofa in our thick socks, splitting a bag of microwave popcorn in the dark.",
+      "mood": "calm",
+      "pose": "serene"
+    },
+    {
+      "text": "but you just looked down at the cardboard lid tonight, rolling your napkin into a tight little ball. \"i was never tired on fridays,\" you said.",
+      "mood": "warm",
+      "pose": "head_tilt"
+    },
+    {
+      "text": "\"[[i just wasn't going to leave you]] sitting in that cold flat by yourself with four pounds.\"",
+      "mood": "warm",
+      "pose": "hoof_on_chest"
+    }
+  ],
+  "caption": "you split the electric bill, the cheap dish soap, and the two mismatched mugs from the charity shop.\nsome people carried you through your twenties without ever calling it a favor.\nsend this to the roommate who always left the kettle on for you after a late shift.\n\n#roommates #firstapartment #twenties",
+  "alt": "a story about an old roommate who admitted years later why they stayed in on friday nights.",
+  "hook_options": [
+    "we were splitting a cheap cheese pizza off the box on the rug at eight.",
+    "you looked up from scraping burnt toast over the sink on a sunday morning.",
+    "we were sitting between two stacks of taped boxes in the hallway at midnight."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-07_0800",
+  "created_at": "2026-12-07T02:31:57Z",
+  "slug": "20261207_0231_we-were-splitting-a-cheap-cheese"
+}
