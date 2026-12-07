@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "siblings",
+  "person": "an older sibling",
+  "shape": "a specific, lasting good thing a lucky person has, then a two- or three-word verdict",
+  "slides": [
+    {
+      "text": "an older sibling who always walked on the road side of the kerb is [[quiet luck]].",
+      "mood": "wistful",
+      "pose": "walking"
+    }
+  ],
+  "caption": "they never made a point of it or asked for thanks.\nyou just grew up walking on the inside of the pavement.\nsend this to the older sister who kept you on the safe side.",
+  "alt": "a slide with all lowercase text reading: an older sibling who always walked on the road side of the kerb is quiet luck.",
+  "hook_options": [
+    "an older sibling who always walked on the road side of the kerb is [[quiet luck]].",
+    "growing up with an older sister who stepped into the puddle first is [[unearned luck]].",
+    "an older brother who gave you the window seat on every long drive: [[quiet gold]]."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-07_2000",
+  "created_at": "2026-12-07T14:35:15Z",
+  "slug": "20261207_1435_an-older-sibling-who-always-walked",
+  "reel": {
+    "seconds": 8.4,
+    "tune": "wistful"
+  }
+}
