@@ -18,13 +18,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcd6 Story \u00b7 adult life \u00b7 7 slides\n\n<b>\u201cwe were splitting a cheap cheese pizza off the box on the rug at eight. \"i have to tell you something about our first winter,\" you said, staring down at your napkin.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. we were splitting a cheap cheese pizza off the box on the rug at eight. \"i have to tell you something about our first winter,\" you said, staring down at your napkin.\n2. that was the winter you worked the early shift, and my bank account had four pounds in it for three weeks straight.\n3. so every friday you dropped your keys in the bowl by the door and swore you were too tired to go out.\n4. but you were twenty-two, and your phone kept buzzing on the coffee table with everyone heading to the pub.\n5. so we stayed on the sofa in our thick socks, splitting a bag of microwave popcorn in the dark.\n6. but you just looked down at the cardboard lid tonight, rolling your napkin into a tight little ball. \"i was never tired on fridays,\" you said.\n7. \"i just wasn't going to leave you sitting in that cold flat by yourself with four pounds.\"</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>you split the electric bill, the cheap dish soap, and the two mismatched mugs from the charity shop.\nsome people carried you through your twenties without ever calling it a favor.\nsend this to the roommate who always left the kettle on for you after a late shift.\n\n#roommates #firstapartment #twenties</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>f5e2c33d84cec759</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1796614811698,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1172,
   "delivered_at": 1796611211664,
-  "deadline": 1796614811664
+  "deadline": 1796614811664,
+  "action": {
+    "id": "rv-f5e2c33d84cec759-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1796615413151
+  },
+  "claimed": false,
+  "claim_expires": 1796617272283,
+  "result": {
+    "action_id": "rv-f5e2c33d84cec759-timeout",
+    "state": "published",
+    "media_id": "18132741385873467",
+    "token": "f5e2c33d84cec759"
+  }
 }
