@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "school days",
+  "person": "a favourite teacher",
+  "shape": "a small everyday annoyance someone causes now, seen from the day it stops",
+  "slides": [
+    {
+      "text": "you spent all autumn complaining about her red ink down your margins, until the week [[nobody read your pages]].",
+      "mood": "calm",
+      "pose": "reading"
+    }
+  ],
+  "caption": "a good teacher always stayed five minutes late to hand back your work.\nthey were the first person who expected big things from you.\nsend this to the friend who sat next to you in double english.\n\n#childhoodmemories #schoolmemories #teacher #schooldays",
+  "alt": "A text slide with a small green donkey wearing glasses while reading an open book. The text reads: you spent all autumn complaining about her red ink down your margins, until the week nobody read your pages.",
+  "hook_options": [
+    "you spent all autumn complaining about her red ink down your margins",
+    "you spent three terms complaining about his red pen down the margins",
+    "you hated rewriting page three every time she circled your mistakes in red"
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-08_2000",
+  "created_at": "2026-12-08T14:31:33Z",
+  "slug": "20261208_1431_you-spent-all-autumn-complaining-about",
+  "reel": {
+    "seconds": 9.6,
+    "tune": "calm"
+  }
+}
