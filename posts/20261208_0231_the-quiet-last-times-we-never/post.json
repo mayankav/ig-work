@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "friendship",
+  "person": "a friend you drifted from",
+  "shape": "last times you didn't know were the last time",
+  "slides": [
+    {
+      "text": "the quiet last times we never knew were happening",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "leaving your grey hoodie on the back of their chair, sure you would pick it up on saturday.",
+      "mood": "sad",
+      "pose": "leaning_on"
+    },
+    {
+      "text": "shouting call me when you get in across the car park, expecting to stay up until two.",
+      "mood": "warm",
+      "pose": "waving"
+    },
+    {
+      "text": "sitting on the brick wall at four with two cold drinks, talking over each other because time felt endless.",
+      "mood": "calm",
+      "pose": "sitting_ledge"
+    },
+    {
+      "text": "sending a voice note from the supermarket aisle about soup, back when [[every silly detail]] belonged to them.",
+      "mood": "warm",
+      "pose": "phone_call"
+    },
+    {
+      "text": "staying in the diner booth until midnight, never taking a picture because you thought there would be thousands.",
+      "mood": "wistful",
+      "pose": "knowing_look"
+    },
+    {
+      "text": "hugging by the bus stop at six and saying [[see you next week]], before life quietly pulled your paths apart.",
+      "mood": "wistful",
+      "pose": "glancing_back"
+    },
+    {
+      "text": "save this for an evening when you want to remember how easy it used to be.",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "we rarely notice when a good chapter is quietly closing.\nwe just put our coat on and keep moving.\nsave this for a quiet evening when you miss an old friend.\n\n#friendshipquotes #bestfriendquotes #childhoodfriends #longdistancefriendship",
+  "alt": "An eight-slide post featuring a small green donkey reflecting on the quiet, unnoticed final moments before drifting away from a close friend.",
+  "hook_options": [
+    "the quiet last times we never knew were happening",
+    "the ordinary days that were secretly our final ones",
+    "the last time we said see you tomorrow"
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-08_0800",
+  "created_at": "2026-12-08T02:31:14Z",
+  "slug": "20261208_0231_the-quiet-last-times-we-never"
+}
