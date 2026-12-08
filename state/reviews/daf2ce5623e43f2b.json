@@ -19,13 +19,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcda List \u00b7 friendship \u00b7 8 slides\n\n<b>\u201cthe quiet last times we never knew were happening\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. the quiet last times we never knew were happening\n2. leaving your grey hoodie on the back of their chair, sure you would pick it up on saturday.\n3. shouting call me when you get in across the car park, expecting to stay up until two.\n4. sitting on the brick wall at four with two cold drinks, talking over each other because time felt endless.\n5. sending a voice note from the supermarket aisle about soup, back when every silly detail belonged to them.\n6. staying in the diner booth until midnight, never taking a picture because you thought there would be thousands.\n7. hugging by the bus stop at six and saying see you next week, before life quietly pulled your paths apart.\n8. save this for an evening when you want to remember how easy it used to be.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>we rarely notice when a good chapter is quietly closing.\nwe just put our coat on and keep moving.\nsave this for a quiet evening when you miss an old friend.\n\n#friendshipquotes #bestfriendquotes #childhoodfriends #longdistancefriendship</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>daf2ce5623e43f2b</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1796701603650,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1185,
   "delivered_at": 1796698003592,
-  "deadline": 1796701603592
+  "deadline": 1796701603592,
+  "action": {
+    "id": "rv-daf2ce5623e43f2b-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1796702204958
+  },
+  "claimed": false,
+  "claim_expires": 1796704061647,
+  "result": {
+    "action_id": "rv-daf2ce5623e43f2b-timeout",
+    "state": "published",
+    "media_id": "18113634808933395",
+    "token": "daf2ce5623e43f2b"
+  }
 }
