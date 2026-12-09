@@ -19,13 +19,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcd6 Story \u00b7 kindness \u00b7 8 slides\n\n<b>\u201cevery saturday at the checkout, mum kept a five-pound note pressed flat in her palm, watching the basket ahead of us.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. every saturday at the checkout, mum kept a five-pound note pressed flat in her palm, watching the basket ahead of us.\n2. so i asked why she never tucked it away in her purse with the coins.\n3. but she just smoothed the paper against her coat and said someone might come up short.\n4. so i spent twenty years thinking it was just an odd habit of hers, like locking the back gate twice before dark.\n5. but last sunday i found an old receipt from 1994 inside her tin of buttons, stamped void.\n6. so she finally told me about standing in aisle four with forty pence, trying to slide the tin of baby milk back.\n7. but a stranger in a damp mac had stepped past her, laid five pounds on the counter, and walked out into the rain.\n8. she spent thirty years holding that note, just waiting to pay that stranger back.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>you never forget the person who saw you struggling and made it feel small.\nmum carried that two-minute grace in her pocket for half a lifetime.\nsend this to someone who always pays the quiet things forward.\n\n#kindnessmatters #kindnessquotes #randomactsofkindness</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>b7d5bf7f44c27ad6</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1796787565659,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1198,
   "delivered_at": 1796783965584,
-  "deadline": 1796787565584
+  "deadline": 1796787565584,
+  "action": {
+    "id": "rv-b7d5bf7f44c27ad6-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1796788167690
+  },
+  "claimed": false,
+  "claim_expires": 1796790007614,
+  "result": {
+    "action_id": "rv-b7d5bf7f44c27ad6-timeout",
+    "state": "published",
+    "media_id": "17895813549457712",
+    "token": "b7d5bf7f44c27ad6"
+  }
 }
