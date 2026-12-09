@@ -1,0 +1,59 @@
+{
+  "format": "story",
+  "topic": "kindness",
+  "person": "a stranger who was kind",
+  "shape": "a parent's odd habit that the child only understands years later",
+  "slides": [
+    {
+      "text": "every saturday at the checkout, mum kept a five-pound note pressed flat in her palm, watching the basket ahead of us.",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "so i asked why she never tucked it away in her purse with the coins.",
+      "mood": "warm",
+      "pose": "head_tilt"
+    },
+    {
+      "text": "but she just smoothed the paper against her coat and said someone might come up short.",
+      "mood": "calm",
+      "pose": "serene"
+    },
+    {
+      "text": "so i spent twenty years thinking it was just an odd habit of hers, like locking the back gate twice before dark.",
+      "mood": "wistful",
+      "pose": "pondering"
+    },
+    {
+      "text": "but last sunday i found an old receipt from 1994 inside her tin of buttons, stamped void.",
+      "mood": "warm",
+      "pose": "holding_note"
+    },
+    {
+      "text": "so she finally told me about standing in aisle four with forty pence, trying to slide the tin of baby milk back.",
+      "mood": "sad",
+      "pose": "hands_behind_back"
+    },
+    {
+      "text": "but a stranger in a damp mac had stepped past her, laid five pounds on the counter, and walked out into the rain.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "[[she spent thirty years holding that note]], just waiting to pay that stranger back.",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "you never forget the person who saw you struggling and made it feel small.\nmum carried that two-minute grace in her pocket for half a lifetime.\nsend this to someone who always pays the quiet things forward.\n\n#kindnessmatters #kindnessquotes #randomactsofkindness",
+  "alt": "a story about a mother who always kept cash ready at the checkout because a stranger once paid for her groceries when she was short.",
+  "hook_options": [
+    "every saturday at the checkout, mum kept a five-pound note pressed flat in her palm, watching the basket ahead of us.",
+    "for twenty years, mum always stood at the till with a five-pound note ready before the cashier even started scanning.",
+    "i grew up watching mum stand at the checkout with five pounds in her palm, waiting for someone to come up short."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-09_0800",
+  "created_at": "2026-12-09T02:31:40Z",
+  "slug": "20261209_0231_every-saturday-at-the-checkout-mum"
+}
