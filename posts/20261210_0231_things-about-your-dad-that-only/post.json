@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "parents",
+  "person": "dad",
+  "shape": "things you only understand after a certain age or a certain life change",
+  "slides": [
+    {
+      "text": "things about your dad that only make sense now",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "sitting in the car in the driveway for ten minutes after work, just staring ahead before walking through the front door.",
+      "mood": "wistful",
+      "pose": "pondering"
+    },
+    {
+      "text": "walking three steps behind everyone in the dark car park, keeping all of you right in front of him.",
+      "mood": "wistful",
+      "pose": "looking_far"
+    },
+    {
+      "text": "always taking the wobbly wooden stool at the kitchen counter, leaving the good chairs for the rest of the house.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "scraping the thick ice off your windscreen at six in the morning, so you never had to sit waiting in the freezing cold.",
+      "mood": "calm",
+      "pose": "wiping_hands"
+    },
+    {
+      "text": "spending forty minutes fixing a twenty-year-old lawnmower with wire, rather than buying a new one from the shop.",
+      "mood": "wistful",
+      "pose": "knowing_look"
+    },
+    {
+      "text": "wearing the exact same scuffed work boots for five winters, so you could have [[brand new shoes every september]].",
+      "mood": "warm",
+      "pose": "hoof_on_chest"
+    },
+    {
+      "text": "save this for an evening when you catch yourself doing the exact same things in your own home.",
+      "mood": "warm",
+      "pose": "holding_heart"
+    }
+  ],
+  "caption": "you spend half your youth thinking dad had stubborn, quiet habits.\nthen one day you sit in your own parked car after work and understand every single one.\nsave this for the day you realise you turned into him.\n\n#dad #dadquotes #fatherdaughter #fatherson",
+  "alt": "a carousel post listing the quiet, protective habits of fathers that only make sense once you grow up.",
+  "hook_options": [
+    "things about your dad that only make sense now",
+    "the quiet things your dad did that make sense later",
+    "habits you watched your dad have until you grew up"
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-10_0800",
+  "created_at": "2026-12-10T02:31:33Z",
+  "slug": "20261210_0231_things-about-your-dad-that-only"
+}
