@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "friendship",
+  "person": "a best friend from school",
+  "shape": "nobody talks about a small, true feeling everyone has had",
+  "slides": [
+    {
+      "text": "nobody talks about how you still remember [[their landline number from year seven]], long after the house was sold.",
+      "mood": "warm",
+      "pose": "phone_call"
+    }
+  ],
+  "caption": "the seven digits written on the back of your exercise book.\nsome numbers never leave your head.\nsend this to your best friend who used to answer on the second ring.",
+  "alt": "A single slide showing a green donkey holding a phone to its ear, with text that reads: nobody talks about how you still remember their landline number from year seven, long after the house was sold.",
+  "hook_options": [
+    "nobody talks about how you still remember their landline number from year seven, long after the house was sold.",
+    "nobody talks about how you still look for their yellow bike outside the corner shop at four.",
+    "nobody talks about how you still save the seat by the window out of habit, twenty years later."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-10_2000",
+  "created_at": "2026-12-10T14:31:51Z",
+  "slug": "20261210_1431_nobody-talks-about-how-you-still",
+  "reel": {
+    "seconds": 9.6,
+    "tune": "warm"
+  }
+}
