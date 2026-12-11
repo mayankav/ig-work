@@ -1,0 +1,54 @@
+{
+  "format": "story",
+  "topic": "growing up",
+  "person": "your younger self",
+  "shape": "a parent's odd habit that the child only understands years later",
+  "slides": [
+    {
+      "text": "i spent three winters convinced my mum couldn't divide forty-eight by six.",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "so every night at eight she would pull up a wooden chair at the dining table, holding a blank notepad.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "but she would just wait with her pencil, asking me to explain the exact same fraction one more time.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "so i would huff and tap the lined paper with a yellow ruler, feeling like the cleverest person in the house.",
+      "mood": "wise",
+      "pose": "explaining"
+    },
+    {
+      "text": "but last month we cleared out the wooden bureau in the hall, and found her 1979 college certificate in advanced maths.",
+      "mood": "wise",
+      "pose": "realising"
+    },
+    {
+      "text": "so i sat on the bottom step and asked why she had sat through three years of my fractions.",
+      "mood": "wistful",
+      "pose": "pondering"
+    },
+    {
+      "text": "\"you used to come in from school looking so small,\" she said. \"i just wanted you to have [[twenty minutes of being the clever one]].\"",
+      "mood": "warm",
+      "pose": "hoof_on_chest"
+    }
+  ],
+  "caption": "school has a quiet way of wearing you down by three in the afternoon.\nmum knew the answer the entire time, but she let me be the expert anyway.\nsend this to your mum if she still asks you how to work the television just to hear you explain it.\n\n#growingup #childhoodmemories #motherhood",
+  "alt": "a 7-slide story about finding a mother's old advanced maths certificate years after she spent every evening asking her child to explain simple fractions.",
+  "hook_options": [
+    "i spent three winters convinced my mum couldn't divide forty-eight by six.",
+    "mum made me teach her eighth-grade maths at the dining table every night for three years.",
+    "every night after tea, mum would pull up a chair and ask me to explain my fractions to her."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-11_0800",
+  "created_at": "2026-12-11T02:31:27Z",
+  "slug": "20261211_0231_i-spent-three-winters-convinced-my"
+}
