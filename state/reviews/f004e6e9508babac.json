@@ -12,13 +12,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcac One-liner \u00b7 siblings \u00b7 \ud83c\udfac Reel, 10s, warm tune\n\n<b>\u201csomeone two years older who left their bedroom door cracked open two inches whenever the house was loud. steady shelter.\u201d</b>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>you never had to explain why you were sitting on their rug doing your homework.\nmy older sister just turned the radio down and kept her lamp on until ten.\nsend this to the person whose room was always safe to walk into.\n\n#oldersiblings #siblinglove #growingupwithsiblings #sisterlove</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>f004e6e9508babac</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797004044387,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1217,
   "delivered_at": 1797000444311,
-  "deadline": 1797004044311
+  "deadline": 1797004044311,
+  "action": {
+    "id": "rv-f004e6e9508babac-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797004645724
+  },
+  "claimed": false,
+  "claim_expires": 1797006501737,
+  "result": {
+    "action_id": "rv-f004e6e9508babac-timeout",
+    "state": "published",
+    "media_id": "18134969983879540",
+    "token": "f004e6e9508babac"
+  }
 }
