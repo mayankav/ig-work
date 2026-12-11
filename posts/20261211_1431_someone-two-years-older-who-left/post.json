@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "siblings",
+  "person": "an older sibling",
+  "shape": "a specific, lasting good thing a lucky person has, then a two- or three-word verdict",
+  "slides": [
+    {
+      "text": "someone two years older who left their bedroom door cracked open two inches whenever the house was loud. [[steady shelter]].",
+      "mood": "warm",
+      "pose": "hoof_on_chest"
+    }
+  ],
+  "caption": "you never had to explain why you were sitting on their rug doing your homework.\nmy older sister just turned the radio down and kept her lamp on until ten.\nsend this to the person whose room was always safe to walk into.\n\n#oldersiblings #siblinglove #growingupwithsiblings #sisterlove",
+  "alt": "a small green donkey with a hoof on its chest stands beside lowercase text about an older sibling leaving their bedroom door open.",
+  "hook_options": [
+    "someone two years older who left their bedroom door cracked open two inches whenever the house was loud. [[steady shelter]].",
+    "having someone down the hall who took the blame for the cracked kitchen tile twenty years ago. [[lifetime cover]].",
+    "a hand-me-down coat with a five-pound note tucked in the pocket before the morning bus. [[quiet fortune]]."
+  ],
+  "model": "gemini-3.7-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-11_2000",
+  "created_at": "2026-12-11T14:31:24Z",
+  "slug": "20261211_1431_someone-two-years-older-who-left",
+  "reel": {
+    "seconds": 10.0,
+    "tune": "warm"
+  }
+}
