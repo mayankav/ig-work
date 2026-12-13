@@ -1,0 +1,54 @@
+{
+  "format": "story",
+  "topic": "nostalgia",
+  "person": "a cousin you grew up with",
+  "shape": "the first time you look after someone who used to look after you, in one small everyday way",
+  "slides": [
+    {
+      "text": "for ten summers at nan's, my cousin ran to the front door every time someone knocked, telling me to stay in the kitchen.",
+      "mood": "invite",
+      "pose": "beckoning"
+    },
+    {
+      "text": "so i stayed on the floor eating cold toast, convinced they just liked playing the grownup.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "but they were only eleven, standing on the doormat with their chin up, facing whoever was outside.",
+      "mood": "wistful",
+      "pose": "pondering"
+    },
+    {
+      "text": "we grew up, moved two hours apart, and became the cousins who only swap voice notes twice a year.",
+      "mood": "wistful",
+      "pose": "glancing_back"
+    },
+    {
+      "text": "but last night they came round at ten after a rough week, sitting on my kitchen stool with their coat buttoned crooked.",
+      "mood": "tired",
+      "pose": "floor_slumped"
+    },
+    {
+      "text": "so when the buzzer rattled twenty minutes later, they reached for the latch on pure reflex.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "i stepped past them, opened the door, and said, \"[[stay in the kitchen]]. i've got this one.\"",
+      "mood": "warm",
+      "pose": "hoof_on_chest"
+    }
+  ],
+  "caption": "they spent half their childhood being brave ten minutes before they were ready, just so you wouldn't have to be.\nit takes twenty years to notice how heavy that was.\nsend this to the cousin who always answered the door first.\n\n#childhoodmemories #nostalgia #grandmashouse #growinguptogether",
+  "alt": "A seven-slide story about an older cousin who always guarded the door at grandma's house, and the night you finally tell them to stay in the kitchen.",
+  "hook_options": [
+    "for ten summers at nan's, my cousin ran to the front door every time someone knocked, telling me to stay in the kitchen.",
+    "my cousin was only eleven when they started making me stay in the kitchen every time nan's doorbell rang.",
+    "for ten summers at nan's house, i thought my cousin just liked answering the front door."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-13_0800",
+  "created_at": "2026-12-13T02:31:28Z",
+  "slug": "20261213_0231_for-ten-summers-at-nan-s"
+}
