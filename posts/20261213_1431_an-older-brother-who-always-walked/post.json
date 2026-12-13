@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "siblings",
+  "person": "an older sibling",
+  "shape": "a specific, lasting good thing a lucky person has, then a two- or three-word verdict",
+  "slides": [
+    {
+      "text": "an older brother who always walked on the road side of the pavement. [[unfair advantage]].",
+      "mood": "wistful",
+      "pose": "knowing_look"
+    }
+  ],
+  "caption": "they never made a big deal out of it.\nyou just grew up thinking puddles never splashed your way.\nsend this to the older brother who still shifts to the traffic side without thinking.\n\n#siblings #siblinglove #oldersiblings #brotherandsister",
+  "alt": "A small green donkey giving a knowing look next to text about an older brother walking on the road side of the pavement.",
+  "hook_options": [
+    "an older brother who always walked on the road side of the pavement. unfair advantage.",
+    "an older sister who always took the traffic side on the walk home. unfair advantage.",
+    "an older brother who stepped into the gutter so you got the dry pavement. unfair advantage."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-13_2000",
+  "created_at": "2026-12-13T14:31:33Z",
+  "slug": "20261213_1431_an-older-brother-who-always-walked",
+  "reel": {
+    "seconds": 8.0,
+    "tune": "wistful"
+  }
+}
