@@ -18,13 +18,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcd6 Story \u00b7 nostalgia \u00b7 7 slides\n\n<b>\u201cfor ten summers at nan's, my cousin ran to the front door every time someone knocked, telling me to stay in the kitchen.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. for ten summers at nan's, my cousin ran to the front door every time someone knocked, telling me to stay in the kitchen.\n2. so i stayed on the floor eating cold toast, convinced they just liked playing the grownup.\n3. but they were only eleven, standing on the doormat with their chin up, facing whoever was outside.\n4. we grew up, moved two hours apart, and became the cousins who only swap voice notes twice a year.\n5. but last night they came round at ten after a rough week, sitting on my kitchen stool with their coat buttoned crooked.\n6. so when the buzzer rattled twenty minutes later, they reached for the latch on pure reflex.\n7. i stepped past them, opened the door, and said, \"stay in the kitchen. i've got this one.\"</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>they spent half their childhood being brave ten minutes before they were ready, just so you wouldn't have to be.\nit takes twenty years to notice how heavy that was.\nsend this to the cousin who always answered the door first.\n\n#childhoodmemories #nostalgia #grandmashouse #growinguptogether</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>c2f487d2764e51f0</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797132905589,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1239,
   "delivered_at": 1797129305526,
-  "deadline": 1797132905526
+  "deadline": 1797132905526,
+  "action": {
+    "id": "rv-c2f487d2764e51f0-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797133506817
+  },
+  "claimed": false,
+  "claim_expires": 1797135353740,
+  "result": {
+    "action_id": "rv-c2f487d2764e51f0-timeout",
+    "state": "published",
+    "media_id": "17903062068395980",
+    "token": "c2f487d2764e51f0"
+  }
 }
