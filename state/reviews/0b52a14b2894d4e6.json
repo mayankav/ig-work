@@ -19,13 +19,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcda List \u00b7 family \u00b7 8 slides\n\n<b>\u201crare people whose houses never asked you to grow up\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. rare people whose houses never asked you to grow up\n2. putting the kettle on the stove the minute gravel crunched outside, before you even tapped on the glass.\n3. keeping your crayon drawing taped flat inside the dark pantry cupboard, long after you turned thirty.\n4. peeling an apple with a paring knife, handing you the clean slices and eating only the peel.\n5. tucking a hot water bottle under the blankets an hour before you came up to sleep.\n6. warming your coat over the hall radiator so it was hot right when you had to leave.\n7. standing out by the wooden gate in slippers in november, watching until you turned the far corner.\n8. save this for an afternoon when you miss the quiet smell of her hallway.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>grandma's kitchen was the one place where nobody cared what kind of week you had.\nyou were just warm, fed, and twelve years old for another hour.\nsave this for an afternoon when you miss that hallway.\n\n#grandma #grandparents #grandmashouse</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>0b52a14b2894d4e6</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797219358675,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1252,
   "delivered_at": 1797215758644,
-  "deadline": 1797219358644
+  "deadline": 1797219358644,
+  "action": {
+    "id": "rv-0b52a14b2894d4e6-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797219959920
+  },
+  "claimed": false,
+  "claim_expires": 1797221812149,
+  "result": {
+    "action_id": "rv-0b52a14b2894d4e6-timeout",
+    "state": "published",
+    "media_id": "18124326547978585",
+    "token": "0b52a14b2894d4e6"
+  }
 }
