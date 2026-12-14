@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "family",
+  "person": "a grandparent",
+  "shape": "rare kinds of people, and why you should keep them close",
+  "slides": [
+    {
+      "text": "rare people whose houses never asked you to grow up",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "putting the kettle on the stove the minute gravel crunched outside, [[before you even tapped]] on the glass.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "keeping your crayon drawing taped flat inside the dark pantry cupboard, long after you turned thirty.",
+      "mood": "warm",
+      "pose": "holding_note"
+    },
+    {
+      "text": "peeling an apple with a paring knife, handing you the clean slices and eating only the peel.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "tucking a hot water bottle under the blankets an hour before you came up to sleep.",
+      "mood": "calm",
+      "pose": "serene"
+    },
+    {
+      "text": "warming your coat over the hall radiator so it was hot right when you had to leave.",
+      "mood": "calm",
+      "pose": "relieved"
+    },
+    {
+      "text": "standing out by the wooden gate in slippers in november, [[watching until you]] turned the far corner.",
+      "mood": "wistful",
+      "pose": "looking_far"
+    },
+    {
+      "text": "save this for an afternoon when you miss the quiet smell of her hallway.",
+      "mood": "warm",
+      "pose": "holding_heart"
+    }
+  ],
+  "caption": "grandma's kitchen was the one place where nobody cared what kind of week you had.\nyou were just warm, fed, and twelve years old for another hour.\nsave this for an afternoon when you miss that hallway.\n\n#grandma #grandparents #grandmashouse",
+  "alt": "a list of the quiet everyday habits of a grandparent that made their home feel completely safe.",
+  "hook_options": [
+    "rare people whose houses never asked you to grow up",
+    "the quiet kind of home where you never had to explain yourself",
+    "rare people who kept an entire house waiting just for you"
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-14_0800",
+  "created_at": "2026-12-14T02:31:54Z",
+  "slug": "20261214_0231_rare-people-whose-houses-never-asked"
+}
