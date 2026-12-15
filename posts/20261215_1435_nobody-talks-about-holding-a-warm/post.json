@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "being kind to yourself",
+  "person": "yourself, on a hard week",
+  "shape": "nobody talks about a small, true feeling everyone has had",
+  "slides": [
+    {
+      "text": "nobody talks about holding a warm mug at midnight, wondering if tomorrow will be kinder",
+      "mood": "warm",
+      "pose": "warm_mug"
+    }
+  ],
+  "caption": "the night feels endless, but the steam still rises\ni've found the mug holds more than coffee for myself\nit reminds me that small heat can outlast big worries\nsend this to the friend who always leaves their cup on the desk till sunrise\n\n#selflovequotes #bekindtoyourself",
+  "alt": "a small green donkey holding a warm mug, eyes closed, with text about holding a mug at midnight and wondering about tomorrow",
+  "hook_options": [
+    "nobody talks about holding a warm mug at midnight, wondering if tomorrow will be kinder",
+    "nobody talks about staring at the kitchen window at three, feeling both stuck and safe",
+    "nobody talks about the quiet hum of the fridge at one, when the day feels too heavy"
+  ],
+  "model": "gemini-3.8-flash + edit by openai/gpt-oss-120b",
+  "slot": "2026-12-15_2000",
+  "created_at": "2026-12-15T14:35:19Z",
+  "slug": "20261215_1435_nobody-talks-about-holding-a-warm",
+  "reel": {
+    "seconds": 8.0,
+    "tune": "warm"
+  }
+}
