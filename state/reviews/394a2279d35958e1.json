@@ -18,13 +18,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcd6 Story \u00b7 friendship \u00b7 7 slides\n\n<b>\u201cfor three years, my dad swore your bicycle brakes were dangerously loose every friday.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. for three years, my dad swore your bicycle brakes were dangerously loose every friday.\n2. so he would take twenty minutes in the shed turning the exact same silver bolt.\n3. but while he wiped the chain, he always slid two slices of thick toast across the bench to you.\n4. so i kicked the wooden doorframe and complained we were losing the afternoon, while you sat on an overturned crate.\n5. we finished year eleven, left the town, and forgot about the shed.\n6. but last winter i asked why he spent three years fiddling with brakes that were never broken.\n7. he said your kitchen was dark until eight on fridays. he just wanted you to have somewhere warm to sit.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>dad never once mentioned it to either of us back then.\nsome houses quietly looked out for your best friend without ever making a fuss.\nsend this to the friend who used to walk into your kitchen without knocking.\n\n#friendshipquotes #bestfriendquotes #childhoodfriends #longdistancefriendship</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>394a2279d35958e1</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797305703345,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1262,
   "delivered_at": 1797302103308,
-  "deadline": 1797305703308
+  "deadline": 1797305703308,
+  "action": {
+    "id": "rv-394a2279d35958e1-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797306304480
+  },
+  "claimed": false,
+  "claim_expires": 1797308183784,
+  "result": {
+    "action_id": "rv-394a2279d35958e1-timeout",
+    "state": "published",
+    "media_id": "18093497597274517",
+    "token": "394a2279d35958e1"
+  }
 }
