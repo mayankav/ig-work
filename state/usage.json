@@ -1,11 +1,7 @@
 {
-  "gemini_day": "2026-12-13",
+  "gemini_day": "2026-12-14",
   "gemini": {
     "gemini-3.8-flash \u00b7 key 1": {
-      "used": 6,
-      "empty": false
-    },
-    "gemini-3.8-flash \u00b7 key 2": {
       "used": 2,
       "empty": false
     }

@@ -1,0 +1,54 @@
+{
+  "format": "story",
+  "topic": "friendship",
+  "person": "a best friend from school",
+  "shape": "a parent's odd habit that the child only understands years later",
+  "slides": [
+    {
+      "text": "for three years, my dad swore your bicycle brakes were dangerously loose every friday.",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "so he would take twenty minutes in the shed turning the exact same silver bolt.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "but while he wiped the chain, he always slid two slices of thick toast across the bench to you.",
+      "mood": "warm",
+      "pose": "offering"
+    },
+    {
+      "text": "so i kicked the wooden doorframe and complained we were losing the afternoon, while you sat on an overturned crate.",
+      "mood": "wistful",
+      "pose": "arms_crossed_waiting"
+    },
+    {
+      "text": "we finished year eleven, left the town, and forgot about the shed.",
+      "mood": "wistful",
+      "pose": "walking"
+    },
+    {
+      "text": "but last winter i asked why he spent three years fiddling with brakes that were never broken.",
+      "mood": "wistful",
+      "pose": "pondering"
+    },
+    {
+      "text": "he said your kitchen was dark until eight on fridays. [[he just wanted you to have somewhere warm to sit]].",
+      "mood": "warm",
+      "pose": "hoof_on_chest"
+    }
+  ],
+  "caption": "dad never once mentioned it to either of us back then.\nsome houses quietly looked out for your best friend without ever making a fuss.\nsend this to the friend who used to walk into your kitchen without knocking.\n\n#friendshipquotes #bestfriendquotes #childhoodfriends #longdistancefriendship",
+  "alt": "a story about a dad who spent three years pretending a friend's bicycle was broken on fridays, just to keep them somewhere warm until evening.",
+  "hook_options": [
+    "for three years, my dad swore your bicycle brakes were dangerously loose every friday.",
+    "every friday at four, my dad insisted on checking the cables on your bicycle.",
+    "i spent three years thinking my dad was just terrible at fixing your bicycle."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-15_0800",
+  "created_at": "2026-12-15T02:31:33Z",
+  "slug": "20261215_0231_for-three-years-my-dad-swore"
+}
