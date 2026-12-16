@@ -19,13 +19,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcda List \u00b7 being kind to yourself \u00b7 8 slides\n\n<b>\u201cthings that feel like home even when you are far away\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. things that feel like home even when you are far away\n2. draping your winter coat over the kitchen chair, so the whole empty corner smells like you.\n3. buying the cheap tin of baked beans you ate as a kid, even when the corner shop sells five fancier ones.\n4. leaving the small lamp by the toaster switched on, so you never walk into pitch black at midnight.\n5. sitting flat on the rug with your back against the skirting board, waiting for the day to drop out of you.\n6. splashing cold tap water on your face three times, washing off eight hours of pretending you had it sorted.\n7. kicking your wet trainers off at the door and letting your shoulders drop for the first time since eight in the morning.\n8. save this for an evening in an unfamiliar room, when you just need to know you are alright.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>you do not have to carry an entire new city just because your name is on the lease.\nsome weeks are only about making the bed and getting through to saturday.\nsave this for a quiet night when the ceiling feels a little too high.\n\n#selflovequotes #bekindtoyourself #livingalone</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>09c195b4c1b1efbd</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797392014936,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1276,
   "delivered_at": 1797388414854,
-  "deadline": 1797392014854
+  "deadline": 1797392014854,
+  "action": {
+    "id": "rv-09c195b4c1b1efbd-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797392616212
+  },
+  "claimed": false,
+  "claim_expires": 1797394471950,
+  "result": {
+    "action_id": "rv-09c195b4c1b1efbd-timeout",
+    "state": "published",
+    "media_id": "18400429378207340",
+    "token": "09c195b4c1b1efbd"
+  }
 }
