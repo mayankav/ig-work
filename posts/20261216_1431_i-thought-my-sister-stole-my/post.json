@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "siblings",
+  "person": "a sister",
+  "shape": "an everyday thing everyone thinks they already understand, seen new through one small moment most people have lived",
+  "slides": [
+    {
+      "text": "i thought my sister stole my favourite jumper to annoy me, until [[i found it folded]] at the bottom of her suitcase.",
+      "mood": "warm",
+      "pose": "head_tilt"
+    }
+  ],
+  "caption": "half the arguments in that bedroom were just two people refusing to admit they needed each other.\nshe still has the grey jumper, by the way.\nsend this to your sister who used to take things off your hangers without asking.\n\n#siblings #sisterlove #siblinglove #growingupwithsiblings",
+  "alt": "A single slide post with text reading: i thought my sister stole my favourite jumper to annoy me, until i found it folded at the bottom of her suitcase.",
+  "hook_options": [
+    "i thought my sister stole my favourite jumper to annoy me, until [[i found it folded]] at the bottom of her suitcase.",
+    "i thought my sister took the bottom bunk just to win, until mum said i fell out of bed twice a week.",
+    "i thought my sister borrowed my shirts to stretch them out, until she wore my old denim one on her first day away."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-16_2000",
+  "created_at": "2026-12-16T14:31:47Z",
+  "slug": "20261216_1431_i-thought-my-sister-stole-my",
+  "reel": {
+    "seconds": 10.8,
+    "tune": "warm"
+  }
+}
