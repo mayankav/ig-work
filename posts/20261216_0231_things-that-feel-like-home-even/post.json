@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "being kind to yourself",
+  "person": "yourself, on a hard week",
+  "shape": "things that feel like home, even when you're far from it",
+  "slides": [
+    {
+      "text": "things that feel like home even when you are far away",
+      "mood": "invite",
+      "pose": "point_right"
+    },
+    {
+      "text": "draping your winter coat over the kitchen chair, so the whole empty corner smells like you.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "buying the cheap tin of baked beans you ate as a kid, even when the corner shop sells five fancier ones.",
+      "mood": "tired",
+      "pose": "carrying_bags"
+    },
+    {
+      "text": "leaving the small lamp by the toaster switched on, so you never walk into pitch black at midnight.",
+      "mood": "calm",
+      "pose": "slow_blink"
+    },
+    {
+      "text": "sitting flat on the rug with your back against the skirting board, waiting for the day to drop out of you.",
+      "mood": "sad",
+      "pose": "knees_hugged"
+    },
+    {
+      "text": "splashing cold tap water on your face three times, washing off eight hours of [[pretending you had it sorted]].",
+      "mood": "calm",
+      "pose": "relieved"
+    },
+    {
+      "text": "kicking your wet trainers off at the door and [[letting your shoulders drop]] for the first time since eight in the morning.",
+      "mood": "sad",
+      "pose": "leaning_on"
+    },
+    {
+      "text": "save this for an evening in an unfamiliar room, when you just need to know you are alright.",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "you do not have to carry an entire new city just because your name is on the lease.\nsome weeks are only about making the bed and getting through to saturday.\nsave this for a quiet night when the ceiling feels a little too high.\n\n#selflovequotes #bekindtoyourself #livingalone",
+  "alt": "an eight-slide text list describing small, grounding habits that help a person feel safe and at home in an unfamiliar room during a hard week.",
+  "hook_options": [
+    "things that feel like home even when you are far away",
+    "tiny ways an unfamiliar room starts feeling like home",
+    "small things that make a strange room feel like yours"
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-16_0800",
+  "created_at": "2026-12-16T02:31:59Z",
+  "slug": "20261216_0231_things-that-feel-like-home-even"
+}
