@@ -1,0 +1,49 @@
+{
+  "format": "story",
+  "topic": "friendship",
+  "person": "a best friend from school",
+  "shape": "a parent's odd habit that the child only understands years later",
+  "slides": [
+    {
+      "text": "all through year nine, my mum made you hand over your muddy football shirt the second you walked inside.",
+      "mood": "invite",
+      "pose": "beckoning"
+    },
+    {
+      "text": "so you spent thursday evenings doing homework at our table in my dad's oversized fleece.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "she dried it over the radiator, folded it, and zipped it into your rucksack before you left.",
+      "mood": "calm",
+      "pose": "wiping_hands"
+    },
+    {
+      "text": "i spent that whole year thinking she was just fussy about dirt on the kitchen tiles.",
+      "mood": "wistful",
+      "pose": "pondering"
+    },
+    {
+      "text": "but she never once asked if your hot water was running, or made you say a single word.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "she just made sure [[you never had to wear yesterday's mud on friday morning]].",
+      "mood": "warm",
+      "pose": "hoof_on_chest"
+    }
+  ],
+  "caption": "she never made a speech out of looking after people.\nshe just made sure nobody left our kitchen feeling small.\nsend this to the best friend who used to borrow your clothes on a school night.\n\n#childhoodfriends #bestfriendquotes #friendshipquotes",
+  "alt": "a story about a mum who washed a childhood friend's muddy football shirt every week so they never had to feel embarrassed on friday morning.",
+  "hook_options": [
+    "all through year nine, my mum made you hand over your muddy football shirt the second you walked inside.",
+    "every thursday after school, my mum made you take off your football kit before you sat down.",
+    "my mum had a rule that your muddy football shirt never stayed in your bag past five o'clock."
+  ],
+  "model": "gemini-3.7-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-17_0800",
+  "created_at": "2026-12-17T02:31:34Z",
+  "slug": "20261217_0231_all-through-year-nine-my-mum"
+}
