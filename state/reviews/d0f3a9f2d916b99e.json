@@ -17,13 +17,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcd6 Story \u00b7 friendship \u00b7 6 slides\n\n<b>\u201call through year nine, my mum made you hand over your muddy football shirt the second you walked inside.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. all through year nine, my mum made you hand over your muddy football shirt the second you walked inside.\n2. so you spent thursday evenings doing homework at our table in my dad's oversized fleece.\n3. she dried it over the radiator, folded it, and zipped it into your rucksack before you left.\n4. i spent that whole year thinking she was just fussy about dirt on the kitchen tiles.\n5. but she never once asked if your hot water was running, or made you say a single word.\n6. she just made sure you never had to wear yesterday's mud on friday morning.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>she never made a speech out of looking after people.\nshe just made sure nobody left our kitchen feeling small.\nsend this to the best friend who used to borrow your clothes on a school night.\n\n#childhoodfriends #bestfriendquotes #friendshipquotes</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>d0f3a9f2d916b99e</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797479087303,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1287,
   "delivered_at": 1797475487107,
-  "deadline": 1797479087107
+  "deadline": 1797479087107,
+  "action": {
+    "id": "rv-d0f3a9f2d916b99e-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797479688509
+  },
+  "claimed": false,
+  "claim_expires": 1797481537227,
+  "result": {
+    "action_id": "rv-d0f3a9f2d916b99e-timeout",
+    "state": "published",
+    "media_id": "18494197543128208",
+    "token": "d0f3a9f2d916b99e"
+  }
 }
