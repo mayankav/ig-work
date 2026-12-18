@@ -19,13 +19,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcda List \u00b7 being kind to yourself \u00b7 8 slides\n\n<b>\u201cquiet things you did this week that secretly meant i love you\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. quiet things you did this week that secretly meant i love you\n2. pulling the heavy curtains shut at five, deciding the afternoon was officially finished.\n3. washing just the one bowl and spoon, so tomorrow had something clean waiting on the counter.\n4. buying the ready meal on the walk home, admitting you were too tired to cook.\n5. turning your phone face down on the bedside table at eight, giving yourself back the night.\n6. sitting in the car for seven minutes with the headlights off, waiting for your head to go quiet.\n7. getting into bed at nine on a wednesday, without having to explain yourself to anyone.\n8. save this for the next hard week, when you need proof that you are looking after you.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>most of the care you gave yourself this week didn't look like much from the outside.\nit was just quiet decisions to stop making things harder than they already were.\nyou carried yourself through a long stretch.\nsave this for a tired evening when you need to know you did alright.\n\n#selflovequotes #bekindtoyourself #takecareofyourself</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>4746878f18425acc</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797565051869,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1298,
   "delivered_at": 1797561451587,
-  "deadline": 1797565051587
+  "deadline": 1797565051587,
+  "action": {
+    "id": "rv-4746878f18425acc-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797565653198
+  },
+  "claimed": false,
+  "claim_expires": 1797567505930,
+  "result": {
+    "action_id": "rv-4746878f18425acc-timeout",
+    "state": "published",
+    "media_id": "17952058641365272",
+    "token": "4746878f18425acc"
+  }
 }
