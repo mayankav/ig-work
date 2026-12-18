@@ -12,13 +12,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcac One-liner \u00b7 friendship \u00b7 \ud83c\udfac Reel, 10.8s, wistful tune\n\n<b>\u201ci thought we walked home together because we lived on the same road, until i saw you turn back three streets later.\u201d</b>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>some people have been looking out for you long before you ever knew to ask.\nthey never mentioned the extra three blocks. it was just what you did at three o'clock.\nsend this to the best friend who always waited until your front door closed.\n\n#bestfriendquotes #childhoodfriends #friendshipquotes</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>c8ea3b83518923a4</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797608952596,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1301,
   "delivered_at": 1797605352545,
-  "deadline": 1797608952545
+  "deadline": 1797608952545,
+  "action": {
+    "id": "rv-c8ea3b83518923a4-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797609553842
+  },
+  "claimed": false,
+  "claim_expires": 1797611421077,
+  "result": {
+    "action_id": "rv-c8ea3b83518923a4-timeout",
+    "state": "published",
+    "media_id": "18394014673230976",
+    "token": "c8ea3b83518923a4"
+  }
 }
