@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "friendship",
+  "person": "a best friend from school",
+  "shape": "an everyday thing everyone thinks they already understand, seen new through one small moment most people have lived",
+  "slides": [
+    {
+      "text": "i thought we walked home together because we lived on the same road, until [[i saw you turn back]] three streets later.",
+      "mood": "wistful",
+      "pose": "glancing_back"
+    }
+  ],
+  "caption": "some people have been looking out for you long before you ever knew to ask.\nthey never mentioned the extra three blocks. it was just what you did at three o'clock.\nsend this to the best friend who always waited until your front door closed.\n\n#bestfriendquotes #childhoodfriends #friendshipquotes",
+  "alt": "A single slide post about discovering your childhood best friend walked you home even though they lived three streets in the other direction.",
+  "hook_options": [
+    "i thought we walked home together because we lived on the same road, until [[i saw you turn back]] three streets later.",
+    "saving a seat wasn't just putting a bag down; you argued with three people before eight fifteen so i didn't sit alone.",
+    "you never forgot your lunch money; you just bought two apples every monday so i wouldn't have an empty tray."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-18_2000",
+  "created_at": "2026-12-18T14:31:34Z",
+  "slug": "20261218_1431_i-thought-we-walked-home-together",
+  "reel": {
+    "seconds": 10.8,
+    "tune": "wistful"
+  }
+}
