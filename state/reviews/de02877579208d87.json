@@ -18,13 +18,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcd6 Story \u00b7 friendship \u00b7 7 slides\n\n<b>\u201cevery time you visit, you insist on waiting on platform two alone forty minutes before your train.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. every time you visit, you insist on waiting on platform two alone forty minutes before your train.\n2. so for three years i complained about the cold wind, handed over your bag, and drove back home.\n3. but last sunday the ticket barriers were propped wide open, so i followed you down the steps.\n4. so we sat on the wooden bench together, passing a bottle of tap water back and forth.\n5. but after five minutes you nudged my arm and told me to get back to the warm car.\n6. so i finally asked why you were always so desperate to sit out in the cold by yourself.\n7. you looked down at your boots and said, \"i wanted you to be the one who got to walk away.\"</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>it takes years to notice the stubborn ways a best friend looked out for you while you were busy complaining.\nsend this to the one who always stands on the platform until your train turns the bend.\n\n#friendshipquotes #bestfriendquotes #longdistancefriendship</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>de02877579208d87</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797651818358,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1310,
   "delivered_at": 1797648218318,
-  "deadline": 1797651818318
+  "deadline": 1797651818318,
+  "action": {
+    "id": "rv-de02877579208d87-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797652419419
+  },
+  "claimed": false,
+  "claim_expires": 1797654273247,
+  "result": {
+    "action_id": "rv-de02877579208d87-timeout",
+    "state": "published",
+    "media_id": "18158460403530605",
+    "token": "de02877579208d87"
+  }
 }
