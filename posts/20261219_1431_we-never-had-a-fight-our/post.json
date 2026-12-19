@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "friendship",
+  "person": "a friend you drifted from",
+  "shape": "an everyday thing everyone thinks they already understand, seen new through one small moment most people have lived",
+  "slides": [
+    {
+      "text": "we never had a fight. our messages just became three years of [[happy birthday]] and nothing in between.",
+      "mood": "sad",
+      "pose": "phone_down"
+    }
+  ],
+  "caption": "nobody slammed a door or deleted a number.\nyou just wake up in different routines, and an old best friend turns into a message sent once every twelve months.\nsend this to the person whose birthday you still don't need a calendar to remember.\n\n#childhoodfriends #longdistancefriendship #bestfriendquotes #friendshipquotes",
+  "alt": "a single slide about drifting apart from an old friend through polite annual messages, with a small green donkey looking down at a phone.",
+  "hook_options": [
+    "we never had a fight. our messages just became three years of [[happy birthday]] and nothing in between.",
+    "we never fell out. we just stopped asking each other [[what happened next]].",
+    "we didn't drift on purpose. our chat just turned into three years of [[happy birthday]] and nothing else."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-19_2000",
+  "created_at": "2026-12-19T14:31:15Z",
+  "slug": "20261219_1431_we-never-had-a-fight-our",
+  "reel": {
+    "seconds": 9.2,
+    "tune": "sad"
+  }
+}
