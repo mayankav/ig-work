@@ -1,0 +1,54 @@
+{
+  "format": "story",
+  "topic": "friendship",
+  "person": "a best friend who moved away",
+  "shape": "two people in an ordinary moment; one finally says the thing they never said",
+  "slides": [
+    {
+      "text": "every time you visit, you insist on waiting on platform two alone forty minutes before your train.",
+      "mood": "invite",
+      "pose": "point_right"
+    },
+    {
+      "text": "so for three years i complained about the cold wind, handed over your bag, and drove back home.",
+      "mood": "wistful",
+      "pose": "glancing_back"
+    },
+    {
+      "text": "but last sunday the ticket barriers were propped wide open, so i followed you down the steps.",
+      "mood": "wistful",
+      "pose": "walking"
+    },
+    {
+      "text": "so we sat on the wooden bench together, passing a bottle of tap water back and forth.",
+      "mood": "calm",
+      "pose": "sitting_ledge"
+    },
+    {
+      "text": "but after five minutes you nudged my arm and told me to get back to the warm car.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "so i finally asked why you were always so desperate to sit out in the cold by yourself.",
+      "mood": "warm",
+      "pose": "head_tilt"
+    },
+    {
+      "text": "you looked down at your boots and said, \"[[i wanted you to be the one who got to walk away]].\"",
+      "mood": "warm",
+      "pose": "hoof_on_chest"
+    }
+  ],
+  "caption": "it takes years to notice the stubborn ways a best friend looked out for you while you were busy complaining.\nsend this to the one who always stands on the platform until your train turns the bend.\n\n#friendshipquotes #bestfriendquotes #longdistancefriendship",
+  "alt": "A seven-slide story about two friends at a train station platform, where one explains why they always insisted on being left behind first.",
+  "hook_options": [
+    "every time you visit, you insist on waiting on platform two alone forty minutes before your train.",
+    "you never let me wait on the platform until your train actually pulled in.",
+    "for three years of visits, you always made me leave the station car park first."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-19_0800",
+  "created_at": "2026-12-19T02:31:27Z",
+  "slug": "20261219_0231_every-time-you-visit-you-insist"
+}
