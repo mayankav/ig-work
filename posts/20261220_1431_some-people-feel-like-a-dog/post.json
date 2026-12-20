@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "friendship",
+  "person": "a best friend who moved away",
+  "shape": "some people feel like a cosy everyday comparison",
+  "slides": [
+    {
+      "text": "some people feel like [[a dog-eared paperback]]. you live three hundred miles away, but we never once lost our place.",
+      "mood": "calm",
+      "pose": "reading"
+    }
+  ],
+  "caption": "my best friend moved across the country three years ago.\nwe don't do weekly catch-ups or scheduled calls.\njust five minutes on speakerphone while the kettle boils, and nothing has moved.\nsend this to the friend who moved away, but still picks up without saying hello.\n\n#longdistancefriendship #bestfriendquotes #friendshipquotes",
+  "alt": "a small green donkey wearing glasses and reading an open book, beside text about friends who live far away but never lose their place.",
+  "hook_options": [
+    "some people feel like [[a dog-eared paperback]]. you live three hundred miles away, but we never once lost our place.",
+    "some people feel like [[a warm kitchen]]. you live three train rides away, but the door is always unlocked.",
+    "some people feel like [[the spare coat]]. you live four hours away, but you still keep the cold off."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-20_2000",
+  "created_at": "2026-12-20T14:31:31Z",
+  "slug": "20261220_1431_some-people-feel-like-a-dog",
+  "reel": {
+    "seconds": 10.0,
+    "tune": "calm"
+  }
+}
