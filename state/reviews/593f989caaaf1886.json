@@ -19,13 +19,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcda List \u00b7 adult life \u00b7 8 slides\n\n<b>\u201cproof you were looked after in that drafty first flat\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. proof you were looked after in that drafty first flat\n2. tiptoeing past your bedroom door in thick socks at seven, holding the squeaky floorboard down with one foot.\n3. boiling double the pasta in the dented saucepan, pretending it was an accident so you never had to say you were broke.\n4. saving the hot water in the tank for your shower, and taking the lukewarm dregs before work.\n5. washing your greasy frying pan from the sink every morning, without leaving a note on the counter.\n6. sitting at the laminate kitchen table until quarter past eleven, just so you did not walk into dark rooms after the late shift.\n7. taking the blame with the landlord for the chipped paint in the hall, knowing you were terrified of losing the deposit.\n8. save this for an evening when you miss being twenty-two and sharing a drafty kitchen with your best friend.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>you never realise how little money you had until years later, when you remember splitting a loaf of bread and pooling coins for the electric meter.\nmy flatmate was my best friend before either of us knew how to run an adult life.\nsave this for the next time you unpack a cardboard box in an empty room and wonder how you got here.\n\n#flatmates #firstapartment #roommates #movingout</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>593f989caaaf1886</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797737742555,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1323,
   "delivered_at": 1797734142441,
-  "deadline": 1797737742441
+  "deadline": 1797737742441,
+  "action": {
+    "id": "rv-593f989caaaf1886-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797738343682
+  },
+  "claimed": false,
+  "claim_expires": 1797740220907,
+  "result": {
+    "action_id": "rv-593f989caaaf1886-timeout",
+    "state": "published",
+    "media_id": "18003704607103080",
+    "token": "593f989caaaf1886"
+  }
 }
