@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "love",
+  "person": "a partner",
+  "shape": "a specific, lasting good thing a lucky person has, then a two- or three-word verdict",
+  "slides": [
+    {
+      "text": "they leave a fresh set of sheets on the bed, always ready, soft security",
+      "mood": "calm",
+      "pose": "serene"
+    }
+  ],
+  "caption": "they warm the kettle before you even think of tea\nthey leave the hallway light on for your late returns\nsend this to the partner who always folds fresh sheets for you\n\n#relationshipquotes #quotesaboutlove #partner",
+  "alt": "oneliner about a partner always leaving fresh sheets ready, ending with the verdict soft security",
+  "hook_options": [
+    "the habit of folding fresh sheets before you even ask",
+    "the quiet habit of keeping a spare blanket on the couch",
+    "the way they keep a fresh pillow waiting for you"
+  ],
+  "model": "openai/gpt-oss-120b + edit by openai/gpt-oss-120b",
+  "slot": "2026-12-21_2000",
+  "created_at": "2026-12-21T14:31:31Z",
+  "slug": "20261221_1431_they-leave-a-fresh-set-of",
+  "reel": {
+    "seconds": 8.0,
+    "tune": "calm"
+  }
+}

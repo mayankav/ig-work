@@ -1,7 +1,39 @@
 {
-  "gemini_day": "2026-12-20",
+  "gemini_day": "2026-12-21",
   "gemini": {
     "gemini-3.8-flash \u00b7 key 1": {
+      "used": 3,
+      "empty": false
+    },
+    "gemini-3.8-flash \u00b7 key 2": {
+      "used": 4,
+      "empty": false
+    },
+    "gemini-3.7-flash \u00b7 key 1": {
+      "used": 4,
+      "empty": false
+    },
+    "gemini-3.7-flash \u00b7 key 2": {
+      "used": 4,
+      "empty": false
+    },
+    "gemini-3.7-flash \u00b7 key 3": {
+      "used": 3,
+      "empty": false
+    },
+    "gemini-3.5-flash \u00b7 key 1": {
+      "used": 4,
+      "empty": false
+    },
+    "gemini-3.5-flash \u00b7 key 2": {
+      "used": 4,
+      "empty": false
+    },
+    "gemini-3.5-flash \u00b7 key 3": {
+      "used": 4,
+      "empty": false
+    },
+    "gemini-3.8-flash \u00b7 key 3": {
       "used": 2,
       "empty": false
     }
@@ -18,8 +50,8 @@
     "gemini-3.5-flash \u00b7 key 3"
   ],
   "groq": {
-    "left": 99,
+    "left": 98,
     "limit": 100,
-    "at": "2026-12-15T14:49:37Z"
+    "at": "2026-12-21T14:45:55Z"
   }
 }
