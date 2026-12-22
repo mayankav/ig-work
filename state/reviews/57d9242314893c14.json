@@ -19,13 +19,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcda List \u00b7 siblings \u00b7 8 slides\n\n<b>\u201chow your sister makes an empty room feel like home\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. how your sister makes an empty room feel like home\n2. using the cheap cherry lip balm she bought at the chemist, mostly because it smells like the back seat of her car.\n3. slicing cheddar into thick uneven blocks on the board, exactly the clumsy way she showed you on a sunday afternoon.\n4. catching yourself using her sudden loud laugh at the bus stop, before you can pull it back.\n5. keeping the plastic claw clip she left on your counter, pinning your hair back every morning at seven.\n6. ringing her from aisle four just to argue over the green washing powder, like you still share a bathroom.\n7. texting her \"bad day\" from bed, and listening for a knock on the wall before you remember you live four towns away.\n8. save this for an evening when you miss having her in the other room.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>you can move three train rides away and still buy the exact brand of tea she kept on the second shelf. having a sister just means your small habits never belonged entirely to you.\nsave this for the next quiet sunday when the kitchen feels a bit too empty.\n\n#siblings #sisterlove #siblinglove #growingupwithsiblings</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>57d9242314893c14</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1797910590949,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1340,
   "delivered_at": 1797906990919,
-  "deadline": 1797910590919
+  "deadline": 1797910590919,
+  "action": {
+    "id": "rv-57d9242314893c14-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1797911192511
+  },
+  "claimed": false,
+  "claim_expires": 1797913052852,
+  "result": {
+    "action_id": "rv-57d9242314893c14-timeout",
+    "state": "published",
+    "media_id": "18110278421457504",
+    "token": "57d9242314893c14"
+  }
 }
