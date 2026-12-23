@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "adult life",
+  "person": "an old roommate",
+  "shape": "someone who lives far away now, and the one small habit you both kept",
+  "slides": [
+    {
+      "text": "we live three hours apart now, but we both still [[stop the microwave at one second]], even in an empty kitchen.",
+      "mood": "wistful",
+      "pose": "knowing_look"
+    }
+  ],
+  "caption": "years of sneaking around past midnight do not wash out so easily.\nyou still close front doors by lifting the handle first.\nsend this to the old flatmate who learned how to be quiet with you.\n\n#roommates #flatmates #movingout #friendship",
+  "alt": "A graphic slide reading: we live three hours apart now, but we both still stop the microwave at one second, even in an empty kitchen.",
+  "hook_options": [
+    "we live three hours apart now, but we both still stop the microwave at one second, even in an empty kitchen.",
+    "we live two states apart now, but we both still close the front door by turning the brass handle first.",
+    "we live three hours apart now, but i still leave the kettle half full on the counter for someone else."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-23_2000",
+  "created_at": "2026-12-23T14:31:23Z",
+  "slug": "20261223_1431_we-live-three-hours-apart-now",
+  "reel": {
+    "seconds": 10.4,
+    "tune": "wistful"
+  }
+}
