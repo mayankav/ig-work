@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "family",
+  "person": "a grandparent",
+  "shape": "habits of people who are easy to love",
+  "slides": [
+    {
+      "text": "small habits of people who are very easy to love",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "the biscuit tin stayed on the lowest pantry shelf, so nobody had to ask.",
+      "mood": "joy",
+      "pose": "sneaking_cookie"
+    },
+    {
+      "text": "they cut the apple into four wedges at the counter, and took the bruised piece themselves.",
+      "mood": "calm",
+      "pose": "wiping_hands"
+    },
+    {
+      "text": "the television went silent the second your shoes hit the hall rug.",
+      "mood": "calm",
+      "pose": "listening"
+    },
+    {
+      "text": "a ten-pound note folded into a tight square, pushed into your coat pocket at the front door.",
+      "mood": "warm",
+      "pose": "holding_note"
+    },
+    {
+      "text": "they never asked what kept you so long, only [[if you had lunch]].",
+      "mood": "calm",
+      "pose": "stirring_pot"
+    },
+    {
+      "text": "watching from the front window with the curtain held back, until your car turned the corner.",
+      "mood": "wistful",
+      "pose": "looking_far"
+    },
+    {
+      "text": "save this for an afternoon when you miss being [[the easiest person to love]].",
+      "mood": "warm",
+      "pose": "holding_heart"
+    }
+  ],
+  "caption": "she kept the peppermint humbugs in a glass dish by the telephone, even when her teeth got too bad to eat them. you never had to explain yourself or earn your seat in grandma's front room.\nsave this for an afternoon when you need to remember what being looked after felt like.\n\n#grandma #grandparents #grandmashouse",
+  "alt": "a list of eight slides describing the quiet habits of grandparents that made you feel completely safe and looked after.",
+  "hook_options": [
+    "small habits of people who are very easy to love",
+    "quiet things people do when loving you takes no effort",
+    "habits of the people who made you feel completely safe"
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-24_0800",
+  "created_at": "2026-12-24T02:31:34Z",
+  "slug": "20261224_0231_small-habits-of-people-who-are"
+}
