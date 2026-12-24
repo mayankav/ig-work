@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "friendship",
+  "person": "a friend you drifted from",
+  "shape": "a small thing you fought as a kid and would welcome now, pinned to one object",
+  "slides": [
+    {
+      "text": "we spent years fighting over the sticky second controller, and now i would gladly be [[player two]] all night.",
+      "mood": "calm",
+      "pose": "sitting"
+    }
+  ],
+  "caption": "we grew up and three streets apart turned into three time zones.\ni still know your childhood landline by heart.\nsend this to the best friend who always made you use the controller with the loose wire.\n\n#childhoodfriends #bestfriendquotes #longdistancefriendship #friendshipquotes",
+  "alt": "a short text post about missing a childhood best friend and wanting to play video games together again",
+  "hook_options": [
+    "we spent years fighting over the sticky second controller, and now i would gladly be [[player two]] all night.",
+    "we fought for ten years over who had to be player two, and now i would sit on your carpet all evening just to lose.",
+    "i spent my whole childhood complaining about the spare controller, and now i would give anything to be [[player two]] again."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-24_2000",
+  "created_at": "2026-12-24T14:31:17Z",
+  "slug": "20261224_1431_we-spent-years-fighting-over-the",
+  "reel": {
+    "seconds": 9.6,
+    "tune": "calm"
+  }
+}
