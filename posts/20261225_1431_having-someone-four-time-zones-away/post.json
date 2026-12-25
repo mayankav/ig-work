@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "friendship",
+  "person": "a best friend who moved away",
+  "shape": "a specific, lasting good thing a lucky person has, then a two- or three-word verdict",
+  "slides": [
+    {
+      "text": "having someone four time zones away who still lists you as their [[emergency contact]]. quiet wealth.",
+      "mood": "wistful",
+      "pose": "knowing_look"
+    }
+  ],
+  "caption": "moving towns changes the address on your lease, not who gets the call if something goes wrong.\nsend this to the best friend who still knows your doctor's name by heart.",
+  "alt": "a single slide reading: having someone four time zones away who still lists you as their emergency contact. quiet wealth.",
+  "hook_options": [
+    "having someone four time zones away who still lists you as their emergency contact. quiet wealth.",
+    "having a friend two flights away who still puts your name on the clinic forms. quiet wealth.",
+    "having someone three train lines over who still names you on the paperwork first. quiet wealth."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-25_2000",
+  "created_at": "2026-12-25T14:31:09Z",
+  "slug": "20261225_1431_having-someone-four-time-zones-away",
+  "reel": {
+    "seconds": 8.4,
+    "tune": "wistful"
+  }
+}
