@@ -1,0 +1,59 @@
+{
+  "format": "story",
+  "topic": "friendship",
+  "person": "a friend you drifted from",
+  "shape": "someone waits a long time for something, and it arrives in a small way",
+  "slides": [
+    {
+      "text": "i spent four years waiting for proof that our silence bothered you too.",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "so whenever anyone asked about you over dinner, i blamed the distance.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "but the truth was we had one silly argument, and neither of us picked up the phone.",
+      "mood": "sad",
+      "pose": "turning_away"
+    },
+    {
+      "text": "so four birthdays passed, and i got used to the quiet between us.",
+      "mood": "wistful",
+      "pose": "looking_far"
+    },
+    {
+      "text": "but on a rainy tuesday, a small cardboard box arrived by the front door.",
+      "mood": "calm",
+      "pose": "sitting_ledge"
+    },
+    {
+      "text": "so i opened it at the kitchen counter, expecting something i ordered by mistake.",
+      "mood": "calm",
+      "pose": "wiping_hands"
+    },
+    {
+      "text": "but inside was [[that thick wool scarf]] i left behind on your coat hooks.",
+      "mood": "warm",
+      "pose": "head_tilt"
+    },
+    {
+      "text": "with five words written on a scrap of paper: \"[[i missed you all along]].\"",
+      "mood": "warm",
+      "pose": "holding_note"
+    }
+  ],
+  "caption": "some people stay your best friend even when you have not spoken in years.\nit only takes one small gesture to undo all that quiet.\nsend this to the friend who still knows your childhood home address by heart.\n\n#friendshipquotes #bestfriendquotes #childhoodfriends #longdistancefriendship",
+  "alt": "a story about waiting four years after drifting apart from a friend, only to receive a parcel with an old scarf and a note saying i missed you all along.",
+  "hook_options": [
+    "i spent four years waiting for proof that our silence bothered you too",
+    "for four years i waited for an apology you were never going to send",
+    "i spent four years waiting for you to explain why we stopped speaking"
+  ],
+  "model": "gemini-3.7-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-25_0800",
+  "created_at": "2026-12-25T02:31:16Z",
+  "slug": "20261225_0231_i-spent-four-years-waiting-for"
+}
