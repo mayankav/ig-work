@@ -12,13 +12,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcac One-liner \u00b7 school days \u00b7 \ud83c\udfac Reel, 10.4s, warm tune\n\n<b>\u201csome people feel like the spare pencil from the jar on your desk. you never made anyone feel small for forgetting.\u201d</b>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>twenty years later, i still remember who kept extra rulers in the top drawer.\na favourite teacher never made you feel foolish for arriving with empty hands.\nsend this to the teacher who made room nine feel like the safest room in the building.\n\n#childhoodmemories #schoolmemories #teacherappreciation</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>8f3852c91d0ac02d</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1798299486099,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1385,
   "delivered_at": 1798295886032,
-  "deadline": 1798299486032
+  "deadline": 1798299486032,
+  "action": {
+    "id": "rv-8f3852c91d0ac02d-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1798300087221
+  },
+  "claimed": false,
+  "claim_expires": 1798301943070,
+  "result": {
+    "action_id": "rv-8f3852c91d0ac02d-timeout",
+    "state": "published",
+    "media_id": "17885239941633013",
+    "token": "8f3852c91d0ac02d"
+  }
 }
