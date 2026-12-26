@@ -1,0 +1,64 @@
+{
+  "format": "list",
+  "topic": "friendship",
+  "person": "a best friend from school",
+  "shape": "last times you didn't know were the last time",
+  "slides": [
+    {
+      "text": "things we did for the last time without knowing",
+      "mood": "invite",
+      "pose": "beckoning"
+    },
+    {
+      "text": "trading half a cheese sandwich wrapped in foil across a scarred wooden desk in room twelve.",
+      "mood": "calm",
+      "pose": "lunchbox"
+    },
+    {
+      "text": "walking the long way home past the park railings just to drag forty extra minutes out of the afternoon.",
+      "mood": "wistful",
+      "pose": "walking"
+    },
+    {
+      "text": "scribbling your seven-digit landline number in blue biro on the inside cover of a school planner.",
+      "mood": "warm",
+      "pose": "holding_note"
+    },
+    {
+      "text": "sitting on the low brick wall by the bike shed until five, sharing one cold carton of orange juice.",
+      "mood": "calm",
+      "pose": "sitting_ledge"
+    },
+    {
+      "text": "leaning against the green fire exit door, swearing [[we would never turn boring]] like the adults.",
+      "mood": "sad",
+      "pose": "leaning_on"
+    },
+    {
+      "text": "sitting on your bedroom carpet at six on a sunday, finishing maths homework in total silence.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "shouting [[see you tomorrow]] across the wet gravel car park at quarter past three, before tomorrow turned into separate lives.",
+      "mood": "wistful",
+      "pose": "glancing_back"
+    },
+    {
+      "text": "save this for an evening when you miss the person who knew who you were before everything got complicated.",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "we never had a big farewell. we just handed in our last exam on a warm thursday, and daily life quietly split into two different cities.\nmy best friend lives three train changes away now, but we grew up across the exact same wooden desk.\nsave this for a night when you want to remember where you came from.\n\n#childhoodfriends #longdistancefriendship #bestfriendquotes #friendshipquotes",
+  "alt": "A 9-slide Instagram list post recalling unnoticed final moments shared with a best friend from school.",
+  "hook_options": [
+    "things we did for the last time without knowing",
+    "the last times with your school best friend that went completely unnoticed",
+    "every small thing we did together for the last time"
+  ],
+  "model": "gemini-3.7-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-26_0800",
+  "created_at": "2026-12-26T02:31:07Z",
+  "slug": "20261226_0231_things-we-did-for-the-last"
+}
