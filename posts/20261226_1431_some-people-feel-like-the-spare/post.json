@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "school days",
+  "person": "a favourite teacher",
+  "shape": "some people feel like a cosy everyday comparison",
+  "slides": [
+    {
+      "text": "some people feel like [[the spare pencil from the jar on your desk]]. you never made anyone feel small for forgetting.",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "twenty years later, i still remember who kept extra rulers in the top drawer.\na favourite teacher never made you feel foolish for arriving with empty hands.\nsend this to the teacher who made room nine feel like the safest room in the building.\n\n#childhoodmemories #schoolmemories #teacherappreciation",
+  "alt": "a single slide post comparing a favourite teacher to a spare pencil on a classroom desk, thanking them for never making anyone feel small.",
+  "hook_options": [
+    "some people feel like [[the spare pencil from the jar on your desk]]. you never made anyone feel small for forgetting.",
+    "some people feel like [[the radiator by the coat pegs]]. you made room four warm before the first bell even rang.",
+    "some people feel like [[a clean margin on the page]]. you always looked past the spelling mistakes to find the good idea."
+  ],
+  "model": "gemini-3.7-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-26_2000",
+  "created_at": "2026-12-26T14:31:41Z",
+  "slug": "20261226_1431_some-people-feel-like-the-spare",
+  "reel": {
+    "seconds": 10.4,
+    "tune": "warm"
+  }
+}
