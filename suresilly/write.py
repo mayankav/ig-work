@@ -161,8 +161,11 @@ def recent_posts(root=POSTS, days: int = 14, limit: int = 10) -> list[str]:
         if path.parent.name[:8] < cutoff:
             break
         try:
-            slides = json.loads(path.read_text())["slides"]
+            post = json.loads(path.read_text())
+            slides = post["slides"]
         except (OSError, ValueError, KeyError):
+            continue
+        if "stock" in post:  # a ready-made scam Reel, not something the writer wrote
             continue
         lines.append(" / ".join(plain(s["text"]) for s in slides))
         if len(lines) >= limit:

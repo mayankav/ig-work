@@ -13,7 +13,7 @@ import requests
 
 IST = timezone(timedelta(hours=5, minutes=30))
 CARD_LIMIT = 3900
-LABEL = {"list": "📚 List", "story": "📖 Story", "oneliner": "💬 One-liner"}
+LABEL = {"list": "📚 List", "story": "📖 Story", "oneliner": "💬 One-liner", "scam": "🚨 Scam alert"}
 SLOTS = (8, 20)
 
 
@@ -33,7 +33,7 @@ def summary(post: dict) -> str:
     count = len(post["slides"])
     size = "1 image" if count == 1 else f"{count} slides"
     if post.get("reel"):
-        size = f"🎬 Reel, {post['reel']['seconds']:g}s, {post['reel']['tune']} tune"
+        size = f"🎬 Reel, {post['reel']['seconds']:g}s" + (f", {post['reel']['tune']} tune" if "tune" in post["reel"] else "")
     return f"{LABEL.get(post['format'], post['format'])} · {esc(post.get('topic', ''))} · {size}"
 
 
@@ -46,8 +46,12 @@ def review_card(post: dict, token: str, *, manual: bool = False, redo_of: str | 
     replies = ("↩️ <b>Reply to this message with:</b>\n"
                "✅ <code>approve</code> · post it now\n"
                "🗑 <code>disapprove</code> · cancel it\n"
-               "🔁 <code>redo all</code> · write a new one\n"
-               "🎨 <code>redo images 2,4</code> · new donkey on those slides")
+               + ("🔁 <code>redo all</code> · make the next one instead" if post["format"] == "scam" else
+                  "🔁 <code>redo all</code> · write a new one\n"
+                  "🎨 <code>redo images 2,4</code> · new donkey on those slides"))
+    if "stock_left" in post:
+        timer += f"\n📦 {post['stock_left']} more scam Reels are ready." + (
+            " Ask Claude for a new batch soon." if post["stock_left"] < 6 else "")
     footer = f"Review ID: <code>{token}</code>"
 
     def build(slides_text: str, caption: str) -> str:

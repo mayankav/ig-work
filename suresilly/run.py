@@ -1,6 +1,6 @@
 """The command line the workflows call.
 
-  python -m suresilly.run build [--slot 2026-09-11_0800] [--format list] [--new]
+  python -m suresilly.run build [--slot 2026-09-11_0800] [--format list|story|oneliner|scam] [--new]
   python -m suresilly.run stage --post posts/<slug>
   python -m suresilly.run register --post posts/<slug> [--manual]
   python -m suresilly.run describe | act --post posts/<slug> | finish-redo | fail
@@ -22,7 +22,7 @@ import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import POSTS, ROOT, STATE, instagram, mascot, review, telegram, threads, tokens
+from . import POSTS, ROOT, STATE, instagram, mascot, review, scam, telegram, threads, tokens
 from .write import write_post
 
 HOST = ROOT / ".review-host"
@@ -73,8 +73,10 @@ def slot_taken(slot: str) -> bool:
 def draw(post: dict, post_dir: Path) -> None:
     from . import reel
     from .render import contact_sheet, render
-    slides = render(post, post_dir / "slides")
-    contact_sheet(slides, post_dir / "contact_sheet.png")
+    if post["format"] == "scam":
+        scam.make(post, post_dir)
+    else:
+        contact_sheet(render(post, post_dir / "slides"), post_dir / "contact_sheet.png")
     if post["format"] == "oneliner":  # evenings go out as a Reel; the tune follows the folder, so a redraw keeps it
         reel.make(post, post_dir)
     (post_dir / "post.json").write_text(json.dumps(post, indent=2, ensure_ascii=False) + "\n")
@@ -93,9 +95,14 @@ def build(fmt: str | None, slot: str, new: bool = False) -> Path | None:
     now = datetime.now(timezone.utc)
     fmt = fmt or format_for(slot)
     seed = f"{slot or now.isoformat()}-{os.urandom(4).hex()}"
-    post = write_post(fmt, seed)
-    for slide, pose in zip(post["slides"], mascot.choose(post["slides"], seed)):
-        slide["pose"] = pose  # the writer's pick when it named a real pose, else one for the mood
+    if fmt == "scam" and not scam.left():
+        fmt = "oneliner"  # the stock is used up; the page still posts
+    if fmt == "scam":
+        post = scam.write()
+    else:
+        post = write_post(fmt, seed)
+        for slide, pose in zip(post["slides"], mascot.choose(post["slides"], seed)):
+            slide["pose"] = pose  # the writer's pick when it named a real pose, else one for the mood
     post.update(slot=slot or "", created_at=now.strftime("%Y-%m-%dT%H:%M:%SZ"))
     post_dir = POSTS / f"{now:%Y%m%d_%H%M}_{slugify(post['slides'][0]['text'])}"
     post_dir.mkdir(parents=True, exist_ok=False)
@@ -202,7 +209,7 @@ def act(post_dir: Path, token: str, action_id: str) -> None:
         if decision == "publish":
             caption = (post_dir / "caption.txt").read_text().strip()
             if review.reel_url(local):
-                alt = instagram.alt_text(post["slides"][0].get("text", ""))
+                alt = post.get("alt") or instagram.alt_text(post["slides"][0].get("text", ""))
                 media_id = instagram.publish_reel(post_dir, review.reel_url(local), caption, alt)
             else:
                 alts = [instagram.alt_text(slide.get("text", "")) for slide in post["slides"]]
@@ -213,19 +220,21 @@ def act(post_dir: Path, token: str, action_id: str) -> None:
         elif decision == "drop":
             review.api(token, "complete", {"action_id": action_id, "state": "cancelled"})
             telegram.send(telegram.dropped(post))
-            telegram.send(*telegram.why_card(post, token))
+            if post["format"] != "scam":  # those answers teach the writer, and a scam Reel has none
+                telegram.send(*telegram.why_card(post, token))
             output(result="cancelled")
-        elif decision == "redo_slide":
+        elif decision == "redo_slide" and post["format"] != "scam":
             redraw(post_dir, record["action"].get("slides") or [record["action"]["slide"]])
             stage(post_dir, parent=token)
             note_why(token, "donkey")  # a redo of the pictures is itself the answer
             output(result="replacement_ready")
-        elif decision == "redo":
+        elif decision in ("redo", "redo_slide"):
             replacement = build(post["format"], post.get("slot", ""), new=True)
             if replacement is None:
                 raise ValueError("Posting is switched off, so no redo was made.")
             stage(replacement, parent=token)
-            telegram.send(*telegram.why_card(post, token))
+            if post["format"] != "scam":
+                telegram.send(*telegram.why_card(post, token))
             output(result="replacement_ready")
         else:
             raise ValueError(f"Unknown decision {decision!r}.")
@@ -387,7 +396,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("operation", choices=("build", "stage", "register", "describe", "act", "finish-redo",
                                               "fail", "list", "legacy", "notify-failure", "prune", "tokens"))
     parser.add_argument("--slot", default="")
-    parser.add_argument("--format", choices=("list", "story", "oneliner"))
+    parser.add_argument("--format", choices=("list", "story", "oneliner", "scam"))
     parser.add_argument("--new", action="store_true", help="make a post even if this slot already has one")
     parser.add_argument("--post", type=Path)
     parser.add_argument("--manual", action="store_true", help="the preview waits for a reply; no timer")

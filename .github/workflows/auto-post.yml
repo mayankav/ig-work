@@ -16,6 +16,12 @@ on:
         default: build
         type: choice
         options: [build, publish, force]
+      format:
+        description: "What to make (auto = the usual one for the hour)"
+        required: false
+        default: auto
+        type: choice
+        options: [auto, list, story, oneliner, scam]
       slot_id:
         description: "Posting slot from the clock (leave blank)"
         required: false
@@ -76,6 +82,7 @@ jobs:
         id: build
         run: >
           python -m suresilly.run build --slot "${{ inputs.slot_id }}"
+          ${{ inputs.format && inputs.format != 'auto' && format('--format {0}', inputs.format) || '' }}
           ${{ (inputs.retry || inputs.recover || inputs.mode == 'force' || inputs.slot_id == '') && '--new' || '' }}
 
       - name: Freeze it for review

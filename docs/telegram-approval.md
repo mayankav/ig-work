@@ -15,6 +15,8 @@
 | `redo all` | Writes a completely new post. A new card arrives in about 3 minutes. |
 | `redo images 2,4` | Draws a new donkey on those slides and keeps the words. Use numbers 1–9, separated by commas. A new card arrives. |
 
+For a scam alert Reel, both `redo` replies make the next Reel from the stock, and the bot doesn't ask why.
+
 ## Replies sent as a plain message
 
 Send these as a normal message, not as a reply to a card. As a reply to a card, the bot only answers "No change made".

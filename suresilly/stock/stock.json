@@ -1,5 +1,27 @@
 [
  {
+  "id": "power-0",
+  "scam": "power",
+  "hook": "Your power cuts off tonight.",
+  "messages": [
+   "Dear customer, your power will be cut tonight at 9:30.",
+   "Your last bill was not updated. Call our officer now."
+  ],
+  "signs": [
+   {
+    "label": "A personal number"
+   },
+   {
+    "label": "A scary deadline",
+    "words": "tonight at 9:30."
+   },
+   {
+    "label": "“Call our officer”",
+    "words": "Call our officer now."
+   }
+  ]
+ },
+ {
   "id": "power-1",
   "scam": "power",
   "hook": "Your power will be cut tonight.",
@@ -135,6 +157,30 @@
    {
     "label": "Asks you to call",
     "words": "contact our senior officer on call"
+   }
+  ]
+ },
+ {
+  "id": "arrest-0",
+  "scam": "arrest",
+  "hook": "You are under digital arrest now.",
+  "messages": [
+   "This is the police. You are under digital arrest.",
+   "Stay on the video call. Do not tell anyone.",
+   "Send money now to go free."
+  ],
+  "signs": [
+   {
+    "label": "Arrest by video call",
+    "words": "Stay on the video call."
+   },
+   {
+    "label": "“Tell no one”",
+    "words": "Do not tell anyone."
+   },
+   {
+    "label": "“Send money now”",
+    "words": "Send money now"
    }
   ]
  },
@@ -278,6 +324,30 @@
    {
     "label": "Asks for money",
     "words": "pay ₹80,000 to free him."
+   }
+  ]
+ },
+ {
+  "id": "qr-0",
+  "scam": "qr",
+  "hook": "Scan this QR code to get paid.",
+  "messages": [
+   "Hi, I want your sofa. I will pay right now.",
+   "Scan this QR code to get your ₹5,000.",
+   "Then enter your UPI PIN."
+  ],
+  "signs": [
+   {
+    "label": "A buyer in a hurry",
+    "words": "I will pay right now."
+   },
+   {
+    "label": "“Scan to get money”",
+    "words": "Scan this QR code"
+   },
+   {
+    "label": "Asks for your PIN",
+    "words": "enter your UPI PIN."
    }
   ]
  },

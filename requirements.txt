@@ -2,5 +2,6 @@
 numpy==2.4.6
 playwright==1.62.0
 pillow==12.3.0
+scipy==1.17.1
 requests==2.34.2
 pytest==9.1.1

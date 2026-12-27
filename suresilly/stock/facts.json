@@ -1,0 +1,26 @@
+{
+ "power": {
+  "rule": "Real power cut alerts\ndon’t come from a\npersonal number.",
+  "close": "Send this to\nyour parents.",
+  "source": "Official warning: MSEDCL, Maharashtra’s power company",
+  "name": "power cut",
+  "send": "Send this to your parents.",
+  "tags": "#scamalert #electricitybill #cybercrime"
+ },
+ "arrest": {
+  "rule": "Police don’t arrest\nanyone on a\nvideo call.",
+  "close": "Hang up.\nCall 1930.",
+  "source": "Official warning: Government cyber crime centre, October 2024",
+  "name": "digital arrest",
+  "send": "Send this to someone who would believe the call.",
+  "tags": "#digitalarrest #scamalert #cybercrime"
+ },
+ "qr": {
+  "rule": "You never scan\na QR code to\nreceive money.",
+  "close": "Know a seller?\nSend this.",
+  "source": "Official warning: NPCI, which runs UPI",
+  "name": "QR code",
+  "send": "Know someone who sells online? Send this.",
+  "tags": "#upi #qrcodescam #scamalert"
+ }
+}

@@ -1,6 +1,6 @@
 name: Scam Reel test
 
-# Builds one Reel from the stock and keeps it as a file. No secrets, posts nothing.
+# Runs the tests and makes one scam Reel the way the daily job would. No secrets, posts nothing.
 on:
   push:
     branches: [test/scam-reel]
@@ -12,28 +12,28 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    defaults:
-      run:
-        working-directory: suresilly/reports/stock
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: pip
       - name: Install
         run: |
-          pip install --quiet numpy==2.4.6 pillow==12.3.0 scipy
-          sudo apt-get update -q && sudo apt-get install -y --no-install-recommends ffmpeg
-          pip list | grep -iE 'numpy|scipy|pillow'; ffmpeg -version | head -1; nproc
+          pip install --quiet -r requirements.txt
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Tests
+        run: python -m pytest -q
       - name: Check every screen
         run: python check.py
-      - name: Build one Reel
-        run: time python build.py power-2 power-2.mp4
-      - name: Describe it
-        run: ffprobe -v error -count_frames -show_entries stream=codec_name,width,height,pix_fmt,nb_read_frames,duration -of compact power-2.mp4
+        working-directory: suresilly/stock
+      - name: Make the post
+        id: build
+        run: python -m suresilly.run build --format scam --new
       - uses: actions/upload-artifact@v4
         with:
-          name: scam-reel
-          path: suresilly/reports/stock/power-2.mp4
+          name: scam-post
+          path: posts/${{ steps.build.outputs.slug }}/
           retention-days: 7
           if-no-files-found: error
