@@ -467,5 +467,77 @@
     "words": "give your UPI PIN"
    }
   ]
+ },
+ {
+  "id": "power-7",
+  "scam": "power",
+  "hook": "Your big bill is due now",
+  "messages": [
+   "Your meter shows a late fee.",
+   "The power stops at 5 pm.",
+   "Call this man to fix it."
+  ],
+  "signs": [
+   {
+    "label": "A vague bill problem",
+    "words": "Your meter shows a late fee."
+   },
+   {
+    "label": "A same-day threat",
+    "words": "The power stops at 5 pm."
+   },
+   {
+    "label": "Asks you to call",
+    "words": "Call this man to fix it."
+   }
+  ]
+ },
+ {
+  "id": "arrest-7",
+  "scam": "arrest",
+  "hook": "Your brother is under police arrest.",
+  "messages": [
+   "Your brother took illegal money from someone.",
+   "Keep your video call on for digital arrest.",
+   "Send ₹8,000 right now to free him."
+  ],
+  "signs": [
+   {
+    "label": "A family scare",
+    "words": "Your brother took illegal money from someone."
+   },
+   {
+    "label": "Arrest by video call",
+    "words": "Keep your video call on for digital arrest."
+   },
+   {
+    "label": "Asks for money",
+    "words": "Send ₹8,000 right now to free him."
+   }
+  ]
+ },
+ {
+  "id": "qr-6",
+  "scam": "qr",
+  "hook": "Scan this code to accept payment.",
+  "messages": [
+   "I will buy your wooden table for ₹4,500.",
+   "Please scan the QR code to receive the money.",
+   "Now enter your UPI PIN to clear the transfer."
+  ],
+  "signs": [
+   {
+    "label": "Pays without looking",
+    "words": "I will buy your wooden table for ₹4,500."
+   },
+   {
+    "label": "Scan to get money",
+    "words": "Please scan the QR code to receive the money."
+   },
+   {
+    "label": "Asks for your PIN",
+    "words": "Now enter your UPI PIN to clear the transfer."
+   }
+  ]
  }
 ]
