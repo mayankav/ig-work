@@ -31,11 +31,11 @@ def write() -> dict:
     """The next Reel's post: its words, caption and alt text, all from the stock."""
     item, *rest = left()
     facts = json.loads((STOCK / "facts.json").read_text())[item["scam"]]
-    hook, rule = f"“{item['hook']}”", " ".join(facts["rule"].split())
+    rule = " ".join(facts["rule"].split())
     signs = [sign["label"] for sign in item["signs"]]
-    texts = [hook, *(f"Sign {n}: {sign}" for n, sign in enumerate(signs, 1)), rule, " ".join(facts["close"].split())]
+    texts = [item["hook"], *(f"Sign {n}: {sign}" for n, sign in enumerate(signs, 1)), rule, " ".join(facts["close"].split())]
     caption = "\n".join([
-        hook, "", f"This is the {facts['name']} scam. 3 signs it’s fake:", *(f"{n}. {sign}" for n, sign in enumerate(signs, 1)),
+        f"“{item['hook']}”", "", f"This is the {facts['name']} scam. 3 signs it’s fake:", *(f"{n}. {sign}" for n, sign in enumerate(signs, 1)),
         "", rule, "Already paid? Call 1930, India’s cyber crime helpline, right away.",
         "", facts["send"], "", f"{facts['source']}. The message in the video is our example.", "", facts["tags"]])
     alt = (f"A video about the {facts['name']} scam. An example text on a phone says: {' '.join(item['messages'])} "
