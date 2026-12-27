@@ -29,6 +29,7 @@ def test_every_approved_message_passes_the_rules(item):
     ({"hook": "This opening line is far too long to fit on the screen."}, "hook length"),
     ({"messages": ["Pay at www.example.com now."]}, "message count"),
     ({"hook": "Paytm will cut your power."}, "forbidden text"),
+    ({"hook": "Call nine eight seven now."}, "forbidden text"),
     ({"signs": ["not in the text", "within 2 hours.", "on his personal number now."]}, "marked words"),
     ({"signs": ["within 2 hours.", "is still showing unpaid.", "on his personal number now."]}, "sign order"),
     ({"signs": None}, "broken form"),

@@ -25,6 +25,8 @@ STOCK = scam.STOCK
 SYSTEM = ("You write realistic examples for short films that teach families in India to spot scams. "
           "Reply with JSON only.")
 BAD = re.compile(r"https?:|www\.|[\"“”‘’*_#<>{}\[\]—–]|\d{5,}|[\U0001F000-\U0001FAFF\u2600-\u27BF]"
+                 r"|\b(zero|one|two|three|four|five|six|seven|eight|nine) (zero|one|two|three|four|five|six|seven|eight|nine)\b"  # a spelled-out phone number
+                 r"|\b(fake|scam|scammer|victim)\b"  # the scammer would never say so
                  r"|\b(sbi|hdfc|icici|paytm|phonepe|gpay|google|whatsapp|olx|cbi|msedcl|bses|tata|adani|anydesk|teamviewer)\b", re.I)
 
 
@@ -60,25 +62,47 @@ def ask(name: str, count: int) -> list[dict]:
     prompt = f"""The scam: {fact['story']}
 What the film ends on: {' '.join(fact['rule'].split())}
 
-Write {count} different examples of this scam. Each one is a different situation, with its own reason, amount, time and wording.
-"hook": the scammer's one line that opens the film. At most 34 characters, clear by itself, ends with a full stop.
-"messages": the text messages the reader gets, 2 or 3 of them, in order. Each is 1 or 2 short sentences, at most 90 characters. All together at most 170 characters.
-"signs": the 3 phrases that give the scam away, in the order they appear. Each is 2 to 6 words copied exactly from one message, whole words with their punctuation, no overlap. Each shows a different trick from this list: {'; '.join(labels(name))}.
+Write {count} different examples of this scam. Each one is a different situation, with its own reason, amount and time.
+"hook": what the scammer says to the victim, as one full spoken sentence that makes this scam clear by itself. 4 to 6 short words.
+"messages": exactly 3 sentences the victim gets as text messages, 4 to 9 words each, that follow from each other. {fact['needs']}
 
-Every sentence is correct, natural English with every small word (a, the, your) in place. Easy words: many readers learned English at school.
+Every sentence is complete, correct, natural English, with every small word (a, the, your, is) in place, never a headline. Use only words a ten-year-old uses every day.
 Amounts look like ₹4,000. No company names, personal names, phone numbers, links, emojis, quote marks or dashes.
 
 These openings are taken, so write about something else:
 {used}
 
-Return JSON: {{"examples":[{{"hook":"","messages":["",""],"signs":["","",""]}}]}}"""
-    try:
-        return claude(prompt)["examples"]
-    except Exception as error:  # no key, no credits, or a bad day: the free models write instead
-        print(f"Claude did not write ({str(error)[:120]}). Using a free model.")
-    reply, model = llm.chat_json(SYSTEM, prompt)
-    print(f"Written by {model}.")
-    return reply["examples"]
+Return JSON: {{"examples":[{{"hook":"","messages":["","",""]}}]}}"""
+    for writer in (claude, qwen, free):  # the best one that answers today
+        try:
+            examples = [{**example, "signs": example["messages"]} for example in writer(prompt)["examples"]]  # each sentence is one sign
+            print(f"Written by {writer.__name__}.")
+            return examples
+        except Exception as error:
+            print(f"{writer.__name__} did not write ({str(error)[:120]}).")
+    raise llm.LLMError("no writer answered")
+
+
+def qwen(prompt: str) -> dict:
+    """The free backup the owner picked after a blind test."""
+    if not llm.key("GROQ_API_KEY"):
+        raise ValueError("no GROQ_API_KEY")
+    for _ in range(3):
+        reply = requests.post(llm.GROQ_URL, timeout=60, headers={"Authorization": f"Bearer {llm.key('GROQ_API_KEY')}"}, json={
+            "model": "qwen/qwen3.8-27b", "temperature": .8, "max_tokens": 3000, "reasoning_effort": "none",
+            "response_format": {"type": "json_object"},
+            "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]})
+        wait = float(reply.headers.get("retry-after") or 5)
+        if reply.status_code != 429 or wait > 90:
+            break
+        time.sleep(wait + 1)
+    if reply.status_code != 200:
+        raise ValueError(f"HTTP {reply.status_code}")
+    return json.loads(reply.json()["choices"][0]["message"]["content"])
+
+
+def free(prompt: str) -> dict:
+    return llm.chat_json(SYSTEM, prompt)[0]
 
 
 def claude(prompt: str) -> dict:
@@ -93,7 +117,6 @@ def claude(prompt: str) -> dict:
     if reply.status_code != 200 or body.get("stop_reason") != "end_turn":
         raise ValueError(f"HTTP {reply.status_code} {body.get('error', {}).get('message') or body.get('stop_reason')}")
     text = "".join(part["text"] for part in body["content"] if part["type"] == "text")
-    print("Written by Claude Sonnet.")
     return json.loads(text[text.index("{"):text.rindex("}") + 1])
 
 
@@ -106,14 +129,14 @@ def faults(item: dict, name: str, others: list[dict]) -> list[str]:
         lines = [hook, *messages]
         text = " ".join(messages)
         found = [why for why, wrong in (
-            ("hook length", not 8 <= len(hook) <= 34),
+            ("hook length", not 8 <= len(hook) <= 40),
             ("message count", len(messages) not in (2, 3)),
             ("message length", max(map(len, messages)) > 90 or len(text) > 175),
             ("sign count", len(marks) != 3),
             ("forbidden text", any(BAD.search(line) for line in lines)),
             ("not this scam", any(not re.search(must, text, re.I) for must in facts()[name]["must"])),
             ("marked words", any(sum(f" {m} ".count(f" {w} ") for m in messages) != 1 or text.count(w) != 1
-                                 or not 2 <= len(w.split()) <= 7 for w in marks)),
+                                 or not 2 <= len(w.split()) <= 12 for w in marks)),
         ) if wrong]
         spots = [text.find(w) for w in marks]
         if not found and any(a + len(w) > b for a, w, b in zip(spots, marks, spots[1:])):
@@ -130,17 +153,22 @@ def judge(item: dict, name: str) -> tuple[list[str], list[str]]:
     """A second AI that can only pick answers. Returns (what is wrong, the best label for each sign)."""
     text = " ".join(item["messages"])
     grammar = {"good": "Correct everyday English, as a careful native speaker would say it", "bad": "Has a missing word or a wrong verb form"}
+    easy = {"good": "Everyday words. Someone with basic school English understands all of it", "bad": "Has formal, official or hard words"}
     kinds = {key: fact["story"] for key, fact in facts().items()} | {
         "other": "An honest message, or a different scam such as a bank, job, prize or parcel message"}
     tricks = {f"t{n}": label for n, label in enumerate(labels(name))} | {"none": "None of these fits"}
     pick = lambda ask, options: {"type": "choice", "instructions": ask, "criteria": options}
     answers = decide({
         **{f"grammar{n}": pick(f'Judge the grammar of this text: "{line}"', grammar) for n, line in enumerate([item["hook"], *item["messages"]])},
+        **{f"easy{n}": pick(f'How easy are the words in this text? "{line}"', easy) for n, line in enumerate(item["messages"])},
         "scam": pick(f'What is this message? "{text}"', kinds),
         "hook": pick(f'Which message does this line belong to? "{item["hook"]}"', kinds),
         **{f"sign{n}": pick(f'A scam message says: "{text}" Which trick do the words "{words}" show?', tricks) for n, words in enumerate(item["signs"])}})
     sure = lambda key, option: answers[key]["probabilities"].get(option, 0)
-    wrong = [f"{key} {sure(key, 'good'):.2f}" for key in answers if key.startswith("grammar") and sure(key, "good") < .35]
+    # Strict on purpose (measured 27 Dec 2026: the broken drafts score under .35 and .1, a few approved lines under these).
+    # Dropping a fair draft costs nothing: the writer makes more.
+    wrong = [f"{key} {sure(key, 'good'):.2f}" for key in answers for kind, least in (("grammar", .5), ("easy", .3))
+             if key.startswith(kind) and sure(key, "good") < least]
     wrong += [f"{key} looks like {answers[key]['choice']}" for key in ("scam", "hook") if sure(key, name) < .5]
     best = [answers[f"sign{n}"]["choice"] for n in range(3)]
     wrong += [f"sign {n + 1} unclear {sure(f'sign{n}', key):.2f}" for n, key in enumerate(best) if key == "none" or sure(f"sign{n}", key) < .3]

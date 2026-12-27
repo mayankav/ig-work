@@ -10,7 +10,8 @@
   "must": [
    "power|electric|supply|light|meter|connection",
    "call|phone|ring|contact|speak"
-  ]
+  ],
+  "needs": "Sentence 1 blames the electricity bill or the meter. Sentence 2 says when the power will be cut. Sentence 3 tells the victim to call someone."
  },
  "arrest": {
   "rule": "Police don’t arrest\nanyone on a\nvideo call.",
@@ -22,9 +23,10 @@
   "story": "A message from fake police says the reader, or someone they love, is part of a crime and is now under “digital arrest”. They must stay on a video call and pay money.",
   "must": [
    "digital arrest",
-   "video call",
+   "call|camera|video",
    "pay|send|transfer|move|deposit"
-  ]
+  ],
+  "needs": "Sentence 1 is the police saying what the victim, or someone they love, did wrong. Sentence 2 tells the victim they are under digital arrest and must stay on the video call. Sentence 3 orders the victim to pay money now."
  },
  "qr": {
   "rule": "You never scan\na QR code to\nreceive money.",
@@ -37,6 +39,7 @@
   "must": [
    "QR|scan",
    "UPI PIN"
-  ]
+  ],
+  "needs": "Sentence 1 is a buyer agreeing at once to buy one named second-hand thing for a named price. Sentence 2 says to scan the QR code to receive the money. Sentence 3 tells the victim to enter their UPI PIN. Use the exact words QR code and UPI PIN."
  }
 }
