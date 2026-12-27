@@ -169,12 +169,12 @@ def decide(questions: dict) -> dict:
 def write(folder: Path, need: dict[str, int]) -> list[dict]:
     """Write and check until every scam has what it needs, or three rounds are over. Half a refill is still a refill."""
     fresh: list[dict] = []
-    known = stock()
+    known, stop = stock(), time.monotonic() + 20 * 60  # slow AI must not eat the Mac's hour
     for name, count in need.items():
         number = max(int(item["id"].split("-")[1]) for item in known if item["scam"] == name)
         kept = 0
         for _ in range(3):
-            if kept >= count:
+            if kept >= count or time.monotonic() > stop:
                 break
             try:
                 drafts = ask(name, min(8, 2 * (count - kept)))

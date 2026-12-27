@@ -1,4 +1,4 @@
-"""Real photos of Apple's Messages app. Changed: the sample sender number, the red highlight, and the camera cut-out put back (island.png, from Apple's own screenshot tool)."""
+"""Real photos of Apple's Messages app. Changed: the sample sender number, the red highlight, the camera cut-out put back (island.png, from Apple's own screenshot tool), and the plain person icon (avatar.png, from our own capture) where newer iOS shows made-up initials."""
 import numpy as np,re
 from functools import lru_cache
 from PIL import Image,ImageDraw,ImageFilter
@@ -15,10 +15,10 @@ def boxes(ink,x0,y0):                             # words as boxes, in reading o
     return out
 @lru_cache(None)
 def load(name,message,number='nn.png'):           # message uses [[...]] around each sign
-    a=np.asarray(Image.open(name).convert('RGB')).astype(float); a[30:160,380:830]*=1-np.asarray(Image.open('island.png'))[...,3:]/255; n=np.asarray(Image.open(number))[...,3]/255; y,x=np.where(n>.5); n=n[y.min()-2:y.max()+3,x.min()-2:x.max()+3]; h,w=n.shape
+    a=np.asarray(Image.open(name).convert('RGB')).astype(float); a[30:160,380:830]*=1-np.asarray(Image.open('island.png'))[...,3:]/255; a[180:352,500:706]=np.asarray(Image.open('avatar.png')); n=np.asarray(Image.open(number))[...,3]/255; y,x=np.where(n>.5); n=n[y.min()-2:y.max()+3,x.min()-2:x.max()+3]; h,w=n.shape
     a[376:432,350:832]=a[376:432,346:347]; X=591-w//2; Y=378; a[Y:Y+h,X:X+w]*=(1-n[...,None]); num=(X+2,Y+2,X+w-2,Y+h-2)
     bub=(abs(a-[233,233,235]).sum(-1)<8); rows=np.flatnonzero(bub[600:1700,60:200].sum(1)>60)+600; end=rows[np.flatnonzero(np.diff(np.r_[rows,9999])>25)[0]]+1
-    W=boxes(a[610:end,66:900].mean(-1)<120,66,610); T=re.findall(r'\[\[|\]\]|[^\s\[\]]+',message); sg=0; k=0; S={}; i=0
+    top=rows[0]; W=boxes(a[top:end,66:900].mean(-1)<120,66,top); T=re.findall(r'\[\[|\]\]|[^\s\[\]]+',message); sg=0; k=0; S={}; i=0
     for t in T:
         if t=='[[': k+=1; sg=k
         elif t==']]': sg=0

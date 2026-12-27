@@ -44,7 +44,7 @@ def key(name: str) -> str:
 
 
 def _gemini(model: str, api_key: str, system: str, user: str, temperature: float) -> requests.Response:
-    return requests.post(GEMINI_URL.format(model=model), timeout=120, headers={"x-goog-api-key": api_key}, json={
+    return requests.post(GEMINI_URL.format(model=model), timeout=60, headers={"x-goog-api-key": api_key}, json={
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": user}]}],
         "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"},
@@ -57,7 +57,7 @@ def _gemini_text(body: dict) -> str:
 
 
 def _groq(model: str, api_key: str, system: str, user: str, temperature: float) -> requests.Response:
-    return requests.post(GROQ_URL, timeout=120, headers={"Authorization": f"Bearer {api_key}"}, json={
+    return requests.post(GROQ_URL, timeout=60, headers={"Authorization": f"Bearer {api_key}"}, json={
         "model": model, "temperature": temperature, "reasoning_effort": "medium", "max_completion_tokens": 6000,
         "response_format": {"type": "json_object"},
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
@@ -90,6 +90,9 @@ def chat_json(system: str, user: str, temperature: float = 0.9) -> tuple[dict, s
         for attempt in range(2):
             try:
                 response = send(model, api_key, system, user, temperature)
+            except requests.Timeout:
+                last = f"{model}: no answer in time"
+                break  # it is hanging, so waiting again only burns the run's 20 minutes; try the next route
             except requests.RequestException as exc:
                 last = f"{model}: {type(exc).__name__}"
                 time.sleep(3)

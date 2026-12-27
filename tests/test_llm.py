@@ -65,3 +65,18 @@ def test_tank_warns_when_gemini_is_low_or_empty(monkeypatch):
     assert "used up" in telegram.tank()
     monkeypatch.setattr(llm, "left_today", lambda: {"gemini_left": 8, "gemini_total": 180, "gemini_refill": "12:30"})
     assert "running low" in telegram.tank()
+
+
+def test_a_hanging_model_is_tried_once_then_the_next_one(monkeypatch):
+    calls = []
+
+    def hang(model, *rest):
+        calls.append(model)
+        raise llm.requests.Timeout()
+
+    class Good:
+        status_code, headers, text = 200, {}, ""
+        json = staticmethod(lambda: {})
+
+    monkeypatch.setattr(llm, "routes", lambda: [("a", "k", hang, None), ("b", "k", lambda *x: Good, lambda body: '{"ok": 1}')])
+    assert llm.chat_json("s", "u") == ({"ok": 1}, "b") and calls == ["a"]
