@@ -1,0 +1,100 @@
+name: Refill the scam Reels
+
+# Once a day: if fewer than 10 scam Reels are left, AI writes new ones, checks drop the weak
+# ones, and GitHub's Mac photographs them in Apple's Messages app. Nobody has to do anything.
+# It never posts. If a day is missed, the next one catches up.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      now:
+        description: "Make one new Reel for each scam even if the stock is full"
+        required: false
+        default: false
+        type: boolean
+  push:
+    branches: [test/scam-reel]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scam-reel-refill
+  cancel-in-progress: false
+
+env:
+  REFILL_NOW: ${{ (inputs.now || github.event_name == 'push') && '1' || '' }}
+  SS_HALT: ${{ vars.SS_HALT }}
+  TELEGRAM_BOT_TOKEN: ${{ github.event_name != 'push' && secrets.TELEGRAM_BOT_TOKEN || '' }}
+  TELEGRAM_CHAT_ID: ${{ github.event_name != 'push' && secrets.TELEGRAM_CHAT_ID || '' }}
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      need: ${{ steps.need.outputs.need }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install --quiet -r requirements.txt
+      - id: need
+        run: python -m suresilly.refill need
+
+  refill:
+    needs: look
+    if: needs.look.outputs.need != ''
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install --quiet -r requirements.txt
+
+      - name: Write new messages
+        id: write
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python -m suresilly.refill write "$RUNNER_TEMP/new"
+
+      - name: Photograph them in Messages
+        run: |
+          sudo ln -sf /var/db/timezone/zoneinfo/Asia/Kolkata /etc/localtime
+          bash suresilly/stock/capture/run.sh "$RUNNER_TEMP/new"
+
+      - name: Add the good ones to the stock
+        id: add
+        run: python -m suresilly.refill add "$RUNNER_TEMP/new"
+
+      - name: Save the stock
+        run: |
+          git config user.name suresilly-bot
+          git config user.email bot@suresilly.local
+          git add suresilly/stock
+          git diff --staged --quiet || git commit -m "auto: new scam Reels in the stock [skip ci]"
+          for try in 1 2 3; do git pull --rebase --autostash --quiet && git push && break; sleep 10; done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: refill
+          path: ${{ runner.temp }}/new/
+          retention-days: 7
+
+      - name: Tell the owner it didn't work
+        if: failure() || cancelled()
+        env:
+          FAILURE_REASON: ${{ steps.write.outputs.reason || steps.add.outputs.reason }}
+          JOB_STATUS: ${{ job.status }}
+        run: python -m suresilly.run notify-failure --what "Making new scam Reels" --kind stock

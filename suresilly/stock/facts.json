@@ -5,7 +5,12 @@
   "source": "Official warning: MSEDCL, Maharashtra’s power company",
   "name": "power cut",
   "send": "Send this to your parents.",
-  "tags": "#scamalert #electricitybill #cybercrime"
+  "tags": "#scamalert #electricitybill #cybercrime",
+  "story": "A text message says the home’s electricity will be cut because of a bill, and pushes the reader to phone a stranger who poses as an officer.",
+  "must": [
+   "power|electric|supply|light|meter|connection",
+   "call|phone|ring|contact|speak"
+  ]
  },
  "arrest": {
   "rule": "Police don’t arrest\nanyone on a\nvideo call.",
@@ -13,7 +18,13 @@
   "source": "Official warning: Government cyber crime centre, October 2024",
   "name": "digital arrest",
   "send": "Send this to someone who would believe the call.",
-  "tags": "#digitalarrest #scamalert #cybercrime"
+  "tags": "#digitalarrest #scamalert #cybercrime",
+  "story": "A message from fake police says the reader, or someone they love, is part of a crime and is now under “digital arrest”. They must stay on a video call and pay money.",
+  "must": [
+   "digital arrest",
+   "video call",
+   "pay|send|transfer|move|deposit"
+  ]
  },
  "qr": {
   "rule": "You never scan\na QR code to\nreceive money.",
@@ -21,6 +32,11 @@
   "source": "Official warning: NPCI, which runs UPI",
   "name": "QR code",
   "send": "Know someone who sells online? Send this.",
-  "tags": "#upi #qrcodescam #scamalert"
+  "tags": "#upi #qrcodescam #scamalert",
+  "story": "A stranger wants to buy something the reader is selling online. The stranger sends a QR code and says scanning it and typing the UPI PIN will bring the money in, when it really takes money out.",
+  "must": [
+   "QR|scan",
+   "UPI PIN"
+  ]
  }
 }

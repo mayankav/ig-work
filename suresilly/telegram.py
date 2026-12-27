@@ -158,6 +158,7 @@ PLAIN = (
     ("writer could not", "Gemini (the AI that writes our posts) kept writing posts that broke our rules.", ""),
     ("too much text", "The words were too long to fit on the slide.", ""),
     ("font did not load", "The slide couldn't be drawn in our font (Fraunces).", ""),
+    ("no new", "The new scam Reels weren't good enough to keep, so I threw them away.", ""),
     ("reel", "The Reel's video couldn't be made (ffmpeg, the video tool, failed).", ""),
     ("executable doesn't exist", "Chromium (the browser that draws our slides) didn't install on GitHub.", ""),
     ("never went live", "The slides didn't finish uploading to media.suresilly.com (where the pictures are hosted) in time.", ""),
@@ -210,6 +211,8 @@ AFTER = {
     "reply": ("reply <code>approve</code> to the preview card again to try once more, or <code>disapprove</code> to drop it.",
               "this post stays unposted. The next post is at {slot}."),
     "message": ("send your message again.", "nothing changes. The next post is at {slot}."),
+    "stock": ("nothing. It tries again tomorrow.",
+              "posting carries on with the scam Reels that are left. If they run out, the next post is a one-liner."),
     "numbers": ("nothing. It tries again within the hour.", "nothing breaks. Only the numbers for that post wait."),
 }
 
@@ -225,6 +228,13 @@ def failed(what: str, reason: str, *, kind: str = "post", run_url: str = "") -> 
     if run_url:
         text += f'\n<a href="{html.escape(run_url)}">Technical log on GitHub ↗</a>'
     return text
+
+
+def refilled(items: list[dict], left: int) -> str:
+    """New scam Reels are ready. Only news: each one still gets its own preview before it posts."""
+    lines = "\n".join(f"• <b>“{esc(item['hook'])}”</b>\n  <i>{esc(' '.join(item['messages']))}</i>" for item in items)
+    return (f"📦 <b>{len(items)} new scam Reels are ready</b> ({left} in stock)\n\n<blockquote expandable>{lines}</blockquote>\n\n"
+            "<b>What you can do:</b> nothing. Each one gets its own preview first, and you can stop it there.")
 
 
 def open_reviews(rows: list[dict]) -> str:

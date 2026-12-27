@@ -27,7 +27,7 @@ The writer reads `GEMINI_API_KEY` (or `GROQ_API_KEY`) from the environment or fr
 
 Mornings alternate between a **list** (7–9 slides) and a **story** (6–8 slides). Evenings are a **one-liner**, posted as a Reel.
 
-A **scam alert** Reel (`--format scam`, or `format: scam` on `auto-post.yml`) is made only when asked for. `scam.py` takes the next unused one from `suresilly/stock/`: no AI, no Mac. When the stock is empty it makes a one-liner instead. The card says how many are left. How to add more is in `suresilly/stock/README.md`.
+A **scam alert** Reel (`--format scam`, or `format: scam` on `auto-post.yml`) is made only when asked for. `scam.py` takes the next unused one from `suresilly/stock/`: no AI, no Mac. When the stock is empty it makes a one-liner instead. The card says how many are left. `refill.yml` keeps the stock full on its own: when fewer than 10 are left, `refill.py` has AI write new messages (Claude Sonnet if `ANTHROPIC_API_KEY` is set, else the free models), drops the weak ones, and GitHub's Mac photographs them. More in `suresilly/stock/README.md`.
 
 ## Loose rules
 
@@ -46,7 +46,7 @@ The Worker dispatches `auto-post.yml`, `review-window.yml` and `review.yml` by n
 ## Layout
 
 ```
-suresilly/          write · render · mascot · reel · music · scam · review · instagram · threads · telegram · run · llm
+suresilly/          write · render · mascot · reel · music · scam · refill · review · instagram · threads · telegram · run · llm
 suresilly/assets/   fonts (Fraunces, Inter; both OFL) and 75 donkey poses
 suresilly/stock/    scam Reels made in advance: words, real iPhone screens, art, sound, official rules
 posts/<slug>/       post.json · caption.txt · contact_sheet.png · review.json · published.json

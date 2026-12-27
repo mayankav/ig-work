@@ -107,7 +107,14 @@ def build(fmt: str | None, slot: str, new: bool = False) -> Path | None:
     post_dir = POSTS / f"{now:%Y%m%d_%H%M}_{slugify(post['slides'][0]['text'])}"
     post_dir.mkdir(parents=True, exist_ok=False)
     post["slug"] = post_dir.name
-    draw(post, post_dir)
+    try:
+        draw(post, post_dir)
+    except RuntimeError as error:
+        if fmt != "scam":
+            raise
+        shutil.rmtree(post_dir)  # the page still posts: a one-liner goes out, and you hear about the Reel
+        telegram.send(telegram.failed("The scam Reel", str(error)))
+        return build("oneliner", slot, new=True)
     print(f"Made {post_dir.relative_to(ROOT)}: {len(post['slides'])} slide(s), {fmt}.")
     output(slug=post_dir.name)
     return post_dir
