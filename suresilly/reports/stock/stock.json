@@ -1,0 +1,401 @@
+[
+ {
+  "id": "power-1",
+  "scam": "power",
+  "hook": "Your power will be cut tonight.",
+  "messages": [
+   "Dear customer, your power will be cut tonight at 9:30 pm.",
+   "Your last month's bill is not updated. Please call our officer immediately."
+  ],
+  "signs": [
+   {
+    "label": "A scary deadline",
+    "words": "cut tonight at 9:30 pm."
+   },
+   {
+    "label": "A vague bill problem",
+    "words": "bill is not updated."
+   },
+   {
+    "label": "Asks you to call",
+    "words": "call our officer immediately."
+   }
+  ]
+ },
+ {
+  "id": "power-2",
+  "scam": "power",
+  "hook": "Pay now or sit in the dark.",
+  "messages": [
+   "Your electricity bill of ₹4,860 is still showing unpaid.",
+   "Supply will stop within 2 hours. Phone the billing manager on his personal number now."
+  ],
+  "signs": [
+   {
+    "label": "No bill number",
+    "words": "is still showing unpaid."
+   },
+   {
+    "label": "Only 2 hours to act",
+    "words": "within 2 hours."
+   },
+   {
+    "label": "A personal number",
+    "words": "on his personal number now."
+   }
+  ]
+ },
+ {
+  "id": "power-3",
+  "scam": "power",
+  "hook": "Your meter will be removed today.",
+  "messages": [
+   "Your meter verification has failed due to an incomplete bill record.",
+   "Our staff will remove the meter today. To stop this, ring the helpdesk person right away."
+  ],
+  "signs": [
+   {
+    "label": "A made-up problem",
+    "words": "meter verification has failed"
+   },
+   {
+    "label": "A same-day threat",
+    "words": "remove the meter today."
+   },
+   {
+    "label": "Asks you to call",
+    "words": "ring the helpdesk person right away."
+   }
+  ]
+ },
+ {
+  "id": "power-4",
+  "scam": "power",
+  "hook": "No electricity from 8 pm onwards.",
+  "messages": [
+   "Notice: your connection will be disconnected at 8 pm due to a payment error.",
+   "Do not visit the office, it is closed. Speak to the duty officer by phone only."
+  ],
+  "signs": [
+   {
+    "label": "A scary deadline",
+    "words": "disconnected at 8 pm"
+   },
+   {
+    "label": "Stops you checking",
+    "words": "Do not visit the office,"
+   },
+   {
+    "label": "Phone calls only",
+    "words": "Speak to the duty officer"
+   }
+  ]
+ },
+ {
+  "id": "power-5",
+  "scam": "power",
+  "hook": "Last warning: pay your light bill.",
+  "messages": [
+   "This is the final warning for your light connection.",
+   "Your last month's payment has not reached us.",
+   "Call the line officer in 15 minutes or face disconnection."
+  ],
+  "signs": [
+   {
+    "label": "Scares you first",
+    "words": "This is the final warning"
+   },
+   {
+    "label": "No bill number",
+    "words": "has not reached us."
+   },
+   {
+    "label": "Asks you to call",
+    "words": "Call the line officer"
+   }
+  ]
+ },
+ {
+  "id": "power-6",
+  "scam": "power",
+  "hook": "Your supply stops before morning.",
+  "messages": [
+   "Sir or madam, your electricity account is blocked for wrong bill details.",
+   "Power will go off before 6 am. Kindly contact our senior officer on call tonight."
+  ],
+  "signs": [
+   {
+    "label": "A made-up problem",
+    "words": "account is blocked"
+   },
+   {
+    "label": "A scary deadline",
+    "words": "go off before 6 am."
+   },
+   {
+    "label": "Asks you to call",
+    "words": "contact our senior officer on call"
+   }
+  ]
+ },
+ {
+  "id": "arrest-1",
+  "scam": "arrest",
+  "hook": "You are under digital arrest.",
+  "messages": [
+   "This is the police. Your parcel has illegal items, so you are under digital arrest.",
+   "Stay on the video call and do not tell your family.",
+   "Pay ₹50,000 today."
+  ],
+  "signs": [
+   {
+    "label": "A fake arrest",
+    "words": "under digital arrest."
+   },
+   {
+    "label": "Arrest by video call",
+    "words": "Stay on the video call"
+   },
+   {
+    "label": "Asks for money",
+    "words": "Pay ₹50,000 today."
+   }
+  ]
+ },
+ {
+  "id": "arrest-2",
+  "scam": "arrest",
+  "hook": "Do not hang up on the police.",
+  "messages": [
+   "A police case is filed on your ID. Join the video call in 10 minutes.",
+   "You are under digital arrest now. Keep this secret from everyone.",
+   "Pay the fee to avoid jail."
+  ],
+  "signs": [
+   {
+    "label": "Arrest by video call",
+    "words": "Join the video call"
+   },
+   {
+    "label": "Tells you to hide it",
+    "words": "secret from everyone."
+   },
+   {
+    "label": "Asks for money",
+    "words": "Pay the fee to avoid jail."
+   }
+  ]
+ },
+ {
+  "id": "arrest-3",
+  "scam": "arrest",
+  "hook": "Your SIM was used in a crime.",
+  "messages": [
+   "This is the police. Your SIM card was used for fraud.",
+   "You are under digital arrest, so keep your camera on in the video call.",
+   "Send ₹25,000. You will get it back."
+  ],
+  "signs": [
+   {
+    "label": "A fake arrest",
+    "words": "under digital arrest,"
+   },
+   {
+    "label": "Watches you on camera",
+    "words": "keep your camera on"
+   },
+   {
+    "label": "Promises a refund",
+    "words": "You will get it back."
+   }
+  ]
+ },
+ {
+  "id": "arrest-4",
+  "scam": "arrest",
+  "hook": "Police case. Tell no one at all.",
+  "messages": [
+   "This is a police officer. If you tell anyone, you will be jailed.",
+   "Your digital arrest has started. Do not leave the video call.",
+   "Send your savings for checking."
+  ],
+  "signs": [
+   {
+    "label": "Tells you to hide it",
+    "words": "If you tell anyone,"
+   },
+   {
+    "label": "You can’t hang up",
+    "words": "Do not leave the video call."
+   },
+   {
+    "label": "Wants your savings",
+    "words": "Send your savings for checking."
+   }
+  ]
+ },
+ {
+  "id": "arrest-5",
+  "scam": "arrest",
+  "hook": "Police are checking your account.",
+  "messages": [
+   "Police have found black money in your bank account.",
+   "To avoid digital arrest, sit alone in a room on a video call.",
+   "Move your money to our safe account."
+  ],
+  "signs": [
+   {
+    "label": "A shocking claim",
+    "words": "found black money"
+   },
+   {
+    "label": "Keeps you alone",
+    "words": "sit alone in a room"
+   },
+   {
+    "label": "A “safe” account",
+    "words": "to our safe account."
+   }
+  ]
+ },
+ {
+  "id": "arrest-6",
+  "scam": "arrest",
+  "hook": "The police have your son. Pay now.",
+  "messages": [
+   "This is the police. Your son has been caught in a drug case.",
+   "He is under digital arrest. Stay on the video call and pay ₹80,000 to free him."
+  ],
+  "signs": [
+   {
+    "label": "A family scare",
+    "words": "Your son has been caught"
+   },
+   {
+    "label": "Arrest by video call",
+    "words": "Stay on the video call"
+   },
+   {
+    "label": "Asks for money",
+    "words": "pay ₹80,000 to free him."
+   }
+  ]
+ },
+ {
+  "id": "qr-1",
+  "scam": "qr",
+  "hook": "Scan this QR to get ₹8,000.",
+  "messages": [
+   "I want to buy your sofa. I am sending the full payment of ₹8,000 now.",
+   "Scan this QR code to receive the money, then enter your UPI PIN."
+  ],
+  "signs": [
+   {
+    "label": "Pays without looking",
+    "words": "sending the full payment"
+   },
+   {
+    "label": "Scan to get money",
+    "words": "Scan this QR code to receive"
+   },
+   {
+    "label": "Asks for your PIN",
+    "words": "enter your UPI PIN."
+   }
+  ]
+ },
+ {
+  "id": "qr-2",
+  "scam": "qr",
+  "hook": "Scan my QR to get your advance.",
+  "messages": [
+   "Your study table is good. I will pay a ₹1,500 advance before others take it.",
+   "Please scan my QR and enter your UPI PIN, then you will get the amount."
+  ],
+  "signs": [
+   {
+    "label": "A buyer in a hurry",
+    "words": "before others take it."
+   },
+   {
+    "label": "Scan to get money",
+    "words": "Please scan my QR"
+   },
+   {
+    "label": "Asks for your PIN",
+    "words": "enter your UPI PIN,"
+   }
+  ]
+ },
+ {
+  "id": "qr-3",
+  "scam": "qr",
+  "hook": "Scan fast, my driver is leaving.",
+  "messages": [
+   "My driver is coming for your washing machine in 20 minutes.",
+   "Scan the QR I sent and ₹6,000 will reach your account. Enter your UPI PIN quickly."
+  ],
+  "signs": [
+   {
+    "label": "A buyer in a hurry",
+    "words": "in 20 minutes."
+   },
+   {
+    "label": "Scan to get money",
+    "words": "Scan the QR I sent"
+   },
+   {
+    "label": "Asks for your PIN",
+    "words": "Enter your UPI PIN quickly."
+   }
+  ]
+ },
+ {
+  "id": "qr-4",
+  "scam": "qr",
+  "hook": "My payment is stuck, scan this.",
+  "messages": [
+   "I will take your old phone for ₹5,500. My payment is stuck on hold.",
+   "Scan this code and the money will come to your account.",
+   "It will ask for your UPI PIN, just enter it."
+  ],
+  "signs": [
+   {
+    "label": "A stuck payment",
+    "words": "payment is stuck on hold."
+   },
+   {
+    "label": "Scan to get money",
+    "words": "Scan this code and the money"
+   },
+   {
+    "label": "Asks for your PIN",
+    "words": "ask for your UPI PIN,"
+   }
+  ]
+ },
+ {
+  "id": "qr-5",
+  "scam": "qr",
+  "hook": "Your cycle is sold, scan here.",
+  "messages": [
+   "I like your cycle and will not bargain. ₹3,200 is fine for me.",
+   "To get the money, open this QR in your payment app and scan it.",
+   "After that, give your UPI PIN to confirm."
+  ],
+  "signs": [
+   {
+    "label": "Too easy a deal",
+    "words": "will not bargain."
+   },
+   {
+    "label": "Scan to get money",
+    "words": "and scan it."
+   },
+   {
+    "label": "Asks for your PIN",
+    "words": "give your UPI PIN"
+   }
+  ]
+ }
+]
