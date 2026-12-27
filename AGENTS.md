@@ -25,9 +25,7 @@ The writer reads `GEMINI_API_KEY` (or `GROQ_API_KEY`) from the environment or fr
 5. You reply to the card with `approve`, `disapprove`, `redo all` or `redo images 2,4`. If you stay silent for 1 hour, it posts. Every reply case, including repeated or conflicting replies, is in `docs/telegram-approval.md`.
 6. `review-window.yml` carries out your reply, and the Instagram link comes back in Telegram. A one-liner then goes to Threads too (`threads.py`; setup in `docs/threads.md`). A Threads failure never touches the Instagram post. The 08:00 and 20:00 runs renew the Instagram and Threads tokens weekly (`tokens.py`; needs the `SECRETS_PAT` secret).
 
-Mornings alternate between a **list** (7–9 slides) and a **story** (6–8 slides). Evenings are a **one-liner**, posted as a Reel.
-
-A **scam alert** Reel (`--format scam`, or `format: scam` on `auto-post.yml`) is made only when asked for. `scam.py` takes the next unused one from `suresilly/stock/`: no AI, no Mac. When the stock is empty it makes a one-liner instead. The card says how many are left. `refill.yml` keeps the stock full on its own: when fewer than 10 are left, `refill.py` has AI write new messages (Claude Sonnet if `ANTHROPIC_API_KEY` is set, else the free models), drops the weak ones, and GitHub's Mac photographs them. More in `suresilly/stock/README.md`.
+Mornings alternate between a **list** (7–9 slides) and a **story** (6–8 slides). Evenings are a **scam alert** Reel. `scam.py` takes the next unused one from `suresilly/stock/`: no AI, no Mac. When the stock is empty it makes a one-liner instead. The card says how many are left. `refill.yml` keeps the stock full on its own: when fewer than 10 are left, `refill.py` has AI write new messages (Claude Sonnet if `ANTHROPIC_API_KEY` is set, else the free models), drops the weak ones, and GitHub's Mac photographs them. More in `suresilly/stock/README.md`.
 
 ## Loose rules
 

@@ -31,8 +31,8 @@ def test_every_reel_is_used_once_and_the_scams_take_turns(posts):
         item = scam.left()[0]
         order.append(item)
         show(posts, len(order), item)
-    assert Counter(i["id"] for i in order) == Counter(i["id"] for i in ALL) and len(order) == 20
-    assert all(len({i["scam"] for i in order[n:n + 3]}) == 3 for n in range(0, 18, 3))
+    assert Counter(i["id"] for i in order) == Counter(i["id"] for i in ALL)
+    assert all(len({i["scam"] for i in order[n:n + 3]}) == 3 for n in range(0, 3 * min(Counter(i["scam"] for i in ALL).values()), 3))
 
 
 def test_a_reel_you_never_saw_is_offered_again(posts):
@@ -54,9 +54,9 @@ def test_every_stock_item_makes_a_whole_post(item, monkeypatch):
 def test_build_makes_a_scam_post_without_the_writer(posts, monkeypatch):
     monkeypatch.setattr(run, "write_post", lambda *a: pytest.fail("no AI for a scam Reel"))
     post = run.load(run.build("scam", "", new=True))
-    assert post["format"] == "scam" and post["stock_left"] == 19
+    assert post["format"] == "scam" and post["stock_left"] == len(ALL) - 1
     card = telegram.review_card(post, "0" * 16)
-    assert "19 more scam Reels" in card and "redo images" not in card and "🎬 Reel, 19.7s ·" not in card
+    assert f"{len(ALL) - 1} more scam Reels" in card and "redo images" not in card and "🎬 Reel, 19.7s ·" not in card
     assert "Review ID" in card and "🎬 Reel, 19.7s" in card
 
 

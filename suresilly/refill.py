@@ -75,12 +75,19 @@ These openings are taken, so write about something else:
 Return JSON: {{"examples":[{{"hook":"","messages":["","",""]}}]}}"""
     for writer in (claude, qwen, free):  # the best one that answers today
         try:
-            examples = [{**example, "signs": example["messages"]} for example in writer(prompt)["examples"]]  # each sentence is one sign
+            examples = [{"hook": stop(example["hook"]), "messages": (lines := [stop(line) for line in example["messages"]]),
+                         "signs": lines} for example in writer(prompt)["examples"]]  # each sentence is one sign
             print(f"Written by {writer.__name__}.")
             return examples
         except Exception as error:
             print(f"{writer.__name__} did not write ({str(error)[:120]}).")
     raise llm.LLMError("no writer answered")
+
+
+def stop(line: str) -> str:
+    """End the sentence if the AI forgot to."""
+    line = " ".join(line.split())
+    return line if line.endswith((".", "!", "?")) else line + "."
 
 
 def qwen(prompt: str) -> dict:

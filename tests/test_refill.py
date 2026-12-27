@@ -63,8 +63,8 @@ def test_write_keeps_good_drafts_and_gives_new_ids(tmp_path, monkeypatch):
     monkeypatch.setattr(refill, "ask", lambda name, count: [{"hook": 1}, good, good])
     monkeypatch.setattr(refill, "judge", lambda item, name: ([], ["A", "B", "C"]))
     fresh = refill.write(tmp_path, {"power": 2})  # the second copy is too close to the first
-    assert [item["id"] for item in fresh] == ["power-7"]
-    assert json.loads((tmp_path / "jobs.json").read_text()) == [{"id": "power-7", "messages": good["messages"]}]
+    assert len(fresh) == 1 and fresh[0]["id"] not in {item["id"] for item in refill.stock()}
+    assert json.loads((tmp_path / "jobs.json").read_text()) == [{"id": fresh[0]["id"], "messages": good["messages"]}]
 
 
 def test_a_dead_checker_adds_nothing_unchecked(tmp_path, monkeypatch):
@@ -78,12 +78,12 @@ def test_add_takes_a_good_picture_and_refuses_a_wrong_one(tmp_path, stock_copy):
     real = next(i for i in STOCK if i["id"] == "qr-4")
     new = tmp_path / "new"
     new.mkdir()
-    shutil.copy2(scam.STOCK / "screens" / "qr-4.png", new / "qr-6.png")
-    shutil.copy2(scam.STOCK / "screens" / "power-2.png", new / "qr-7.png")  # another chat's picture
-    (new / "new.json").write_text(json.dumps([{**real, "id": "qr-6"}, {**real, "id": "qr-7"}, {**real, "id": "qr-8"}]))
-    assert [item["id"] for item in refill.add(new)] == ["qr-6"]
+    shutil.copy2(scam.STOCK / "screens" / "qr-4.png", new / "qr-901.png")
+    shutil.copy2(scam.STOCK / "screens" / "power-2.png", new / "qr-902.png")  # another chat's picture
+    (new / "new.json").write_text(json.dumps([{**real, "id": "qr-901"}, {**real, "id": "qr-902"}, {**real, "id": "qr-903"}]))
+    assert [item["id"] for item in refill.add(new)] == ["qr-901"]
     ids = [item["id"] for item in json.loads((stock_copy / "stock.json").read_text())]
-    assert "qr-6" in ids and "qr-7" not in ids and not (stock_copy / "screens" / "qr-7.png").exists()
+    assert "qr-901" in ids and "qr-902" not in ids and not (stock_copy / "screens" / "qr-902.png").exists()
 
 
 def test_the_refill_message_lists_the_new_reels():

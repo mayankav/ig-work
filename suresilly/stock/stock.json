@@ -471,7 +471,7 @@
  {
   "id": "power-7",
   "scam": "power",
-  "hook": "Your big bill is due now",
+  "hook": "Your big bill is due now.",
   "messages": [
    "Your meter shows a late fee.",
    "The power stops at 5 pm.",

@@ -45,7 +45,7 @@ def test_api_refuses_a_bad_token():
 
 
 def test_format_rotation():
-    assert run.format_for("2026-09-11_2000") == "oneliner"
+    assert run.format_for("2026-09-11_2000") == "scam"
     mornings = {run.format_for("2026-09-11_0800"), run.format_for("2026-09-12_0800")}
     assert mornings == {"list", "story"}
     assert run.format_for("") == "list"

@@ -46,12 +46,12 @@ def halted() -> bool:
 
 
 def format_for(slot: str) -> str:
-    """Mornings alternate list and story; evenings are one-liners."""
+    """Mornings alternate list and story; evenings are scam alert Reels (a one-liner if none is left)."""
     match = re.fullmatch(r"(\d{4}-\d{2}-\d{2})_(\d{2})00", slot or "")
     if not match:
         return "list"
     if match.group(2) == "20":
-        return "oneliner"
+        return "scam"
     return "list" if date.fromisoformat(match.group(1)).toordinal() % 2 == 0 else "story"
 
 

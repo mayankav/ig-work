@@ -13,8 +13,6 @@ on:
         required: false
         default: false
         type: boolean
-  push:
-    branches: [test/scam-reel]
 
 permissions:
   contents: write
@@ -24,10 +22,10 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  REFILL_NOW: ${{ (inputs.now || github.event_name == 'push') && '1' || '' }}
+  REFILL_NOW: ${{ inputs.now && '1' || '' }}
   SS_HALT: ${{ vars.SS_HALT }}
-  TELEGRAM_BOT_TOKEN: ${{ github.event_name != 'push' && secrets.TELEGRAM_BOT_TOKEN || '' }}
-  TELEGRAM_CHAT_ID: ${{ github.event_name != 'push' && secrets.TELEGRAM_CHAT_ID || '' }}
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
 
 jobs:
   look:
