@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Photograph three chats
         run: |
-          sudo systemsetup -settimezone Asia/Kolkata >/dev/null
+          sudo ln -sf /var/db/timezone/zoneinfo/Asia/Kolkata /etc/localtime; date
           mkdir out && python3 - <<'P'
           import json
           json.dump([dict(id=r["id"], messages=r["messages"]) for r in json.load(open("suresilly/stock/stock.json"))
