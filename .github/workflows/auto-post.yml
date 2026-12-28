@@ -130,8 +130,8 @@ jobs:
           git config user.email bot@suresilly.local
           git add posts state
           git diff --staged --quiet || git commit -m "auto: post ${{ steps.build.outputs.slug }} [skip ci]"
-          git pull --rebase --quiet
-          git push
+          for try in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 10; done
+          exit 1
 
       - name: Fetch the image host
         if: steps.stage.outputs.review_token != ''

@@ -61,6 +61,8 @@ def make(post: dict, post_dir: Path) -> None:
     for number, second in enumerate(STILLS, 1):
         do(ffmpeg, "-y", "-loglevel", "error", "-ss", str(second), "-i", str(video), "-frames:v", "1", "-q:v", "2",
            str(slides / f"{number:02d}.jpg"))
+    if len(list(slides.glob("*.jpg"))) != len(STILLS):
+        raise RenderError("The Reel came out shorter than it should be.")
     do(ffmpeg, "-y", "-loglevel", "error", "-i", str(slides / "%02d.jpg"), "-vf", "scale=360:-1,tile=3x2:padding=16:margin=16:color=white",
        "-frames:v", "1", "-update", "1", str(post_dir.resolve() / "contact_sheet.png"))
     post["reel"] = {"seconds": 19.7}

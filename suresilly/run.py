@@ -149,7 +149,7 @@ def stage(post_dir: Path, parent: str | None = None) -> dict:
     return record
 
 
-def wait_for_hosting(record: dict, tries: int = 18) -> None:
+def wait_for_hosting(record: dict, tries: int = 36) -> None:
     import requests
     wanted = {name: digest for name, digest in record["files"].items()
               if name in ("contact_sheet.png", "reel.mp4") or name.startswith("slides/")}

@@ -114,8 +114,8 @@ jobs:
           git config user.email bot@suresilly.local
           git add posts state
           git diff --staged --quiet || git commit -m "review: ${{ steps.act.outputs.result || 'unfinished' }} [skip ci]"
-          git pull --rebase --quiet
-          git push
+          for try in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 10; done
+          exit 1
 
       - name: Tell the owner it didn't work
         if: failure() || cancelled()

@@ -11,6 +11,7 @@ import json
 import os
 import re
 import secrets
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -79,8 +80,15 @@ def api(token: str, operation: str, body: dict | None = None) -> dict:
         f"{base}/review/{token}/{operation}", data=json.dumps(body or {}).encode(),
         headers={"Content-Type": "application/json", "User-Agent": "suresilly/2.0", "X-Review-Key": key})
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            result = json.load(response)
+        for left in (2, 1, 0) if operation in ("status", "complete") else (0,):  # the other two must not run twice
+            try:
+                with urllib.request.urlopen(request, timeout=30) as response:
+                    result = json.load(response)
+                break
+            except OSError as exc:  # a dropped connection, a timeout, or Cloudflare having a moment
+                if not left or getattr(exc, "code", 500) < 500:
+                    raise
+                time.sleep(10)
     except urllib.error.HTTPError as exc:
         try:
             detail = json.load(exc).get("error", "")

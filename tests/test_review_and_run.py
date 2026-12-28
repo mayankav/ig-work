@@ -165,7 +165,7 @@ def fake_graph(monkeypatch, refuse=None, live=None):
 
     def request(method, url, timeout=None, data=None, params=None):
         sent.append((method, url.rsplit("/", 1)[-1], data or params))
-        if method == "GET" and params["fields"] != "status_code":
+        if method == "GET" and not params["fields"].startswith("status_code"):
             return live or Reply(200, {})
         if method == "GET":
             return Reply(200, {"status_code": "FINISHED"})
@@ -225,6 +225,110 @@ def test_a_reel_sends_alt_text_and_still_goes_out_if_refused(tmp_path, monkeypat
     first, retry = [data for method, name, data in sent if method == "POST" and name == "media"]
     assert "alt_text" in first and "alt_text" not in retry and retry["media_type"] == "REELS"
     assert json.loads((post / "published.json").read_text())["alt_text"] == "0/1"
+
+
+def scripted(monkeypatch, publish=(), status=(), media=(), newest=None):
+    """Instagram answering from a script: each list is used up in order, then everything works."""
+    monkeypatch.setenv("IG_USER_ID", "1")
+    monkeypatch.setenv("IG_ACCESS_TOKEN", "IGAAtoken")
+    sent, queue = [], {"publish": list(publish), "status": list(status), "media": list(media)}
+    good = {"publish": Reply(200, {"id": "171"}), "status": Reply(200, {"status_code": "FINISHED"}), "media": Reply(200, {"id": "c1"})}
+
+    def request(method, url, timeout=None, data=None, params=None):
+        if method == "GET" and "timestamp" in params["fields"]:
+            return Reply(200, {"data": [newest] if newest else []})
+        if method == "GET" and not params["fields"].startswith("status_code"):
+            return Reply(200, {})
+        kind = "status" if method == "GET" else "publish" if url.endswith("media_publish") else "media"
+        sent.append((kind, data))
+        answer = queue[kind].pop(0) if queue[kind] else good[kind]
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+
+    monkeypatch.setattr(instagram.requests, "request", request)
+    return sent
+
+
+LOST = instagram.requests.ConnectionError("https://graph?access_token=IGAAtoken")
+BUSY = Reply(500, {"error": {"message": "try later", "code": 2}})
+STATUS = {name: Reply(200, {"status_code": name, "status": f"{name}: 2207001"}) for name in ("ERROR", "FINISHED", "PUBLISHED")}
+
+
+def reel(tmp_path):
+    post = make_post(tmp_path / "p", count=1)
+    return post, lambda: instagram.publish_reel(post, "https://a/reel.mp4", "hi", "words.")
+
+
+def test_a_reel_survives_hiccups_before_it_is_live(tmp_path, monkeypatch):
+    post, go = reel(tmp_path)
+    sent = scripted(monkeypatch, media=[LOST, BUSY], status=[BUSY, LOST])
+    assert go() == "171" and [kind for kind, _ in sent].count("publish") == 1
+
+
+def test_a_reel_instagram_could_not_process_is_uploaded_once_more(tmp_path, monkeypatch):
+    post, go = reel(tmp_path)
+    sent = scripted(monkeypatch, status=[STATUS["ERROR"]])
+    assert go() == "171"
+    assert ["alt_text" in data for kind, data in sent if kind == "media"] == [True, False]
+    (post / "published.json").unlink()
+    scripted(monkeypatch, status=[STATUS["ERROR"], STATUS["ERROR"]])
+    with pytest.raises(instagram.InstagramError, match="ERROR: 2207001"):
+        go()
+    assert not (post / "publication_pending.json").exists()
+
+
+def test_a_lost_publish_answer_never_posts_twice(tmp_path, monkeypatch):
+    post, go = reel(tmp_path)
+    now = instagram.datetime.now(instagram.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000")
+    sent = scripted(monkeypatch, publish=[LOST], status=[STATUS["FINISHED"], STATUS["PUBLISHED"]], newest={"id": "172", "timestamp": now})
+    assert go() == "172" and [kind for kind, _ in sent].count("publish") == 1
+    assert json.loads((post / "published.json").read_text())["media_id"] == "172"
+
+
+def test_an_old_post_is_never_taken_for_the_new_one(tmp_path, monkeypatch):
+    post, go = reel(tmp_path)
+    scripted(monkeypatch, publish=[LOST], status=[STATUS["FINISHED"], STATUS["PUBLISHED"]],
+             newest={"id": "9", "timestamp": "2026-12-01T00:00:00+0000"})
+    with pytest.raises(instagram.InstagramError, match="may or may not be live"):
+        go()
+    assert (post / "publication_pending.json").exists()  # so nothing posts it again by itself
+
+
+def test_publishing_is_tried_again_while_instagram_still_holds_the_reel(tmp_path, monkeypatch):
+    post, go = reel(tmp_path)
+    sent = scripted(monkeypatch, publish=[BUSY, BUSY])
+    assert go() == "171" and [kind for kind, _ in sent].count("publish") == 3
+    (post / "published.json").unlink()
+    scripted(monkeypatch, publish=[BUSY] * 3)
+    with pytest.raises(instagram.InstagramError, match="try later"):
+        go()
+    assert not (post / "publication_pending.json").exists()  # a later approve may try again
+
+
+def test_errors_never_carry_the_token(tmp_path, monkeypatch, capsys):
+    _, go = reel(tmp_path)
+    scripted(monkeypatch, media=[LOST] * 9)
+    with pytest.raises(instagram.InstagramError) as caught:
+        go()
+    assert "IGAAtoken" not in str(caught.value) + capsys.readouterr().out
+
+
+def test_the_review_service_is_asked_again_only_where_that_is_safe(monkeypatch):
+    monkeypatch.setenv("REVIEW_WINDOW_URL", "https://x")
+    monkeypatch.setenv("REVIEW_WINDOW_SECRET", "s")
+    calls = []
+
+    def flaky(request, timeout):
+        calls.append(request.full_url)
+        raise TimeoutError("slow")
+
+    monkeypatch.setattr(review.urllib.request, "urlopen", flaky)
+    for operation, tries in (("status", 3), ("complete", 3), ("claim", 1), ("register", 1)):
+        calls.clear()
+        with pytest.raises(OSError):
+            review.api("a" * 16, operation)
+        assert len(calls) == tries
 
 
 def test_a_failed_alt_text_check_never_fails_a_live_post(tmp_path, monkeypatch):

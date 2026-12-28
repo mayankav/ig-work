@@ -42,7 +42,7 @@ if __name__=='__main__':
     if len(sys.argv)>3:
         P=[round(float(x)*FPS) for x in sys.argv[3:]]; S=Image.new('RGB',(432*len(P),768)); [S.paste(frame(f).resize((432,768),Image.LANCZOS),(432*i,0)) for i,f in enumerate(P)]; S.save(sys.argv[2]); sys.exit()
     from multiprocessing import Pool
-    p=subprocess.Popen(f"ffmpeg -y -loglevel error -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r {FPS} -i - -i {J['sound']} -c:v libx264 -crf 15 -preset slow -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -b:a 256k -movflags +faststart -shortest {sys.argv[2]}",shell=True,stdin=subprocess.PIPE)
+    p=subprocess.Popen(f"ffmpeg -y -loglevel error -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r {FPS} -i - -i {J['sound']} -c:v libx264 -crf 15 -preset slow -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -level:v 4.0 -refs 4 -c:a aac -b:a 128k -movflags +faststart -shortest {sys.argv[2]}",shell=True,stdin=subprocess.PIPE)
     with Pool(5) as Q:
         for im in Q.imap(frame,range(N),4): p.stdin.write(im.tobytes())
-    p.stdin.close(); p.wait()
+    p.stdin.close(); sys.exit(p.wait())

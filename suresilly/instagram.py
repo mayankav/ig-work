@@ -30,24 +30,38 @@ def credentials() -> tuple[str, str]:
 
 
 def _call(method: str, url: str, **params) -> dict:
-    response = requests.request(method, url, timeout=60, **{"data" if method == "POST" else "params": params})
-    try:
-        body = response.json()
-    except ValueError:
-        body = {}
-    if response.status_code != 200:
-        message = body.get("error", {}).get("message") if isinstance(body.get("error"), dict) else ""
-        raise InstagramError(f"Instagram said HTTP {response.status_code}: {message or response.text[:200]}")
-    return body
+    """One Graph API call. A hiccup gets two more tries, except when publishing: _go_live looks before it repeats that."""
+    tries = 1 if url.endswith("/media_publish") else 3
+    for left in reversed(range(tries)):
+        try:
+            response = requests.request(method, url, timeout=60, **{"data" if method == "POST" else "params": params})
+        except requests.RequestException as error:
+            problem, hiccup = f"Instagram did not answer ({type(error).__name__}).", True
+        else:
+            try:
+                body = response.json()
+            except ValueError:
+                body = {}
+            if response.status_code == 200:
+                return body
+            error = body.get("error") if isinstance(body.get("error"), dict) else {}
+            problem = f"Instagram said HTTP {response.status_code}: {error.get('message') or response.text[:200]}"
+            # 1, 2, -1 and -2 are Meta's "try again" codes; 9004 is "could not fetch the file from our host".
+            hiccup = response.status_code >= 500 or error.get("is_transient") or error.get("code") in (1, 2, -1, -2, 9004)
+        if not (hiccup and left):
+            raise InstagramError(problem)
+        print(f"Trying again in 15 seconds: {problem}")
+        time.sleep(15)
 
 
 def _wait_until_ready(base: str, container: str, token: str, tries: int = 30) -> None:
     for _ in range(tries):
-        status = _call("GET", f"{base}/{container}", fields="status_code", access_token=token).get("status_code")
+        body = _call("GET", f"{base}/{container}", fields="status_code,status", access_token=token)
+        status = body.get("status_code")
         if status == "FINISHED":
             return
         if status in ("ERROR", "EXPIRED"):
-            raise InstagramError(f"Instagram could not process the upload ({status}).")
+            raise InstagramError(f"Instagram could not process the upload ({body.get('status') or status}).")
         time.sleep(4)
     raise InstagramError("Instagram took too long to process the upload.")
 
@@ -90,10 +104,34 @@ def _already(post: Path) -> str:
     return ""
 
 
+def _newest(base: str, user: str, token: str) -> str:
+    """The id of the post that went live in the last 15 minutes, or ""."""
+    latest = (_call("GET", f"{base}/{user}/media", fields="id,timestamp", limit=1, access_token=token).get("data") or [{}])[0]
+    if not latest.get("timestamp"):
+        return ""
+    age = datetime.now(timezone.utc) - datetime.strptime(latest["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+    return str(latest["id"]) if age.total_seconds() < 900 else ""
+
+
 def _go_live(post: Path, base: str, user: str, token: str, container: str) -> dict:
     """Publish a finished container and write the receipt."""
     (post / PENDING).write_text(json.dumps({"container_id": container}) + "\n")
-    media_id = _call("POST", f"{base}/{user}/media_publish", creation_id=container, access_token=token).get("id", "")
+    for left in (2, 1, 0):
+        try:
+            media_id = _call("POST", f"{base}/{user}/media_publish", creation_id=container, access_token=token).get("id", "")
+            break
+        except InstagramError as error:  # the answer can get lost after the post went live, so look before trying again
+            print(f"Checking whether it went live: {error}")
+            time.sleep(30)
+            status = _call("GET", f"{base}/{container}", fields="status_code", access_token=token).get("status_code")
+            if status == "PUBLISHED":
+                media_id = _newest(base, user, token)
+                break
+            if status != "FINISHED":
+                raise
+            if not left:
+                (post / PENDING).unlink()  # still unpublished for sure, so a later `approve` may try again
+                raise
     if not str(media_id).isdigit():
         raise InstagramError("Instagram gave no post id. It may or may not be live. Check before trying again.")
     record = {"media_id": str(media_id), "deck_slug": post.name,
@@ -110,9 +148,14 @@ def publish_reel(post: Path, video_url: str, caption: str, alt: str = "") -> str
     user, token = credentials()
     base = graph_base(token)
     # Meta's docs say Reels don't take alt text; send it anyway and let the check below say what stuck.
-    container = _container(base, user, token, alt, media_type="REELS", video_url=video_url, caption=caption,
-                           share_to_feed="true")
-    _wait_until_ready(base, container, token, tries=75)  # a video takes longer than an image: allow 5 minutes
+    video = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
+    container = _container(base, user, token, alt, **video)
+    try:
+        _wait_until_ready(base, container, token, tries=75)  # a video takes longer than an image: allow 5 minutes
+    except InstagramError as error:  # nothing is live yet, so a fresh upload is safe
+        print(f"Uploading the Reel once more: {error}")
+        container = _container(base, user, token, "", **video)
+        _wait_until_ready(base, container, token, tries=75)
     record = _go_live(post, base, user, token, container)
     if alt:
         record["alt_text"] = _alt_text_live(base, record["media_id"], token, carousel=False)
