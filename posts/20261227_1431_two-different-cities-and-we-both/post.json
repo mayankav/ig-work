@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "friendship",
+  "person": "a best friend who moved away",
+  "shape": "someone who lives far away now, and the one small habit you both kept",
+  "slides": [
+    {
+      "text": "two different cities, and we both still balance [[the butter knife on the sink edge]] for round two.",
+      "mood": "wistful",
+      "pose": "knowing_look"
+    }
+  ],
+  "caption": "you can move into three different flats, but breakfast still looks like the kitchen you used to share.\nsome things you borrow from someone and just never give back.\nsend this to the best friend who refuses to dirty a second knife.\n\n#friendshipquotes #bestfriendquotes #childhoodfriends #longdistancefriendship",
+  "alt": "an instagram post with text reading: two different cities, and we both still balance the butter knife on the sink edge for round two.",
+  "hook_options": [
+    "two different cities, and we both still balance [[the butter knife on the sink edge]] for round two.",
+    "we haven't shared a kitchen in five years, but neither of us washes [[the butter knife]] before the second slice.",
+    "you moved across the country, but we both still leave [[the butter knife balanced on the sink]] for round two."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.8-flash",
+  "slot": "2026-12-27_2000",
+  "created_at": "2026-12-27T14:31:39Z",
+  "slug": "20261227_1431_two-different-cities-and-we-both",
+  "reel": {
+    "seconds": 9.2,
+    "tune": "wistful"
+  }
+}

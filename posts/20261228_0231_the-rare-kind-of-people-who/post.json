@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "siblings",
+  "person": "a sister",
+  "shape": "rare kinds of people, and why you should keep them close",
+  "slides": [
+    {
+      "text": "the rare kind of people who make growing up less lonely",
+      "mood": "invite",
+      "pose": "point_right"
+    },
+    {
+      "text": "she takes the top bunk by the drafty window, leaving you the warm side next to the wall.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "she holds the umbrella over your shoulder at eight, [[letting her own left side get soaked]].",
+      "mood": "calm",
+      "pose": "umbrella"
+    },
+    {
+      "text": "she wraps the last pancake in foil at nine, leaving it on the counter for when you wake up.",
+      "mood": "calm",
+      "pose": "wiping_hands"
+    },
+    {
+      "text": "she lets you borrow her favorite green jacket, and [[pretends she forgot she bought it]].",
+      "mood": "warm",
+      "pose": "self_hug"
+    },
+    {
+      "text": "she keeps your six digit bike lock code in her phone notes, just in case you ever forget.",
+      "mood": "warm",
+      "pose": "phone_call"
+    },
+    {
+      "text": "she walks with you to the bus stop at seven in the cold, just so you do not walk alone.",
+      "mood": "wistful",
+      "pose": "walking"
+    },
+    {
+      "text": "save this for an evening when you miss having [[a sister who was always on your side]].",
+      "mood": "warm",
+      "pose": "offering"
+    }
+  ],
+  "caption": "some people know every clumsy phase you went through before you turned twenty.\nhaving a sister means having someone who knew you before life got complicated.\nsave this for a quiet sunday when you need to remember home.\n\n#siblings #sisterlove #siblinglove #oldersiblings",
+  "alt": "an eight slide instagram post sharing tiny everyday moments showing how a sister quietly cares for you.",
+  "hook_options": [
+    "the rare kind of people who make growing up less lonely",
+    "people who remember who you were before everything got loud",
+    "the quiet ones who hold onto your story when you forget it"
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-28_0800",
+  "created_at": "2026-12-28T02:31:35Z",
+  "slug": "20261228_0231_the-rare-kind-of-people-who"
+}
