@@ -81,7 +81,8 @@ jobs:
           git config user.email bot@suresilly.local
           git add suresilly/stock
           git diff --staged --quiet || git commit -m "auto: new scam Reels in the stock [skip ci]"
-          for try in 1 2 3; do git pull --rebase --autostash --quiet && git push && break; sleep 10; done
+          for try in 1 2 3; do git pull --rebase --autostash --quiet && git push && exit 0; sleep 10; done
+          exit 1  # not saved, so tell the owner
 
       - uses: actions/upload-artifact@v4
         if: always()

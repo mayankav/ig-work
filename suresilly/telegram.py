@@ -51,7 +51,7 @@ def review_card(post: dict, token: str, *, manual: bool = False, redo_of: str | 
                   "🎨 <code>redo images 2,4</code> · new donkey on those slides"))
     if "stock_left" in post:
         timer += f"\n📦 {post['stock_left']} more scam Reels are ready." + (
-            " Ask Claude for a new batch soon." if post["stock_left"] < 6 else "")
+            " New ones should have been made by now, so the refill may be failing." if post["stock_left"] < 6 else "")
     footer = f"Review ID: <code>{token}</code>"
 
     def build(slides_text: str, caption: str) -> str:
