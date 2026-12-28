@@ -1,0 +1,87 @@
+name: Rehearse a scam Reel (never posts)
+on:
+  push:
+    branches: [test/scam-reel]
+permissions:
+  contents: write
+jobs:
+  build:
+    strategy:
+      matrix:
+        item: [power-0, arrest-0, qr-0]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install --quiet -r requirements.txt && sudo apt-get install -y --no-install-recommends ffmpeg >/dev/null
+      - run: |
+          python - <<'P'
+          import json
+          from pathlib import Path
+          from suresilly import scam
+          items = {i["id"]: i for i in json.loads((scam.STOCK / "stock.json").read_text())}
+          scam.left = lambda: [items["${{ matrix.item }}"]]
+          post, out = scam.write(), Path("out/${{ matrix.item }}")
+          scam.make(post, out)
+          (out / "post.json").write_text(json.dumps(post, ensure_ascii=False))
+          P
+      - uses: actions/upload-artifact@v4
+        with: {name: "reel-${{ matrix.item }}", path: out/}
+  instagram:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install --quiet -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: {pattern: reel-*, path: out, merge-multiple: true}
+      - run: |
+          mkdir host && for d in out/*/; do cp "$d/reel.mp4" "host/$(basename $d).mp4"; done; ls -l host
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: host
+          destination_dir: slides/20261229_0000_rehearsal
+          keep_files: true
+          cname: media.suresilly.com
+      - env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python -u - <<'P'
+          import json, sys, time, requests
+          from pathlib import Path
+          from suresilly import instagram as ig
+          class Stop(Exception): pass
+          def stop(*a): raise Stop
+          ig._go_live = stop  # the rehearsal ends here
+          real = ig._call
+          def call(method, url, **p):
+              assert "media_publish" not in url
+              r = real(method, url, **p)
+              print("  ", method, url.split("/")[3], {k: v for k, v in r.items() if k != "id"}, flush=True)
+              return r
+          ig._call = call
+          user, token = ig.credentials()
+          base = ig.graph_base(token)
+          print("login works; posts used today:", real("GET", f"{base}/{user}/content_publishing_limit", fields="quota_usage,config", access_token=token).get("data"))
+          bad = 0
+          for version in ("v21.0", "v25.0"):
+              ig.graph_base = lambda token, v=version: f"https://graph.instagram.com/{v}"
+              for d in sorted(Path("out").iterdir()):
+                  if version != "v21.0" and d.name != "power-0": continue
+                  post, url = json.loads((d / "post.json").read_text()), f"https://media.suresilly.com/slides/20261229_0000_rehearsal/{d.name}.mp4"
+                  for _ in range(36):
+                      if requests.get(url, timeout=30).content == (d / "reel.mp4").read_bytes(): break
+                      time.sleep(10)
+                  start = time.time()
+                  try: ig.publish_reel(Path("nowhere"), url, post["caption"], post["alt"])
+                  except Stop: print("READY", version, d.name, round(time.time() - start), "s; caption", len(post["caption"]))
+                  except Exception as e: bad += 1; print("FAILED", version, d.name, e)
+          sys.exit(bad)
+          P
