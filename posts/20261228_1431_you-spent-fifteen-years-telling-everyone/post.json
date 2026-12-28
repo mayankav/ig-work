@@ -1,0 +1,28 @@
+{
+  "format": "oneliner",
+  "topic": "siblings",
+  "person": "a sister",
+  "shape": "an everyday thing everyone thinks they already understand, seen new through one small moment most people have lived",
+  "slides": [
+    {
+      "text": "you spent fifteen years telling everyone you were nothing alike, until you caught yourself [[holding your keys in your teeth]] at eight.",
+      "mood": "wise",
+      "pose": "realising"
+    }
+  ],
+  "caption": "she still does it every time she carries the groceries in.\nsome habits belong to both of you now.\nsend this to your sister who still carries everything in one trip.\n\n#siblings #sisterlove #siblinglove #growingupwithsiblings",
+  "alt": "a single slide with lowercase text about telling everyone you and your sister are nothing alike until you catch yourself holding your keys in your teeth, next to a small green donkey with a finger raised in realization.",
+  "hook_options": [
+    "you spent fifteen years telling everyone you were nothing alike, until you caught yourself [[holding your keys in your teeth]] at eight.",
+    "you spent ten years telling people you had nothing in common, until you caught yourself [[shutting the fridge with your elbow]] at seven.",
+    "you spent years calling her dramatic, until you caught yourself [[shutting the oven door with your foot]] at six."
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.5-flash",
+  "slot": "2026-12-28_2000",
+  "created_at": "2026-12-28T14:31:03Z",
+  "slug": "20261228_1431_you-spent-fifteen-years-telling-everyone",
+  "reel": {
+    "seconds": 10.8,
+    "tune": "wise"
+  }
+}
