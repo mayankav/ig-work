@@ -1,0 +1,35 @@
+{
+  "format": "scam",
+  "topic": "digital arrest",
+  "stock": "arrest-0",
+  "scam": "arrest",
+  "stock_left": 21,
+  "slides": [
+    {
+      "text": "You are under digital arrest now."
+    },
+    {
+      "text": "Sign 1: Arrest by video call"
+    },
+    {
+      "text": "Sign 2: “Tell no one”"
+    },
+    {
+      "text": "Sign 3: “Send money now”"
+    },
+    {
+      "text": "Police don’t arrest anyone on a video call."
+    },
+    {
+      "text": "Hang up. Call 1930."
+    }
+  ],
+  "caption": "“You are under digital arrest now.”\n\nThis is the digital arrest scam. 3 signs it’s fake:\n1. Arrest by video call\n2. “Tell no one”\n3. “Send money now”\n\nPolice don’t arrest anyone on a video call.\nAlready paid? Call 1930, India’s cyber crime helpline, right away.\n\nSend this to someone who would believe the call.\n\nOfficial warning: Government cyber crime centre, October 2024. The message in the video is our example.\n\n#digitalarrest #scamalert #cybercrime",
+  "alt": "A video about the digital arrest scam. An example text on a phone says: This is the police. You are under digital arrest. Stay on the video call. Do not tell anyone. Send money now to go free. Three signs it’s fake: Arrest by video call; “Tell no one”; “Send money now”. Police don’t arrest anyone on a video call.",
+  "slot": "2026-12-30_2000",
+  "created_at": "2026-12-30T14:31:35Z",
+  "slug": "20261230_1431_you-are-under-digital-arrest-now",
+  "reel": {
+    "seconds": 19.7
+  }
+}
