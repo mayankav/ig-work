@@ -1,0 +1,35 @@
+{
+  "format": "scam",
+  "topic": "QR code",
+  "stock": "qr-0",
+  "scam": "qr",
+  "stock_left": 20,
+  "slides": [
+    {
+      "text": "Scan this QR code to get paid."
+    },
+    {
+      "text": "Sign 1: A buyer in a hurry"
+    },
+    {
+      "text": "Sign 2: “Scan to get money”"
+    },
+    {
+      "text": "Sign 3: Asks for your PIN"
+    },
+    {
+      "text": "You never scan a QR code to receive money."
+    },
+    {
+      "text": "Know a seller? Send this."
+    }
+  ],
+  "caption": "“Scan this QR code to get paid.”\n\nThis is the QR code scam. 3 signs it’s fake:\n1. A buyer in a hurry\n2. “Scan to get money”\n3. Asks for your PIN\n\nYou never scan a QR code to receive money.\nAlready paid? Call 1930, India’s cyber crime helpline, right away.\n\nKnow someone who sells online? Send this.\n\nOfficial warning: NPCI, which runs UPI. The message in the video is our example.\n\n#upi #qrcodescam #scamalert",
+  "alt": "A video about the QR code scam. An example text on a phone says: Hi, I want your sofa. I will pay right now. Scan this QR code to get your ₹5,000. Then enter your UPI PIN. Three signs it’s fake: A buyer in a hurry; “Scan to get money”; Asks for your PIN. You never scan a QR code to receive money.",
+  "slot": "2027-01-01_2000",
+  "created_at": "2027-01-01T14:30:57Z",
+  "slug": "20270101_1430_scan-this-qr-code-to-get",
+  "reel": {
+    "seconds": 19.7
+  }
+}

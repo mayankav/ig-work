@@ -1,0 +1,18 @@
+{
+  "token": "c30b9079cc0b07f3",
+  "slug": "20270101_1430_scan-this-qr-code-to-get",
+  "files": {
+    "post.json": "8427dcadfbbab642f08e11aa1a0138f73759e9be51e9818cc9c11c5c87dadbdc",
+    "caption.txt": "6b42aaa5a5e4d78d82ff959628829103a48493d4934a3e30e66bda1e1f582638",
+    "contact_sheet.png": "1d43066e49351091b26b3964fda19915c276fb499d7562810a478dcb7da995a2",
+    "slides/01.jpg": "4f8f80325f88d2b7d00ec16d67df4d109c1973b305db3fe2256ae8433fb283f6",
+    "slides/02.jpg": "98d238593cd59da3a8f24e4e6407ddaecb4ef21bfeecedecadbc99ce0fedd28c",
+    "slides/03.jpg": "49000bf1952d9829fbce84fbb3d0d7c7053aa833f503db4c1350256ebaf79775",
+    "slides/04.jpg": "a42475cec2717433bb55fdaf90ae31215e817ae6787183a7076e31a28f055e84",
+    "slides/05.jpg": "f50a4c02099f7f671751da56ef57ba8b68d7f3d6a46b12fca9d55eea684799c7",
+    "slides/06.jpg": "b839da3f44debc3650f0c5dbe5be77010c200cbd600510cd9e2eef380ae1f690",
+    "reel.mp4": "c0efb09383108ee77a48d973b4da7c25eb549f246bf9fb9e5c4e9b8b6852013f"
+  },
+  "parent": null,
+  "manifest": "fb12ac7820fd1427966871d90fe5f94b77445daf271cf8ff9d2aa1664ec83364"
+}
