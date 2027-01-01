@@ -1,0 +1,59 @@
+{
+  "format": "list",
+  "topic": "growing up",
+  "person": "your younger self",
+  "shape": "things that feel like home, even when you're far from it",
+  "slides": [
+    {
+      "text": "tiny signs your younger self never really left",
+      "mood": "invite",
+      "pose": "presenting"
+    },
+    {
+      "text": "leaving the bathroom door cracked with the light on, so a strange hallway never goes completely dark.",
+      "mood": "calm",
+      "pose": "flashlight"
+    },
+    {
+      "text": "eating around the crust first, saving the warm middle of the toast for the very last bite.",
+      "mood": "joy",
+      "pose": "sneaking_cookie"
+    },
+    {
+      "text": "[[stepping over every crack]] on the pavement on your walk to work, just to see if your boots still know the rules.",
+      "mood": "wistful",
+      "pose": "walking"
+    },
+    {
+      "text": "tucking both feet completely under the duvet before you sleep, because the floor is still suspicious after dark.",
+      "mood": "sad",
+      "pose": "knees_hugged"
+    },
+    {
+      "text": "buying the cheap strawberry jam in the glass jar, because the kitchen counter feels wrong without that red lid.",
+      "mood": "calm",
+      "pose": "stirring_pot"
+    },
+    {
+      "text": "[[holding your own hand]] inside your coat pocket on a loud train platform, keeping yourself company.",
+      "mood": "warm",
+      "pose": "self_hug"
+    },
+    {
+      "text": "save this for an evening when you need to remember you are keeping that kid safe.",
+      "mood": "warm",
+      "pose": "holding_heart"
+    }
+  ],
+  "caption": "you spend years trying to seem grown up, then you catch yourself running up the stairs in the dark.\nthe little kid you were is still right beside you.\nsave this for an evening when the world feels a little too loud.\n\n#growingup #childhoodmemories #innerchild",
+  "alt": "an instagram carousel listing small everyday habits people keep from childhood that prove their younger self is still with them.",
+  "hook_options": [
+    "tiny signs your younger self never really left",
+    "proof the kid you were is still looking out for you",
+    "small ways you still make an unfamiliar room feel safe"
+  ],
+  "model": "gemini-3.5-flash + edit by gemini-3.8-flash",
+  "slot": "2027-01-01_0800",
+  "created_at": "2027-01-01T02:31:10Z",
+  "slug": "20270101_0231_tiny-signs-your-younger-self-never"
+}
