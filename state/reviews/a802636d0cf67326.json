@@ -19,13 +19,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcda List \u00b7 growing up \u00b7 8 slides\n\n<b>\u201ctiny signs your younger self never really left\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. tiny signs your younger self never really left\n2. leaving the bathroom door cracked with the light on, so a strange hallway never goes completely dark.\n3. eating around the crust first, saving the warm middle of the toast for the very last bite.\n4. stepping over every crack on the pavement on your walk to work, just to see if your boots still know the rules.\n5. tucking both feet completely under the duvet before you sleep, because the floor is still suspicious after dark.\n6. buying the cheap strawberry jam in the glass jar, because the kitchen counter feels wrong without that red lid.\n7. holding your own hand inside your coat pocket on a loud train platform, keeping yourself company.\n8. save this for an evening when you need to remember you are keeping that kid safe.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>you spend years trying to seem grown up, then you catch yourself running up the stairs in the dark.\nthe little kid you were is still right beside you.\nsave this for an evening when the world feels a little too loud.\n\n#growingup #childhoodmemories #innerchild</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>a802636d0cf67326</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1798774758422,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1441,
   "delivered_at": 1798771158182,
-  "deadline": 1798774758182
+  "deadline": 1798774758182,
+  "action": {
+    "id": "rv-a802636d0cf67326-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1798775359566
+  },
+  "claimed": false,
+  "claim_expires": 1798777221244,
+  "result": {
+    "action_id": "rv-a802636d0cf67326-timeout",
+    "state": "published",
+    "media_id": "18142663387574381",
+    "token": "a802636d0cf67326"
+  }
 }
