@@ -18,13 +18,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udcd6 Story \u00b7 being kind to yourself \u00b7 7 slides\n\n<b>\u201cyou sat on the edge of the unmade bed at ten, wondering why this week took so much out of you.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. you sat on the edge of the unmade bed at ten, wondering why this week took so much out of you.\n2. so you started clearing the pile off the armchair, cross with yourself for letting the laundry sit since sunday.\n3. but tangled inside a sheet was that faded grey hoodie with the frayed cuff from five years ago.\n4. so you sat on the carpet with it in your lap, right back in the basement room where you wore it working two jobs at twenty-one.\n5. but back then you had thirty pounds in the bank and four hours of sleep, terrified of dropping the ball.\n6. so that scared kid paid for every quiet thing in this flat.\n7. you carried them all the way home tonight.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>my best friend leaves her keys in the front door lock because she is too tired to turn them around. the laundry on the chair can wait until saturday.\nsend this to the friend who has been eating toast over the sink since tuesday.\n\n#selflovequotes #bekindtoyourself #burnout</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 write a new one\n\ud83c\udfa8 <code>redo images 2,4</code> \u00b7 new donkey on those slides\n\nReview ID: <code>fa3e9ad2b3752b45</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1798860909891,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1458,
   "delivered_at": 1798857309653,
-  "deadline": 1798860909653
+  "deadline": 1798860909653,
+  "action": {
+    "id": "rv-fa3e9ad2b3752b45-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1798861511269
+  },
+  "claimed": false,
+  "claim_expires": 1798863372148,
+  "result": {
+    "action_id": "rv-fa3e9ad2b3752b45-timeout",
+    "state": "published",
+    "media_id": "18207626434389541",
+    "token": "fa3e9ad2b3752b45"
+  }
 }
