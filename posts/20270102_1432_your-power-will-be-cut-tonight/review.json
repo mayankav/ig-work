@@ -1,0 +1,18 @@
+{
+  "token": "d1d4ae8be773de52",
+  "slug": "20270102_1432_your-power-will-be-cut-tonight",
+  "files": {
+    "post.json": "20d08a016a21152e9c93ea3338f41d0bbc8ab30d100fce1374821711bc304151",
+    "caption.txt": "3d240c6e1d8e80bc579d4e3c3a7b5f6096be6419e9774cae514162c6d5b63b47",
+    "contact_sheet.png": "c4702eaa0a6b172da20f052e130c5f05ff307fe72597b4d57face7b104e1c8a9",
+    "slides/01.jpg": "84b988bf0bd71c837c4a886264a109939277681b48315a7d5c7816cadbe8a889",
+    "slides/02.jpg": "4344b93c27dbad0d9252de138b18aa30ba9a4fd3302cff893dfe514a9fbb32dc",
+    "slides/03.jpg": "476153083712e1e9c6f7431ab0d98681df75f05e176dcc2dc89a9405fc53bf9f",
+    "slides/04.jpg": "4eebfefeb962f3f82aa9e4dd218aaa5ce1e8f067e6e7934d26b5a97f7167f4c0",
+    "slides/05.jpg": "4a1198de6c20bed329ac97649cef36dd3b4d542da0550f87fffe67d87c40367e",
+    "slides/06.jpg": "dc4f66557f119344982d988c6f7f10c132bd66345e1eb5adb12e124eddbc37e6",
+    "reel.mp4": "b38725d08c7e82873df6b455e6d0372a6fa10eec3c554ea540e1031e66a4f4a3"
+  },
+  "parent": null,
+  "manifest": "4ecafcdbf943493299e8282e7f110ada8c7926d47c2d4ce9c7febe13ff72be8c"
+}

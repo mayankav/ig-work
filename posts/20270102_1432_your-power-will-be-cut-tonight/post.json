@@ -1,0 +1,35 @@
+{
+  "format": "scam",
+  "topic": "power cut",
+  "stock": "power-1",
+  "scam": "power",
+  "stock_left": 19,
+  "slides": [
+    {
+      "text": "Your power will be cut tonight."
+    },
+    {
+      "text": "Sign 1: A scary deadline"
+    },
+    {
+      "text": "Sign 2: A vague bill problem"
+    },
+    {
+      "text": "Sign 3: Asks you to call"
+    },
+    {
+      "text": "Real power cut alerts don’t come from a personal number."
+    },
+    {
+      "text": "Send this to your parents."
+    }
+  ],
+  "caption": "“Your power will be cut tonight.”\n\nThis is the power cut scam. 3 signs it’s fake:\n1. A scary deadline\n2. A vague bill problem\n3. Asks you to call\n\nReal power cut alerts don’t come from a personal number.\nAlready paid? Call 1930, India’s cyber crime helpline, right away.\n\nSend this to your parents.\n\nOfficial warning: MSEDCL, Maharashtra’s power company. The message in the video is our example.\n\n#scamalert #electricitybill #cybercrime",
+  "alt": "A video about the power cut scam. An example text on a phone says: Dear customer, your power will be cut tonight at 9:30 pm. Your last month's bill is not updated. Please call our officer immediately. Three signs it’s fake: A scary deadline; A vague bill problem; Asks you to call. Real power cut alerts don’t come from a personal number.",
+  "slot": "2027-01-02_2000",
+  "created_at": "2027-01-02T14:32:21Z",
+  "slug": "20270102_1432_your-power-will-be-cut-tonight",
+  "reel": {
+    "seconds": 19.7
+  }
+}
