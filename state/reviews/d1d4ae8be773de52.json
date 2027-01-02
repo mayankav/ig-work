@@ -17,13 +17,34 @@
   "html": true,
   "resources": "",
   "caption": "\ud83e\udecf <b>New post ready</b>\n\ud83d\udea8 Scam alert \u00b7 power cut \u00b7 \ud83c\udfac Reel, 19.7s\n\n<b>\u201cYour power will be cut tonight.\u201d</b>\n\n\ud83d\udcdd <b>Slides</b>\n<blockquote expandable>1. Your power will be cut tonight.\n2. Sign 1: A scary deadline\n3. Sign 2: A vague bill problem\n4. Sign 3: Asks you to call\n5. Real power cut alerts don\u2019t come from a personal number.\n6. Send this to your parents.</blockquote>\n\n\u270d\ufe0f <b>Caption</b>\n<blockquote expandable>\u201cYour power will be cut tonight.\u201d\n\nThis is the power cut scam. 3 signs it\u2019s fake:\n1. A scary deadline\n2. A vague bill problem\n3. Asks you to call\n\nReal power cut alerts don\u2019t come from a personal number.\nAlready paid? Call 1930, India\u2019s cyber crime helpline, right away.\n\nSend this to your parents.\n\nOfficial warning: MSEDCL, Maharashtra\u2019s power company. The message in the video is our example.\n\n#scamalert #electricitybill #cybercrime</blockquote>\n\n\u23f0 <b>Posts itself in 1 hour</b> if you don't reply.\n\ud83d\udce6 19 more scam Reels are ready.\n\n\u21a9\ufe0f <b>Reply to this message with:</b>\n\u2705 <code>approve</code> \u00b7 post it now\n\ud83d\uddd1 <code>disapprove</code> \u00b7 cancel it\n\ud83d\udd01 <code>redo all</code> \u00b7 make the next one instead\n\nReview ID: <code>d1d4ae8be773de52</code>",
-  "state": "waiting",
+  "state": "published",
   "delivery_attempts": 1,
-  "history": [],
+  "history": [
+    {
+      "at": 1798904185976,
+      "decision": "timeout_publish"
+    }
+  ],
   "seen": {},
   "album_sent": true,
   "issue_receipts": [],
   "message_id": 1466,
   "delivered_at": 1798900585783,
-  "deadline": 1798904185783
+  "deadline": 1798904185783,
+  "action": {
+    "id": "rv-d1d4ae8be773de52-timeout",
+    "decision": "publish",
+    "slide": 0,
+    "attempts": 1,
+    "dispatched": true,
+    "retry_at": 1798904787139
+  },
+  "claimed": false,
+  "claim_expires": 1798906644447,
+  "result": {
+    "action_id": "rv-d1d4ae8be773de52-timeout",
+    "state": "published",
+    "media_id": "18022687379993593",
+    "token": "d1d4ae8be773de52"
+  }
 }
