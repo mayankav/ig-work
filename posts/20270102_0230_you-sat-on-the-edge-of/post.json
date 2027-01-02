@@ -1,0 +1,54 @@
+{
+  "format": "story",
+  "topic": "being kind to yourself",
+  "person": "yourself, on a hard week",
+  "shape": "an ordinary object that turns out to hold a whole memory",
+  "slides": [
+    {
+      "text": "you sat on the edge of the unmade bed at ten, wondering why this week took so much out of you.",
+      "mood": "invite",
+      "pose": "point_right"
+    },
+    {
+      "text": "so you started clearing the pile off the armchair, cross with yourself for letting the laundry sit since sunday.",
+      "mood": "tired",
+      "pose": "floor_slumped"
+    },
+    {
+      "text": "but tangled inside a sheet was that faded grey hoodie with the frayed cuff from five years ago.",
+      "mood": "wistful",
+      "pose": "pondering"
+    },
+    {
+      "text": "so you sat on the carpet with it in your lap, right back in the basement room where you wore it working two jobs at twenty-one.",
+      "mood": "calm",
+      "pose": "sitting"
+    },
+    {
+      "text": "but back then you had thirty pounds in the bank and four hours of sleep, terrified of dropping the ball.",
+      "mood": "sad",
+      "pose": "leaning_on"
+    },
+    {
+      "text": "so that scared kid paid for every quiet thing in this flat.",
+      "mood": "wistful",
+      "pose": "looking_up"
+    },
+    {
+      "text": "[[you carried them all the way home tonight.]]",
+      "mood": "warm",
+      "pose": "self_hug"
+    }
+  ],
+  "caption": "my best friend leaves her keys in the front door lock because she is too tired to turn them around. the laundry on the chair can wait until saturday.\nsend this to the friend who has been eating toast over the sink since tuesday.\n\n#selflovequotes #bekindtoyourself #burnout",
+  "alt": "a seven slide story about finding an old grey hoodie in the laundry during an exhausting week and remembering how far you have come.",
+  "hook_options": [
+    "you sat on the edge of the unmade bed at ten, wondering why this week took so much out of you.",
+    "you dropped your work bag on the hallway floor at eight, wondering where the last four days went.",
+    "you stood by the sink at nine with a sponge in your hand, too tired to wash one bowl."
+  ],
+  "model": "gemini-3.8-flash + edit by gemini-3.8-flash",
+  "slot": "2027-01-02_0800",
+  "created_at": "2027-01-02T02:30:58Z",
+  "slug": "20270102_0230_you-sat-on-the-edge-of"
+}
